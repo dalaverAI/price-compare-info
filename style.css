@@ -27,3 +27,14 @@ main p,main li{max-width:40rem}
 .ph{background:var(--soft);padding:0 .3em;border-radius:.3em;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
 footer.site{margin-top:3rem;border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;font-size:.9rem;color:var(--muted)}
 footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-bottom:.75rem}
+header.site nav{display:flex;flex-wrap:wrap;gap:.2rem 1rem;padding:0 0 .7rem;font-size:.92rem}
+header.site .top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.75rem;padding-bottom:.5rem}
+header.site .wrap{display:block;padding-top:0;padding-bottom:0}
+main h1{font-size:clamp(1.6rem,5.5vw,2.1rem);line-height:1.2;letter-spacing:-.02em;margin:2rem 0 .4rem}
+p.lead{color:var(--muted);font-size:1.08rem;margin-top:0}
+ul,ol{padding-left:1.3rem}li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:var(--card);border-radius:.6rem;overflow:hidden}
+th,td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left}
+p.note{background:var(--soft);border-radius:1rem;padding:.9rem 1.1rem}
+footer.site a{margin:0}
+.hero{padding:2rem 0 .5rem}.hero img{margin-bottom:1rem}.hero h1{margin-top:0}

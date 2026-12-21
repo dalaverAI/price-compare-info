@@ -1,3 +1,5 @@
-# Price Compare Info
+# Falcodeal
 
-One static page describing a private, single-user price-comparison tool for new consumer electronics (EAN/GTIN matching across European online shops). Published with GitHub Pages. No scripts, tracking or external fonts.
+Static information page (English and German) for Falcodeal, a small private price-comparison tool for new consumer electronics. Served with GitHub Pages at falcodeal.com.
+
+Plain HTML and CSS only: no scripts, cookies, tracking or external fonts. Fill the `[[PLACEHOLDER]]` fields in the imprint and privacy pages (both languages) with the operator's name and postal address before publishing.

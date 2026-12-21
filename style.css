@@ -1,0 +1,29 @@
+:root{--bg:#f6f8f8;--card:#fff;--ink:#14201f;--muted:#4d5f5d;--line:#dbe4e3;--brand:#0b5d57;--accent:#0b5d57;--on:#fff;--soft:#e6f2f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1413;--card:#121f1e;--ink:#e8f1f0;--muted:#9bb0ae;--line:#233534;--brand:#2dd4bf;--accent:#2dd4bf;--on:#06201e;--soft:#14302d}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:1rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brand);text-underline-offset:.15em}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+header.site{border-bottom:1px solid var(--line);background:var(--card)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.75rem;padding-bottom:.75rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand img{width:2rem;height:2rem;display:block}
+.lang{font-size:.9rem;display:flex;gap:.25rem}
+.lang a,.lang span{padding:.2rem .55rem;border-radius:999px;text-decoration:none}
+.lang span{background:var(--soft);font-weight:600}
+.hero{padding:3rem 0 2rem}
+.hero img{width:5rem;height:5rem;border-radius:1.2rem;display:block;margin-bottom:1.25rem}
+.hero h1{font-size:clamp(1.9rem,6.5vw,2.8rem);line-height:1.15;margin:0 0 .75rem;letter-spacing:-.02em}
+.hero p{font-size:1.1rem;color:var(--muted);margin:0;max-width:36rem}
+.grid{display:grid;gap:1rem;grid-template-columns:1fr;margin:1.5rem 0}
+@media (min-width:40rem){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.15rem}
+.card h3{margin:0 0 .35rem;font-size:1rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+main h2{font-size:1.25rem;margin:2.2rem 0 .5rem;letter-spacing:-.01em}
+main p,main li{max-width:40rem}
+.note{background:var(--soft);border-radius:1rem;padding:1rem 1.15rem;margin:1.5rem 0}
+.ph{background:var(--soft);padding:0 .3em;border-radius:.3em;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
+footer.site{margin-top:3rem;border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;font-size:.9rem;color:var(--muted)}
+footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-bottom:.75rem}

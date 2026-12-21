@@ -1,8 +1,5 @@
-# Price Compare Info
+# Falcodeal
 
-Static website (English at `/`, German at `/de/`) describing a private, single-user price-comparison tool for new consumer electronics. Published with GitHub Pages. No scripts, cookies, tracking or external fonts.
+Static information site (English and German) for Falcodeal, a small private price-comparison tool for new consumer electronics. Served with GitHub Pages at falcodeal.com.
 
-## Before publishing (DRAFT)
-
-Replace every `[[PLACEHOLDER]]` (owner name, address, email, domain, registrar, date, supervisory authority) in the imprint, privacy policy and footer of all pages, in both languages: `grep -rn '\[\[' .`
-Have the imprint and privacy policy checked for your country. Add a `CNAME` file only once the domain is bought.
+Plain HTML and CSS only: no scripts, cookies, tracking or external fonts. The imprint and privacy pages carry the operator's details; update them if they change.

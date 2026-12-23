@@ -70,3 +70,10 @@ details.faq{border:1px solid var(--line);border-radius:1.1rem;padding:.2rem 1.1r
 details.faq summary{cursor:pointer;font-weight:700;padding:.8rem 0;list-style-position:outside}
 details.faq[open] summary{color:var(--link)}
 details.faq p{margin:0 0 1rem;color:var(--muted)}
+/* finds */
+.find{display:flex;flex-direction:column;align-items:flex-start}
+.find .pic{width:100%;height:auto;background:var(--herobg);border-radius:.8rem;margin-bottom:.9rem;fill:#fff;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.find .tag{font-size:.8rem;font-weight:700;color:var(--link);margin-bottom:.2rem}
+.find .more{margin-top:auto;align-self:stretch;text-align:center;padding:.6rem 1rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+.find p{margin-bottom:.5rem}
+.find.empty .pic{opacity:.5}

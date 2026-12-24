@@ -20,17 +20,19 @@ CATS = {  # name EN, name DE, "see all" EN, "see all" DE
     "tablets": ("Tablets", "Tablets", "See all tablets", "Alle Tablets"),
     "consoles": ("Game consoles", "Spielkonsolen", "See all consoles", "Alle Konsolen"),
     "audio": ("Audio", "Audio", "See all audio", "Alle Audio-Funde"),
+    "tv": ("TVs and monitors", "TVs und Monitore", "See all TVs and monitors", "Alle TVs und Monitore"),
+    "home": ("Home", "Haushalt", "See all home finds", "Alle Haushalts-Funde"),
 }
 TEXT = {
     "en": dict(front="Best find in each category", lead="One pick per category. Open a category to see everything found so far.",
                h="All finds", top="Top find", on="On offer, checked {d}", old="Offer may have ended, last checked {d}", off="No offer when checked {d}",
                usual="Usual price", low="Best price in {n} days", year="Best price in a year", seen="Price at {shop} on {d}. It may have changed.",
-               photo="Photo", cut="background removed", empty="No finds yet:", spotted="Found at {shop}.", link="See today's price", none="No find yet",
+               photo="Photo", cut="background removed", empty="No offers right now:", spotted="Found at {shop}.", link="See today's price", none="No find yet",
                note="Prices change fast. Check the price, seller and condition at the shop before you buy."),
     "de": dict(front="Der beste Fund je Kategorie", lead="Ein Tipp pro Kategorie. Öffnen Sie eine Kategorie, um alle bisherigen Funde zu sehen.",
                h="Alle Funde", top="Top-Fund", on="Im Angebot, geprüft am {d}", old="Angebot evtl. beendet, zuletzt geprüft am {d}", off="Kein Angebot bei Prüfung am {d}",
                usual="Üblicher Preis", low="Bester Preis in {n} Tagen", year="Bester Preis in einem Jahr", seen="Preis bei {shop} am {d}. Er kann sich geändert haben.",
-               photo="Foto", cut="freigestellt", empty="Noch keine Funde:", spotted="Gefunden bei {shop}.", link="Heutigen Preis ansehen", none="Noch kein Fund",
+               photo="Foto", cut="freigestellt", empty="Zurzeit keine Angebote:", spotted="Gefunden bei {shop}.", link="Heutigen Preis ansehen", none="Noch kein Fund",
                note="Preise ändern sich schnell. Prüfen Sie Preis, Verkäufer und Zustand vor dem Kauf im Shop."),
 }
 # Our own simple drawings, so no shop or brand photos are copied.
@@ -41,6 +43,8 @@ ART = {
     "consoles": '<rect x="40" y="42" width="120" height="56" rx="26"/><path d="M68 60v20M58 70h20"/><circle cx="128" cy="63" r="4"/><circle cx="138" cy="76" r="4"/>',
     "audio": '<path d="M58 84V72a42 42 0 0 1 84 0v12"/><rect x="50" y="78" width="18" height="34" rx="8"/><rect x="132" y="78" width="18" height="34" rx="8"/>',
 }
+ART["tv"] = '<rect x="35" y="26" width="130" height="76" rx="5"/><path d="M75 116h50M100 102v14"/>'
+ART["home"] = '<circle cx="100" cy="70" r="46"/><circle cx="100" cy="58" r="13"/><path d="M62 92h76"/>'
 START, END = "<!-- finds -->", "<!-- /finds -->"
 
 def day(iso, lang):
@@ -83,7 +87,7 @@ def prices(i, lang):
     t = TEXT[lang]
     off = round((1 - i["price"] / i["usual"]) * 100) if i["deal"] and "usual" in i else 0
     badge = f'<span class="off">−{off}%</span>' if off > 0 else ""
-    was = f'<span class="was">{t["usual"]} <s>{money(i["usual"], lang)}</s></span>' if "usual" in i else ""
+    was = f'<span class="was">{t["usual"]} <s>{money(i["usual"], lang)}</s></span>' if off > 0 else ""
     low = ""
     if "low" in i:
         label = t["year"] if i["low_days"] == 365 else t["low"].format(n=i["low_days"])
@@ -108,7 +112,7 @@ def results(finds, lang):
 def front(finds, lang):
     t, n, cards, empty = TEXT[lang], lang == "de", "", []
     for cat, c in CATS.items():
-        best = next((i for i in finds if i["category"] == cat and i.get("best")), None)
+        best = next((i for i in finds if i["category"] == cat and i.get("best") and i["deal"]), None)
         if best:
             cards += (f'<div class="card find">{picture(best, lang)}<span class="tag">{c[n]}</span>{details(best, lang)}'
                       f'<a class="more" href="category-{cat}.html">{c[2 + n]}</a>{credit(best, lang)}</div>')

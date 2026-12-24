@@ -1,4 +1,16 @@
 [
-  {"category": "phones", "best": true, "deal": true, "name": "Samsung Galaxy Z Fold8, 1 TB, White", "name_de": "Samsung Galaxy Z Fold8, 1 TB, Weiß", "shop": "Amazon.es", "url": "https://www.amazon.es/dp/B0H2WC8CH3", "checked": "2026-12-23"},
-  {"category": "tablets", "best": true, "deal": true, "name": "Apple iPad Air 13-inch (M4), 512 GB, Wi-Fi", "name_de": "Apple iPad Air 13 Zoll (M4), 512 GB, WLAN", "shop": "Amazon.es", "url": "https://www.amazon.es/dp/B0GQVBQM1F", "checked": "2026-12-23"}
+  {
+    "category": "phones", "best": true, "deal": true,
+    "name": "Samsung Galaxy Z Fold8, 1 TB, White", "name_de": "Samsung Galaxy Z Fold8, 1 TB, Weiß",
+    "shop": "Amazon.es", "url": "https://www.amazon.es/dp/B0H2WC8CH3", "checked": "2026-12-23",
+    "price": 1601.97, "usual": 2353.91, "low": 1601.97, "low_days": 365,
+    "photo": {"file": "galaxy-z-fold8-white.webp", "size": [701, 555], "author": "茅野ふたば", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold8_rear.jpg"}
+  },
+  {
+    "category": "tablets", "best": true, "deal": true,
+    "name": "Apple iPad Air 13-inch (M4), 512 GB, Wi-Fi", "name_de": "Apple iPad Air 13 Zoll (M4), 512 GB, WLAN",
+    "shop": "Amazon.es", "url": "https://www.amazon.es/dp/B0GQVBQM1F", "checked": "2026-12-23",
+    "price": 899.00, "usual": 1349.81, "low": 899.00, "low_days": 365,
+    "photo": {"file": "ipad-air-13.webp", "size": [725, 525], "author": "Kyu3a", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:M2_iPad_Air_series_-_1.jpg", "note": "Photo shows the earlier M2 model in the same size.", "note_de": "Das Foto zeigt das frühere M2-Modell in derselben Größe."}
+  }
 ]

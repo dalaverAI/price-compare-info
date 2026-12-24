@@ -3,7 +3,9 @@
 Run after every change to finds.json:  python3 tools/build_finds.py
 
 "deal": true when the item was on offer on the "checked" date, false when it was not.
-Optional, shown only when present: "price", "low" (lowest price in EUR), "low_days" (days that covers).
+Optional, shown only when present:
+  "price" (EUR on the "checked" date), "usual" (usual price, for the discount), "low" and "low_days" (best price in that many days)
+  "photo": a file in assets/finds with its author, license and source. Only use photos whose licence allows it.
 """
 import html, json, re
 from datetime import date
@@ -22,11 +24,13 @@ CATS = {  # name EN, name DE, "see all" EN, "see all" DE
 TEXT = {
     "en": dict(front="Best find in each category", lead="One pick per category. Open a category to see everything found so far.",
                h="All finds", top="Top find", on="On offer, checked {d}", old="Offer may have ended, last checked {d}", off="No offer when checked {d}",
-               price="Price when checked", low="Best price in {n} days", spotted="Found at {shop}.", link="See today's price", none="No find yet",
+               usual="Usual price", low="Best price in {n} days", year="Best price in a year", seen="Price at {shop} on {d}. It may have changed.",
+               photo="Photo", cut="background removed", empty="No finds yet:", spotted="Found at {shop}.", link="See today's price", none="No find yet",
                note="Prices change fast. Check the price, seller and condition at the shop before you buy."),
     "de": dict(front="Der beste Fund je Kategorie", lead="Ein Tipp pro Kategorie. Öffnen Sie eine Kategorie, um alle bisherigen Funde zu sehen.",
                h="Alle Funde", top="Top-Fund", on="Im Angebot, geprüft am {d}", old="Angebot evtl. beendet, zuletzt geprüft am {d}", off="Kein Angebot bei Prüfung am {d}",
-               price="Preis bei Prüfung", low="Bester Preis in {n} Tagen", spotted="Gefunden bei {shop}.", link="Heutigen Preis ansehen", none="Noch kein Fund",
+               usual="Üblicher Preis", low="Bester Preis in {n} Tagen", year="Bester Preis in einem Jahr", seen="Preis bei {shop} am {d}. Er kann sich geändert haben.",
+               photo="Foto", cut="freigestellt", empty="Noch keine Funde:", spotted="Gefunden bei {shop}.", link="Heutigen Preis ansehen", none="Noch kein Fund",
                note="Preise ändern sich schnell. Prüfen Sie Preis, Verkäufer und Zustand vor dem Kauf im Shop."),
 }
 # Our own simple drawings, so no shop or brand photos are copied.
@@ -56,43 +60,69 @@ def status(i, lang):
         return f'<p class="status">{t["off"].format(d=d)}</p>'
     return f'<p class="status on" data-checked="{i["checked"]}" data-old="{t["old"].format(d=d)}">{t["on"].format(d=d)}</p>'
 
+def picture(i, lang):
+    """Photo, or our own drawing when there is none."""
+    if "photo" not in i:
+        return f'<div class="shot">{art(i["category"])}</div>'
+    ph, up = i["photo"], "../" if lang == "de" else ""
+    assert (ROOT / "assets/finds" / ph["file"]).exists(), ph["file"]
+    name = html.escape(i.get("name_de", i["name"]) if lang == "de" else i["name"])
+    return (f'<div class="shot"><img src="{up}assets/finds/{ph["file"]}" width="{ph["size"][0]}" height="{ph["size"][1]}" alt="{name}"></div>')
+
+def credit(i, lang):
+    if "photo" not in i:
+        return ""
+    t, ph = TEXT[lang], i["photo"]
+    note = ph.get("note_de" if lang == "de" else "note", "")
+    return (f'<p class="credit">{html.escape(note)} {t["photo"]}: <a href="{html.escape(ph["source"])}">{html.escape(ph["author"])}</a>, '
+            f'<a href="{ph["license_url"]}">{ph["license"]}</a>, {t["cut"]}.</p>')
+
 def prices(i, lang):
-    t, rows = TEXT[lang], ""
-    if "price" in i:
-        rows += f'<div><dt>{t["price"]}</dt><dd>{money(i["price"], lang)}</dd></div>'
+    if "price" not in i:
+        return ""
+    t = TEXT[lang]
+    off = round((1 - i["price"] / i["usual"]) * 100) if i["deal"] and "usual" in i else 0
+    badge = f'<span class="off">−{off}%</span>' if off > 0 else ""
+    was = f'<span class="was">{t["usual"]} <s>{money(i["usual"], lang)}</s></span>' if "usual" in i else ""
+    low = ""
     if "low" in i:
-        rows += f'<div><dt>{t["low"].format(n=i["low_days"])}</dt><dd>{money(i["low"], lang)}</dd></div>'
-    return f'<dl class="prices">{rows}</dl>' if rows else ""
+        label = t["year"] if i["low_days"] == 365 else t["low"].format(n=i["low_days"])
+        low = f'<p class="low">{label}: <strong>{money(i["low"], lang)}</strong></p>'
+    return f'<p class="price"><strong>{money(i["price"], lang)}</strong>{badge}{was}</p>{low}'
 
 def details(i, lang):
     t, shop = TEXT[lang], html.escape(i["shop"])
     name = html.escape(i.get("name_de", i["name"]) if lang == "de" else i["name"])
-    return (f'<h3>{name}</h3>{status(i, lang)}{prices(i, lang)}<p>{t["spotted"].format(shop=shop)}</p>'
-            f'<p><a href="{html.escape(i["url"])}" rel="nofollow noopener">{t["link"]} →</a></p>')
+    seen = t["seen"].format(shop=shop, d=day(i["checked"], lang)) if "price" in i else t["spotted"].format(shop=shop)
+    return (f'<h3>{name}</h3>{prices(i, lang)}{status(i, lang)}'
+            f'<a class="go" href="{html.escape(i["url"])}" rel="nofollow noopener">{t["link"]} →</a><p class="seen">{seen}</p>')
 
 def results(finds, lang):
     cards = ""
     for i in sorted(finds, key=lambda i: i["checked"], reverse=True):
         c = CATS[i["category"]]
         text = html.escape(" ".join((i["name"], i.get("name_de", ""), c[0], c[1], i["shop"])))
-        cards += f'<div class="card find" data-search="{text}">{art(i["category"])}<span class="tag">{c[lang == "de"]}</span>{details(i, lang)}</div>'
+        cards += f'<div class="card find" data-search="{text}">{picture(i, lang)}<span class="tag">{c[lang == "de"]}</span>{details(i, lang)}{credit(i, lang)}</div>'
     return f'{START}<div class="cards" id="results">{cards}</div><p class="note">{TEXT[lang]["note"]}</p>{END}'
 
 def front(finds, lang):
-    t, n, cards = TEXT[lang], lang == "de", ""
+    t, n, cards, empty = TEXT[lang], lang == "de", "", []
     for cat, c in CATS.items():
         best = next((i for i in finds if i["category"] == cat and i.get("best")), None)
-        body = details(best, lang) if best else f'<p>{t["none"]}</p>'
-        more = f'<a class="more" href="category-{cat}.html">{c[2 + n]}</a>' if best else ""
-        cards += f'<div class="card find{"" if best else " empty"}">{art(cat)}<span class="tag">{c[n]}</span>{body}{more}</div>'
-    return f'{START}<section><h2>{t["front"]}</h2><p class="lead">{t["lead"]}</p><div class="cards">{cards}</div><p class="note">{t["note"]}</p></section>{END}'
+        if best:
+            cards += (f'<div class="card find">{picture(best, lang)}<span class="tag">{c[n]}</span>{details(best, lang)}'
+                      f'<a class="more" href="category-{cat}.html">{c[2 + n]}</a>{credit(best, lang)}</div>')
+        else:
+            empty.append(f'<a href="category-{cat}.html">{c[n]}</a>')
+    rest = f'<p class="empty-cats">{t["empty"]} {", ".join(empty)}</p>' if empty else ""
+    return f'{START}<section><h2>{t["front"]}</h2><p class="lead">{t["lead"]}</p><div class="cards">{cards}</div>{rest}<p class="note">{t["note"]}</p></section>{END}'
 
 def category(finds, cat, lang):
     t = TEXT[lang]
     items = sorted((i for i in finds if i["category"] == cat), key=lambda i: (bool(i.get("best")), i["checked"]), reverse=True)
     if not items:
         return f'{START}<p class="note">{t["none"]}.</p>{END}'
-    cards = "".join(f'<div class="card find">{art(cat)}{"<span class=tag>" + t["top"] + "</span>" if i.get("best") else ""}{details(i, lang)}</div>' for i in items)
+    cards = "".join(f'<div class="card find">{picture(i, lang)}{"<span class=tag>" + t["top"] + "</span>" if i.get("best") else ""}{details(i, lang)}{credit(i, lang)}</div>' for i in items)
     return f'{START}<h2>{t["h"]}</h2><div class="cards">{cards}</div><p class="note">{t["note"]}</p>{END}'
 
 def put(page, block):

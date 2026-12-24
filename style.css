@@ -77,3 +77,16 @@ details.faq p{margin:0 0 1rem;color:var(--muted)}
 .find .more{margin-top:auto;align-self:stretch;text-align:center;padding:.6rem 1rem;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
 .find p{margin-bottom:.5rem}
 .find.empty .pic{opacity:.5}
+/* search */
+.searchbar{background:var(--grey);border-bottom:1px solid var(--line);padding:.7rem 0}
+.search{display:flex;gap:.5rem}
+.search input{flex:1;min-width:0;font:inherit;padding:.6rem 1rem;border:1px solid #8a8783;border-radius:999px;background:#fff;color:var(--ink)}
+.search button{font:inherit;font-weight:600;padding:.6rem 1.2rem;border:0;border-radius:999px;background:var(--ink);color:#fff;cursor:pointer}
+.search input:focus-visible,.search button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.find[hidden]{display:none}
+.find .status{font-size:.88rem;font-weight:600}
+.find .status.on{color:#0b6b35}
+.prices{width:100%;margin:.2rem 0 .7rem}
+.prices div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-top:1px solid var(--line)}
+.prices dt{color:var(--muted);font-size:.92rem}
+.prices dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}

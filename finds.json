@@ -20,9 +20,9 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold8_rear.jpg"
     },
+    "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2333.04,
-    "ended": "2026-12-26"
+    "usual": 2334.19
   },
   {
     "category": "tablets",
@@ -57,10 +57,10 @@
     "url": "https://www.amazon.fr/dp/B0D5R68TF8",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 452.99,
-    "usual": 766.04,
     "low": 452.99,
     "low_days": 365,
+    "price": 452.99,
+    "usual": 766.04,
     "best": true
   },
   {
@@ -70,10 +70,10 @@
     "url": "https://www.amazon.fr/dp/B0DPHT4KB1",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 149.0,
-    "usual": 214.57,
     "low": 149.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 149.0,
+    "usual": 214.57
   },
   {
     "category": "audio",
@@ -82,10 +82,10 @@
     "url": "https://www.amazon.fr/dp/B0GXWFNVSH",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 192.76,
-    "usual": 322.86,
     "low": 190.54,
-    "low_days": 365
+    "low_days": 365,
+    "price": 192.76,
+    "usual": 322.86
   },
   {
     "category": "home",
@@ -94,10 +94,10 @@
     "url": "https://www.amazon.it/dp/B0FRMSP5C7",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 133.01,
-    "usual": 193.08,
     "low": 133.01,
     "low_days": 365,
+    "price": 133.01,
+    "usual": 193.08,
     "best": true
   },
   {
@@ -107,10 +107,10 @@
     "url": "https://www.amazon.fr/dp/B0FJMFLNLD",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 113.68,
-    "usual": 230.59,
     "low": 113.68,
     "low_days": 365,
+    "price": 113.68,
+    "usual": 230.59,
     "best": true
   },
   {
@@ -120,11 +120,11 @@
     "url": "https://www.amazon.de/dp/B07ZS2YLFZ",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 149.0,
-    "usual": 263.62,
-    "other_seller": true,
     "low": 149.0,
     "low_days": 365,
+    "price": 149.0,
+    "usual": 263.57,
+    "other_seller": true,
     "best": true
   },
   {
@@ -134,11 +134,11 @@
     "url": "https://www.amazon.de/dp/B0DT1HKRG2",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 144.55,
-    "usual": 218.07,
-    "other_seller": true,
     "low": 144.55,
-    "low_days": 365
+    "low_days": 365,
+    "price": 144.55,
+    "usual": 218.03,
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -147,11 +147,11 @@
     "url": "https://www.amazon.de/dp/B0FHH24GG2",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 324.41,
-    "usual": 470.12,
-    "other_seller": true,
     "low": 324.41,
-    "low_days": 365
+    "low_days": 365,
+    "price": 324.41,
+    "usual": 470.07,
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -160,11 +160,11 @@
     "url": "https://www.amazon.it/dp/B0DT1HKRG2",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 153.26,
-    "usual": 228.73,
-    "other_seller": true,
     "low": 153.26,
-    "low_days": 365
+    "low_days": 365,
+    "price": 153.26,
+    "usual": 228.7,
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -173,11 +173,11 @@
     "url": "https://www.amazon.it/dp/B0FHH24GG2",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 338.06,
+    "low_days": 365,
     "price": 338.07,
     "usual": 488.87,
-    "other_seller": true,
-    "low": 338.06,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -186,11 +186,11 @@
     "url": "https://www.amazon.fr/dp/B0DT1HKRG2",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 150.74,
+    "low_days": 365,
     "price": 150.74,
     "usual": 224.14,
-    "other_seller": true,
-    "low": 150.74,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -199,10 +199,10 @@
     "url": "https://www.amazon.fr/dp/B019MMTWPU",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 171.0,
-    "usual": 253.52,
     "low": 165.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 171.0,
+    "usual": 253.52
   },
   {
     "category": "kitchen",
@@ -211,10 +211,10 @@
     "url": "https://www.amazon.es/dp/B0038ONICM",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 108.5,
-    "usual": 160.4,
     "low": 108.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 108.5,
+    "usual": 160.4
   },
   {
     "category": "kitchen",
@@ -223,11 +223,11 @@
     "url": "https://www.amazon.es/dp/B0DT1HKRG2",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 152.0,
-    "usual": 223.86,
-    "other_seller": true,
     "low": 152.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 152.0,
+    "usual": 223.82,
+    "other_seller": true
   },
   {
     "category": "pcparts",
@@ -237,10 +237,10 @@
     "usual_cap": 229.99,
     "deal": true,
     "checked": "2026-12-26",
-    "price": 114.99,
-    "usual": 229.99,
     "low": 114.99,
     "low_days": 365,
+    "price": 114.99,
+    "usual": 229.99,
     "best": true
   },
   {
@@ -250,10 +250,10 @@
     "url": "https://www.amazon.fr/dp/B0H5WBQBGH",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 888.0,
-    "usual": 1325.77,
     "low": 888.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 888.0,
+    "usual": 1325.27
   },
   {
     "category": "garden",
@@ -262,11 +262,11 @@
     "url": "https://www.amazon.es/dp/B07LFPS71H",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 409.49,
+    "low_days": 365,
     "price": 409.49,
     "usual": 1052.5,
-    "other_seller": true,
-    "low": 409.49,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -275,11 +275,11 @@
     "url": "https://www.amazon.es/dp/B0GS6D3M9R",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 1131.44,
+    "low_days": 365,
     "price": 1131.44,
     "usual": 2057.68,
-    "other_seller": true,
-    "low": 1131.44,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -288,11 +288,11 @@
     "url": "https://www.amazon.de/dp/B0799RSCJ7",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 1080.26,
+    "low_days": 365,
     "price": 1099.39,
     "usual": 2018.98,
     "other_seller": true,
-    "low": 1080.26,
-    "low_days": 365,
     "best": true
   },
   {
@@ -302,11 +302,11 @@
     "url": "https://www.amazon.de/dp/B0GY4HNVWY",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 1092.49,
+    "low_days": 365,
     "price": 1149.99,
     "usual": 1645.58,
-    "other_seller": true,
-    "low": 1092.49,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -315,11 +315,11 @@
     "url": "https://www.amazon.it/dp/B07LFPS71H",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 409.49,
+    "low_days": 365,
     "price": 409.49,
     "usual": 1057.23,
     "other_seller": true,
-    "low": 409.49,
-    "low_days": 365,
     "best": true
   },
   {
@@ -329,10 +329,10 @@
     "url": "https://www.amazon.it/dp/B0CXY227PM",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 666.0,
-    "usual": 1003.12,
     "low": 665.84,
-    "low_days": 365
+    "low_days": 365,
+    "price": 666.0,
+    "usual": 1003.12
   },
   {
     "category": "smarthome",
@@ -341,10 +341,10 @@
     "url": "https://www.amazon.de/dp/B0H351N7QC",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 31.99,
-    "usual": 492.34,
     "low": 31.99,
     "low_days": 365,
+    "price": 31.99,
+    "usual": 492.34,
     "best": true
   },
   {
@@ -354,10 +354,10 @@
     "url": "https://www.amazon.de/dp/B0F95QGG7M",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 86.99,
-    "usual": 170.6,
     "low": 86.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 86.99,
+    "usual": 170.54
   },
   {
     "category": "smarthome",
@@ -366,10 +366,10 @@
     "url": "https://www.amazon.de/dp/B0GSH7T7VW",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 59.99,
-    "usual": 113.87,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.99,
+    "usual": 113.84
   },
   {
     "category": "smarthome",
@@ -378,10 +378,10 @@
     "url": "https://www.amazon.de/dp/B0DX8B9K9S",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 64.99,
-    "usual": 119.4,
     "low": 64.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 64.99,
+    "usual": 119.4
   },
   {
     "category": "smarthome",
@@ -390,10 +390,10 @@
     "url": "https://www.amazon.de/dp/B0C2RSJHS6",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 44.99,
-    "usual": 81.57,
     "low": 44.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 44.99,
+    "usual": 81.57
   },
   {
     "category": "smarthome",
@@ -402,10 +402,10 @@
     "url": "https://www.amazon.de/dp/B0GGVW3BX9",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 86.92,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 86.92
   },
   {
     "category": "smarthome",
@@ -414,10 +414,10 @@
     "url": "https://www.amazon.de/dp/B0DKLDMHYB",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 54.99,
-    "usual": 92.23,
     "low": 54.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 54.99,
+    "usual": 92.2
   },
   {
     "category": "smarthome",
@@ -426,10 +426,10 @@
     "url": "https://www.amazon.de/dp/B09K1G47DZ",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 69.99,
-    "usual": 112.94,
     "low": 69.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.99,
+    "usual": 112.94
   },
   {
     "category": "smarthome",
@@ -438,11 +438,11 @@
     "url": "https://www.amazon.de/dp/B0GSVG3DM5",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 99.99,
+    "low_days": 365,
     "price": 99.99,
     "usual": 157.27,
-    "other_seller": true,
-    "low": 99.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -451,10 +451,10 @@
     "url": "https://www.amazon.de/dp/B09KJ12PL9",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 64.99,
-    "usual": 100.02,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 64.99,
+    "usual": 100.02
   },
   {
     "category": "smarthome",
@@ -463,10 +463,10 @@
     "url": "https://www.amazon.de/dp/B0G2D26DYL",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 76.84,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 76.84
   },
   {
     "category": "smarthome",
@@ -475,10 +475,10 @@
     "url": "https://www.amazon.de/dp/B0FZPNZ95K",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 76.83,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 76.83
   },
   {
     "category": "smarthome",
@@ -487,10 +487,10 @@
     "url": "https://www.amazon.de/dp/B0F9CGS316",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 89.99,
-    "usual": 138.29,
     "low": 89.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 89.99,
+    "usual": 138.29
   },
   {
     "category": "smarthome",
@@ -499,11 +499,11 @@
     "url": "https://www.amazon.de/dp/B0FNWDG18B",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 179.0,
+    "low_days": 365,
     "price": 179.0,
     "usual": 270.87,
-    "other_seller": true,
-    "low": 179.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -512,10 +512,10 @@
     "url": "https://www.amazon.de/dp/B0DMTVGZL3",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 47.99,
-    "usual": 72.32,
     "low": 47.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 47.99,
+    "usual": 72.3
   },
   {
     "category": "smarthome",
@@ -524,10 +524,10 @@
     "url": "https://www.amazon.de/dp/B0DTQWYZFF",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 109.99,
-    "usual": 165.47,
     "low": 109.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 109.99,
+    "usual": 165.47
   },
   {
     "category": "smarthome",
@@ -536,10 +536,10 @@
     "url": "https://www.amazon.de/dp/B09BZWZS6S",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 119.0,
-    "usual": 174.64,
     "low": 115.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 119.0,
+    "usual": 174.64
   },
   {
     "category": "smarthome",
@@ -548,10 +548,10 @@
     "url": "https://www.amazon.de/dp/B0CBNF2M6F",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 70.52,
-    "usual": 102.39,
     "low": 66.66,
-    "low_days": 365
+    "low_days": 365,
+    "price": 70.52,
+    "usual": 102.39
   },
   {
     "category": "smarthome",
@@ -560,10 +560,10 @@
     "url": "https://www.amazon.de/dp/B0FZPNJQVY",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 109.99,
-    "usual": 157.21,
     "low": 109.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 109.99,
+    "usual": 157.17
   },
   {
     "category": "smarthome",
@@ -572,10 +572,10 @@
     "url": "https://www.amazon.it/dp/B0GSH67WFW",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 59.99,
-    "usual": 125.01,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.99,
+    "usual": 124.97
   },
   {
     "category": "smarthome",
@@ -584,10 +584,10 @@
     "url": "https://www.amazon.it/dp/B0F95PFKY4",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 86.99,
-    "usual": 175.92,
     "low": 86.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 86.99,
+    "usual": 175.92
   },
   {
     "category": "smarthome",
@@ -596,10 +596,10 @@
     "url": "https://www.amazon.it/dp/B0C2RSJHS6",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 44.99,
-    "usual": 82.12,
     "low": 44.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 44.99,
+    "usual": 82.12
   },
   {
     "category": "smarthome",
@@ -608,10 +608,10 @@
     "url": "https://www.amazon.it/dp/B0DX8B9K9S",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 64.99,
-    "usual": 114.41,
     "low": 64.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 64.99,
+    "usual": 114.41
   },
   {
     "category": "smarthome",
@@ -620,10 +620,10 @@
     "url": "https://www.amazon.it/dp/B0FCRK6FQ3",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 80.24,
-    "usual": 140.34,
     "low": 80.24,
-    "low_days": 365
+    "low_days": 365,
+    "price": 80.24,
+    "usual": 140.34
   },
   {
     "category": "smarthome",
@@ -632,10 +632,10 @@
     "url": "https://www.amazon.it/dp/B0GGVW3BX9",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 87.36,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 87.36
   },
   {
     "category": "smarthome",
@@ -644,11 +644,11 @@
     "url": "https://www.amazon.it/dp/B0FNWDG18B",
     "deal": true,
     "checked": "2026-12-26",
+    "low": 239.99,
+    "low_days": 365,
     "price": 239.99,
     "usual": 418.46,
-    "other_seller": true,
-    "low": 239.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -657,10 +657,10 @@
     "url": "https://www.amazon.it/dp/B0C43V7D8Z",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 97.71,
-    "usual": 169.29,
     "low": 97.71,
-    "low_days": 365
+    "low_days": 365,
+    "price": 97.71,
+    "usual": 169.29
   },
   {
     "category": "smarthome",
@@ -669,10 +669,10 @@
     "url": "https://www.amazon.it/dp/B0DKLVWZPF",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 54.99,
-    "usual": 93.66,
     "low": 54.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 54.99,
+    "usual": 93.66
   },
   {
     "category": "smarthome",
@@ -681,10 +681,10 @@
     "url": "https://www.amazon.fr/dp/B0GSH67WFW",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 59.99,
-    "usual": 125.16,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.99,
+    "usual": 125.16
   },
   {
     "category": "smarthome",
@@ -693,10 +693,10 @@
     "url": "https://www.amazon.fr/dp/B0F95PFKY4",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 86.99,
-    "usual": 175.88,
     "low": 86.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 86.99,
+    "usual": 175.82
   },
   {
     "category": "smarthome",
@@ -705,10 +705,10 @@
     "url": "https://www.amazon.fr/dp/B0DX8B9K9S",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 64.99,
-    "usual": 119.91,
     "low": 64.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 64.99,
+    "usual": 119.88
   },
   {
     "category": "smarthome",
@@ -717,10 +717,10 @@
     "url": "https://www.amazon.fr/dp/B0C2RSJHS6",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 44.99,
-    "usual": 82.52,
     "low": 44.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 44.99,
+    "usual": 82.52
   },
   {
     "category": "smarthome",
@@ -729,10 +729,10 @@
     "url": "https://www.amazon.fr/dp/B0GGVW3BX9",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 86.58,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 86.58
   },
   {
     "category": "smarthome",
@@ -741,10 +741,10 @@
     "url": "https://www.amazon.fr/dp/B0DKLFHZDH",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 54.99,
-    "usual": 92.9,
     "low": 54.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 54.99,
+    "usual": 92.9
   },
   {
     "category": "smarthome",
@@ -753,10 +753,10 @@
     "url": "https://www.amazon.fr/dp/B09K1HJLZK",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 69.99,
-    "usual": 113.65,
     "low": 69.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.99,
+    "usual": 113.65
   },
   {
     "category": "smarthome",
@@ -765,10 +765,10 @@
     "url": "https://www.amazon.fr/dp/B0CW4HD359",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 53.99,
-    "usual": 86.41,
     "low": 47.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 53.99,
+    "usual": 86.41
   },
   {
     "category": "smarthome",
@@ -777,10 +777,10 @@
     "url": "https://www.amazon.fr/dp/B0G2CXTTXB",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 49.99,
-    "usual": 77.42,
     "low": 49.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.99,
+    "usual": 77.42
   },
   {
     "category": "smarthome",
@@ -789,9 +789,520 @@
     "url": "https://www.amazon.fr/dp/B0F6436L5P",
     "deal": true,
     "checked": "2026-12-26",
-    "price": 89.99,
-    "usual": 139.12,
     "low": 89.99,
+    "low_days": 365,
+    "price": 89.99,
+    "usual": 139.12
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Sonnette vidéo 2K Plus secteur (nouvelle gén.)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0F9CGS316",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.99,
+    "usual": 139.08,
+    "low": 89.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Caméra extérieure 2K secteur (Outdoor Camera 2K, nouvelle gén.)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FZPMNPCC",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 49.99,
+    "usual": 77.06,
+    "low": 49.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Blink Cámara con foco cableada Arc 2K+ con 2 cámaras Mini 2K+ y soporte",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GSH67WFW",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 59.99,
+    "usual": 125.09,
+    "low": 59.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Blink Cámara Outdoor 2K+ (última gen.), Pack de 3 con Sync Module Core",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F95PFKY4",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 86.99,
+    "usual": 175.9,
+    "low": 86.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Cámara exterior Plus 2K PoE (Outdoor Camera Plus, última gen.)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DX88JGM6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 64.99,
+    "usual": 119.77,
+    "low": 64.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Echo Spot, Azul",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0C2RSJHS6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 44.55,
+    "usual": 80.74,
+    "low": 44.55,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Mirilla digital 2K (Peephole Camera, última gen.), puerta 32,5-60 mm",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GGVW3BX9",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 49.99,
+    "usual": 87.33,
+    "low": 49.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Echo Dot Max (última generación), Amatista",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DKLDMHYB",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 54.46,
+    "usual": 90.9,
+    "low": 54.46,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Cámara Plus con luces y enchufe (Spotlight Cam Plus), HD",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09K1HJLZK",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 69.99,
+    "usual": 113.62,
+    "low": 69.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videocamera Plus HD con faretti con alimentatore",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09K1HJLZK",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 69.99,
+    "usual": 108.77,
+    "low": 69.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videocitofono 2K Plus cablato (ultimo modello) con alimentatore",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F9CGS316",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.99,
+    "usual": 139.21,
+    "low": 89.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videocitofono 2K Plus a batteria (ultimo modello)",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F6436L5P",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.99,
+    "usual": 139.2,
+    "low": 89.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring videocamera esterna 2K (ultimo modello), a batteria",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FZPWYP5Q",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 49.99,
+    "usual": 77.28,
+    "low": 49.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Echo Show 8 (ultimo modello), Schermo HD da 8,7\", Bianco ghiaccio",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DTQWYZFF",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.0,
+    "usual": 164.99,
+    "low": 109.0,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Intercom Video (ultimo modello)",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DMTVGZL3",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 47.99,
+    "usual": 72.49,
+    "low": 47.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "EZVIZ DL03 PRO Serratura Perimetrale Smart",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DHCY6DPH",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 104.29,
+    "usual": 153.59,
+    "other_seller": true,
+    "low": 103.33,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Govee Curtain Lights 3x2m, Tenda LED Intelligente, 1040 LEDs, IP65",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D1TVH5XF",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 169.99,
+    "usual": 249.39,
+    "other_seller": true,
+    "low": 169.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Kindle Colorsoft (modello 2024), 16 GB, Nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CX8MQF7R",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 164.0,
+    "usual": 239.55,
+    "low": 164.0,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videocamera 2K con proiettori cablata (ultimo modello)",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FZPNJQVY",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 159.33,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Echo Show 8 (nouvelle génération), Écran HD 8,7\", Graphite",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DTQF1MQT",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 166.52,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Intercom Video (nouvelle gén.)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DMTVGZL3",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 47.99,
+    "usual": 72.41,
+    "low": 47.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Kindle Colorsoft (modèle 2024), 16 Go, Noir",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CX8MQF7R",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 164.99,
+    "usual": 245.37,
+    "low": 164.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Caméra Floodlight 2K filaire (Floodlight Camera 2K, nouvelle gén.)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FZPQF3C6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 159.28,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Anker eufy HomeBase 3, S380 Expandable Memory, For Surveillance Camera",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0HB97WVDF",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 129.99,
+    "usual": 205.47,
+    "other_seller": true,
+    "low": 129.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Cámara exterior 2K (Outdoor Camera 2K, última gen.)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FZPWYP5Q",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 49.99,
+    "usual": 77.28,
+    "low": 49.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videotimbre 2K Plus con enchufe (última gen.)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F9CGS316",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.99,
+    "usual": 139.09,
+    "low": 89.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Videotimbre 2K Plus con batería (última gen.)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F6436L5P",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.99,
+    "usual": 139.05,
+    "low": 89.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Intercom Video (última gen.)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DMTVGZL3",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 47.99,
+    "usual": 72.52,
+    "low": 47.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Echo Show 8 (última generación), Pantalla HD de 8,7\", Gris grafito",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DTQF1MQT",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 164.56,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Amazon Kindle Colorsoft (modelo de 2024), 16 GB, Negro",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CX8MQF7R",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 164.0,
+    "usual": 242.23,
+    "low": 164.0,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Ring Cámara 2K con focos (Floodlight Camera 2K), cableada (última generación)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FZPQF3C6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 159.27,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Anker eufy S340 3K Camara vigilancia WiFi Exterior Solar solocam",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0HC1WVJBJ",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.99,
+    "usual": 158.89,
+    "other_seller": true,
+    "low": 109.99,
+    "low_days": 365
+  },
+  {
+    "category": "smarthome",
+    "name": "Philips Hue Secure Cámara de Vigilancia de Sobremesa con Cable, Blanco",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CDM9PXYQ",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 95.98,
+    "usual": 138.64,
+    "low": 95.98,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "D-Link DWM-314-G 5G M2M VPN Router (Robuster Industrie 5G NR Router, Dual-SIM",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B00PS05DI6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 181.3,
+    "usual": 300.28,
+    "low": 181.3,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "Samsung Flap Leather Cover EF-VF721 für das Galaxy Z Flip4",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BNT48TBZ",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 39.9,
+    "usual": 64.16,
+    "other_seller": true,
+    "low": 39.9,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "CORSAIR FRAME 4000D RS ARGB Modulares Mid-Tower ATX PC-Gehäuse",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DFJ9PKK4",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 59.9,
+    "usual": 87.81,
+    "low": 59.9,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "SANDISK Extreme PRO SD UHS-II V90 Karte mit 128 GB (Lesegeschwindigkeiten von",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GQZRGKPB",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 192.99,
+    "usual": 277.47,
+    "low": 168.99,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "ASUS TUF GAMING B760M-PLUS II (Socket 1700/B760/DDR5/S-ATA 6Gb/s/Micro ATX)",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CSP3MCW4",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 96.68,
+    "usual": 187.44,
+    "low": 96.68,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "networking",
+    "name": "SANDISK Extreme PRO Scheda SD UHS-II, 128 GB, lettura fino a 310 MB/s",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GQZRGKPB",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 193.7,
+    "usual": 329.88,
+    "low": 177.33,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "ASUS ROG Azoth Extreme Gaming-Tastatur FR-Layout Schwarz",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D9MGZCQ6",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 369.0,
+    "usual": 616.87,
+    "low": 369.0,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "ASUS PRIME H610M-E-CSM, Scheda Madre Intel Micro ATX, Slot DDR5, Nera",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0C9YNBCCC",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 50.64,
+    "usual": 81.5,
+    "other_seller": true,
+    "low": 50.64,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "SANDISK Extreme PRO Scheda SD UHS-II, 256 GB, lettura fino a 300 MB/s",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0H1WPF6SV",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 268.99,
+    "usual": 411.72,
+    "low": 242.93,
     "low_days": 365
   }
 ]

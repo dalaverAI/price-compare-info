@@ -137,6 +137,8 @@ def update(finds, state):
         if not seen or seen["checked"][:10] < item["checked"]:
             continue
         before = dict(item)
+        if "usual_cap" in item and seen["usual"]:
+            seen = {**seen, "usual": min(seen["usual"], item["usual_cap"])}
         for name in ("price", "usual", "other_seller"):
             item.pop(name, None)
         item.update(figures(seen))
@@ -154,11 +156,16 @@ def add_new(finds, state, new):
     added = 0
     for key, deal in new.items():
         seen, code = state.get(key), key.split()[0]
+        cap = deal.get("usual")         # the scanner's own, lower usual price, when the average isn't real
+        if seen and cap and seen["usual"] and seen["usual"] > 1.2 * cap:
+            seen, cap = {**seen, "usual": cap}, {"usual_cap": cap}
+        else:
+            cap = {}
         category = seen and category_of(deal, seen["type"])
         if not category or not seen["title"] or not costs(seen, NEW_DEAL) or (code, seen["family"]) in families:
             continue
         finds.append({"category": category, "name": short(seen["title"]), "shop": f"Amazon.{code}",
-                      "url": f"https://www.amazon.{code}/dp/{deal['asin']}", **figures(seen)})
+                      "url": f"https://www.amazon.{code}/dp/{deal['asin']}", **cap, **figures(seen)})
         families.add((code, seen["family"]))
         added += 1
     return added

@@ -35,19 +35,22 @@ CATS = {  # name EN, name DE, "see all" EN, "see all" DE
     "sports": ("Sports and outdoor", "Sport und Outdoor", "See all sports and outdoor", "Alle Funde: Sport und Outdoor"),
     "luggage": ("Luggage", "Reisegepäck", "See all luggage", "Alle Funde: Reisegepäck"),
     "beauty": ("Beauty", "Beauty", "See all beauty", "Alle Funde: Beauty"),
+    "perfumes": ("Perfumes", "Parfum", "See all perfumes", "Alle Parfums"),
+    "designer": ("Designer", "Designer", "See all designer finds", "Alle Designer-Funde"),
+    "ski": ("Ski equipment", "Skiausrüstung", "See all ski equipment", "Alle Skiausrüstungs-Funde"),
 }
 TEXT = {
     "en": dict(front="Best find in each category", lead="One pick per category. Open a category to see everything found so far.",
                h="All finds", top="Top find", on="On offer, checked {d}", old="Offer may have ended, last checked {d}", off="No offer when checked {d}",
                usual="Usual price", low="Best price in {n} days", year="Best price in a year", seen="Price at {shop} on {d}. It may have changed.",
                photo="Photo", cut="background removed", empty="No offers right now:", spotted="Found at {shop}.", link="See today's price", none="No find yet",
-               other="Sold by another seller on Amazon, not by Amazon itself.",
+               other="Not sold by {shop} itself, see the seller at the shop.",
                note="Prices change fast. Check the price, seller and condition at the shop before you buy."),
     "de": dict(front="Der beste Fund je Kategorie", lead="Ein Tipp pro Kategorie. Öffnen Sie eine Kategorie, um alle bisherigen Funde zu sehen.",
                h="Alle Funde", top="Top-Fund", on="Im Angebot, geprüft am {d}", old="Angebot evtl. beendet, zuletzt geprüft am {d}", off="Kein Angebot bei Prüfung am {d}",
                usual="Üblicher Preis", low="Bester Preis in {n} Tagen", year="Bester Preis in einem Jahr", seen="Preis bei {shop} am {d}. Er kann sich geändert haben.",
                photo="Foto", cut="freigestellt", empty="Zurzeit keine Angebote:", spotted="Gefunden bei {shop}.", link="Heutigen Preis ansehen", none="Noch kein Fund",
-               other="Verkauft von einem anderen Händler auf Amazon, nicht von Amazon selbst.",
+               other="Nicht von {shop} selbst verkauft, siehe Händler im Shop.",
                note="Preise ändern sich schnell. Prüfen Sie Preis, Verkäufer und Zustand vor dem Kauf im Shop."),
 }
 # Our own simple drawings, so no shop or brand photos are copied.
@@ -73,6 +76,9 @@ ART.update({
     "sports": '<path d="M74 70h52"/><rect x="58" y="44" width="16" height="52" rx="5"/><rect x="126" y="44" width="16" height="52" rx="5"/><path d="M46 58v24M154 58v24"/>',
     "luggage": '<rect x="64" y="40" width="72" height="74" rx="8"/><path d="M84 40V22h32v18M84 54v46M100 54v46M116 54v46"/>',
     "beauty": '<rect x="78" y="60" width="44" height="56" rx="7"/><rect x="88" y="42" width="24" height="18"/><path d="M94 42V26h22"/>',
+    "perfumes": '<rect x="66" y="56" width="68" height="60" rx="8"/><rect x="88" y="38" width="24" height="18"/><rect x="84" y="22" width="32" height="16" rx="3"/><path d="M80 84h40"/>',
+    "designer": '<path d="M54 56h92l10 58H44z"/><path d="M76 56V44a24 24 0 0 1 48 0v12"/>',
+    "ski": '<path d="M62 22l66 92M138 22l-66 92"/><path d="M128 114c6 4 12 2 14-4M72 114c-6 4-12 2-14-4"/><circle cx="62" cy="22" r="3"/><circle cx="138" cy="22" r="3"/>',
 })
 START, END = "<!-- finds -->", "<!-- /finds -->"
 
@@ -128,7 +134,7 @@ def details(i, lang):
     name = html.escape(i.get("name_de", i["name"]) if lang == "de" else i["name"])
     seen = t["seen"].format(shop=shop, d=day(i["checked"], lang)) if "price" in i else t["spotted"].format(shop=shop)
     return (f'<h3>{name}</h3>{prices(i, lang)}{status(i, lang)}'
-            f'<a class="go" href="{html.escape(i["url"])}" rel="nofollow noopener">{t["link"]} →</a><p class="seen">{seen}{" " + t["other"] if i.get("other_seller") else ""}</p>')
+            f'<a class="go" href="{html.escape(i["url"])}" rel="nofollow noopener">{t["link"]} →</a><p class="seen">{seen}{" " + t["other"].format(shop=shop) if i.get("other_seller") else ""}</p>')
 
 def results(finds, lang):
     cards = ""

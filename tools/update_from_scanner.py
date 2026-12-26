@@ -33,6 +33,7 @@ CATEGORIES = {
     "Cameras, watches and PC gear": "cameras", "High-end kids": "kids", "Power tools": "tools",
     "Le Creuset and Smeg": "kitchen", "Smart home": "smarthome", "Networking and storage": "networking", "PC parts": "pcparts",
     "Musical instruments": "music", "Garden": "garden", "Sports and outdoor": "sports", "Luggage": "luggage", "Beauty": "beauty",
+    "Perfumes": "perfumes", "Designer": "designer", "Ski equipment": "ski",
 }
 
 

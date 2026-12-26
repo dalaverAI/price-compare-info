@@ -31,7 +31,7 @@ BY_TYPE = [(r"PHONE$", "phones"), (r"NOTEBOOK", "laptops"), (r"TABLET", "tablets
 MIXED = {"Phones and tablets": "phones", "Laptops": "laptops", "TVs, headphones, Dyson and consoles": "home"}
 CATEGORIES = {
     "Cameras, watches and PC gear": "cameras", "High-end kids": "kids", "Power tools": "tools",
-    "Large appliances": "appliances", "Smart home": "smarthome", "Networking and storage": "networking", "PC parts": "pcparts",
+    "Smart home": "smarthome", "Networking and storage": "networking", "PC parts": "pcparts",
     "Musical instruments": "music", "Garden": "garden", "Sports and outdoor": "sports", "Luggage": "luggage", "Beauty": "beauty",
 }
 

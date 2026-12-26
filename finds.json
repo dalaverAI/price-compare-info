@@ -21,8 +21,7 @@
       "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold8_rear.jpg"
     },
     "price": 2589.0,
-    "usual": 2333.04,
-    "best": true
+    "usual": 2333.04
   },
   {
     "category": "tablets",
@@ -47,6 +46,106 @@
       "note": "Photo shows the earlier M2 model in the same size.",
       "note_de": "Das Foto zeigt das frühere M2-Modell in derselben Größe."
     },
+    "best": true
+  },
+  {
+    "category": "phones",
+    "name": "Xiaomi 14T 12+256 Blue",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0D5R68TF8",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 452.99,
+    "usual": 767.33,
+    "low": 452.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "audio",
+    "name": "Beats Studio Buds+ Écouteurs, 36 h d'autonomie",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0C384VMY2",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 89.0,
+    "usual": 146.26,
+    "low": 89.0,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "audio",
+    "name": "Beats Powerbeats Fit Écouteurs sans fil",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FPNX9SCT",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 109.0,
+    "usual": 177.26,
+    "low": 109.0,
+    "low_days": 365
+  },
+  {
+    "category": "audio",
+    "name": "Bose SoundLink Flex Tragbarer Bluetooth Lautsprecher (2. Gen.)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DPN69X2V",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 99.95,
+    "usual": 158.92,
+    "low": 99.0,
+    "low_days": 365
+  },
+  {
+    "category": "home",
+    "name": "roborock F25 Steam Set Nass Trockensauger mit Dampf, 180 °C Dampfmopp",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0HKJKJWN2",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 349.0,
+    "usual": 552.93,
+    "low": 349.0,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "home",
+    "name": "DREAME AirStyle Pro 2, 7-in-1-Hairstyler, Schnelltrocknend",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GX2BLWJV",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 159.0,
+    "usual": 239.08,
+    "low": 159.0,
+    "low_days": 365
+  },
+  {
+    "category": "home",
+    "name": "roborock F25 Aspirateur Laveur Senza Fili 20k Pa,Design 180° à Plat",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FK4LW5W2",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 179.0,
+    "usual": 265.17,
+    "low": 179.0,
+    "low_days": 365
+  },
+  {
+    "category": "laptops",
+    "name": "Samsung Galaxy Book4 Edge 15,6\", Snapdragon X Plus, PC 256 Go, Gris Glacier",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0G1TMT383",
+    "deal": true,
+    "checked": "2026-12-26",
+    "price": 590.85,
+    "usual": 819.63,
+    "low": 569.0,
+    "low_days": 365,
     "best": true
   }
 ]

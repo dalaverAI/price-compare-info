@@ -24,6 +24,7 @@ MAX_READS = 60
 NEW_DEAL, OFFER = 0.7, 0.85             # a new deal, and an item still on offer, cost at most this much of the usual price
 MAX_AGE = timedelta(hours=48)           # of a deal the scanner found, to be added
 REMOVE_AFTER = timedelta(days=7)
+LISTING_ONLY = "Far below other listings of the same model"     # no earlier price of its own, and often an unknown seller
 BY_TYPE = [(r"PHONE$", "phones"), (r"NOTEBOOK", "laptops"), (r"TABLET", "tablets"), (r"CONSOLE", "consoles"),
            (r"HEADPHONE|SPEAKER|SOUND|EARBUD", "audio"), (r"TELEVISION|PROJECTOR", "tv")]
 # The scanner's categories. The first three are split by product type.
@@ -88,6 +89,8 @@ def new_deals(scanner, state, listed, skip):
     now, new = datetime.now(timezone.utc), {}
     for deal in load(scanner / "deals.json", []):
         key = f"{deal['site']} {deal['asin']}"
+        if deal["kind"] == LISTING_ONLY:
+            continue
         if key not in listed and deal["asin"] not in skip and now - datetime.fromisoformat(deal["found"]) <= MAX_AGE\
                 and state.get(key, {}).get("read", "")[:16] < deal["found"][:16]:
             new[key] = deal

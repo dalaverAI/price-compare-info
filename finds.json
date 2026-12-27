@@ -47,8 +47,7 @@
       "note": "Photo shows the earlier M2 model in the same size.",
       "note_de": "Das Foto zeigt das frühere M2-Modell in derselben Größe."
     },
-    "ended": "2026-12-26",
-    "best": true
+    "ended": "2026-12-26"
   },
   {
     "category": "phones",
@@ -73,7 +72,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 214.51
+    "usual": 214.47
   },
   {
     "category": "audio",
@@ -123,7 +122,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 263.29,
+    "usual": 263.07,
     "other_seller": true,
     "best": true
   },
@@ -291,7 +290,7 @@
     "low": 1080.26,
     "low_days": 365,
     "price": 1099.39,
-    "usual": 2014.7,
+    "usual": 2012.0,
     "other_seller": true
   },
   {
@@ -331,7 +330,7 @@
     "low": 665.84,
     "low_days": 365,
     "price": 666.0,
-    "usual": 1002.65
+    "usual": 1002.35
   },
   {
     "category": "smarthome",
@@ -368,7 +367,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 113.67
+    "usual": 113.55
   },
   {
     "category": "smarthome",
@@ -416,7 +415,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.06
+    "usual": 91.96
   },
   {
     "category": "smarthome",
@@ -428,7 +427,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.73
+    "usual": 112.66
   },
   {
     "category": "smarthome",
@@ -514,7 +513,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.21
+    "usual": 72.14
   },
   {
     "category": "smarthome",
@@ -538,7 +537,7 @@
     "low": 115.0,
     "low_days": 365,
     "price": 119.0,
-    "usual": 174.4
+    "usual": 174.24
   },
   {
     "category": "smarthome",
@@ -550,7 +549,7 @@
     "low": 66.66,
     "low_days": 365,
     "price": 70.52,
-    "usual": 102.14
+    "usual": 101.97
   },
   {
     "category": "smarthome",
@@ -574,7 +573,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.77
+    "usual": 124.62
   },
   {
     "category": "smarthome",
@@ -707,7 +706,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.71
+    "usual": 119.57
   },
   {
     "category": "smarthome",
@@ -731,7 +730,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.46
+    "usual": 86.38
   },
   {
     "category": "smarthome",
@@ -743,7 +742,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.74
+    "usual": 92.63
   },
   {
     "category": "smarthome",
@@ -755,7 +754,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.47
+    "usual": 113.36
   },
   {
     "category": "smarthome",
@@ -803,7 +802,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.91
+    "usual": 138.78
   },
   {
     "category": "smarthome",
@@ -827,7 +826,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.84
+    "usual": 124.74
   },
   {
     "category": "smarthome",
@@ -851,7 +850,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.6
+    "usual": 119.47
   },
   {
     "category": "smarthome",
@@ -875,7 +874,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.23
+    "usual": 87.16
   },
   {
     "category": "smarthome",
@@ -899,7 +898,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.47
+    "usual": 113.36
   },
   {
     "category": "smarthome",
@@ -923,7 +922,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.04
+    "usual": 138.92
   },
   {
     "category": "smarthome",
@@ -971,7 +970,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.39
+    "usual": 72.32
   },
   {
     "category": "smarthome",
@@ -1009,7 +1008,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 239.3
+    "usual": 239.11
   },
   {
     "category": "smarthome",
@@ -1021,7 +1020,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.17
+    "usual": 159.04
   },
   {
     "category": "smarthome",
@@ -1033,7 +1032,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 166.32
+    "usual": 166.16
   },
   {
     "category": "smarthome",
@@ -1069,7 +1068,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.11
+    "usual": 158.99
   },
   {
     "category": "smarthome",
@@ -1081,7 +1080,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 205.34,
+    "usual": 205.25,
     "other_seller": true
   },
   {
@@ -1094,7 +1093,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.19
+    "usual": 77.12
   },
   {
     "category": "smarthome",
@@ -1106,7 +1105,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.93
+    "usual": 138.8
   },
   {
     "category": "smarthome",
@@ -1118,7 +1117,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.88
+    "usual": 138.76
   },
   {
     "category": "smarthome",
@@ -1130,7 +1129,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.42
+    "usual": 72.35
   },
   {
     "category": "smarthome",
@@ -1142,7 +1141,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 164.4
+    "usual": 164.27
   },
   {
     "category": "smarthome",
@@ -1191,7 +1190,7 @@
     "low": 95.98,
     "low_days": 365,
     "price": 95.98,
-    "usual": 138.52
+    "usual": 138.43
   },
   {
     "category": "networking",
@@ -1203,7 +1202,7 @@
     "low": 181.3,
     "low_days": 365,
     "price": 181.3,
-    "usual": 299.95
+    "usual": 299.71
   },
   {
     "category": "networking",
@@ -1215,7 +1214,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 64.05,
+    "usual": 63.97,
     "other_seller": true
   },
   {
@@ -1252,7 +1251,7 @@
     "low": 96.68,
     "low_days": 365,
     "price": 96.68,
-    "usual": 187.25
+    "usual": 187.11
   },
   {
     "category": "networking",
@@ -1276,7 +1275,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 616.15
+    "usual": 615.87
   },
   {
     "category": "networking",
@@ -1288,7 +1287,7 @@
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 81.42,
+    "usual": 81.36,
     "other_seller": true
   },
   {
@@ -1301,7 +1300,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 411.27
+    "usual": 410.92
   },
   {
     "category": "networking",
@@ -1390,7 +1389,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 79.97
+    "usual": 79.93
   },
   {
     "category": "networking",
@@ -1443,7 +1442,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 162.81
+    "usual": 162.57
   },
   {
     "category": "pcparts",
@@ -1479,7 +1478,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 135.4,
+    "usual": 135.36,
     "other_seller": true
   },
   {
@@ -1517,7 +1516,7 @@
     "low": 33.56,
     "low_days": 365,
     "price": 43.03,
-    "usual": 101.49,
+    "usual": 101.35,
     "other_seller": true
   },
   {
@@ -1704,7 +1703,7 @@
     "low": 95.27,
     "low_days": 365,
     "price": 95.27,
-    "usual": 141.67
+    "usual": 141.55
   },
   {
     "category": "music",
@@ -1716,7 +1715,7 @@
     "low": 104.99,
     "low_days": 365,
     "price": 110.54,
-    "usual": 160.15
+    "usual": 160.07
   },
   {
     "category": "music",
@@ -1754,7 +1753,7 @@
     "low": 274.86,
     "low_days": 365,
     "price": 275.41,
-    "usual": 496.79,
+    "usual": 496.46,
     "other_seller": true
   },
   {
@@ -1767,7 +1766,7 @@
     "low": 186.08,
     "low_days": 365,
     "price": 186.08,
-    "usual": 306.62
+    "usual": 306.31
   },
   {
     "category": "music",
@@ -1937,11 +1936,11 @@
     "url": "https://www.amazon.de/dp/B0CKFL4HQH",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 149.99,
+    "low_days": 365,
     "price": 169.0,
     "usual": 280.09,
-    "other_seller": true,
-    "low": 149.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -1950,10 +1949,10 @@
     "url": "https://www.amazon.de/dp/B09ZTZ6RNB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 112.36,
-    "usual": 170.54,
     "low": 112.36,
-    "low_days": 365
+    "low_days": 365,
+    "price": 112.36,
+    "usual": 170.54
   },
   {
     "category": "garden",
@@ -1962,10 +1961,10 @@
     "url": "https://www.amazon.de/dp/B07ZRXZKDH",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 57.89,
-    "usual": 84.0,
     "low": 52.1,
-    "low_days": 365
+    "low_days": 365,
+    "price": 57.89,
+    "usual": 84.0
   },
   {
     "category": "garden",
@@ -1974,10 +1973,10 @@
     "url": "https://www.amazon.de/dp/B08DJ8JDMB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 58.03,
-    "usual": 83.89,
     "low": 56.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 58.03,
+    "usual": 83.89
   },
   {
     "category": "garden",
@@ -1986,11 +1985,11 @@
     "url": "https://www.amazon.it/dp/B081NW2LVG",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 63.48,
+    "low_days": 365,
     "price": 63.48,
     "usual": 104.25,
-    "other_seller": true,
-    "low": 63.48,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -1999,10 +1998,10 @@
     "url": "https://www.amazon.it/dp/B06XVGHDVV",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 80.04,
-    "usual": 129.74,
     "low": 80.04,
-    "low_days": 365
+    "low_days": 365,
+    "price": 80.04,
+    "usual": 129.74
   },
   {
     "category": "garden",
@@ -2011,10 +2010,10 @@
     "url": "https://www.amazon.it/dp/B06X997WDQ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 94.71,
-    "usual": 152.61,
     "low": 91.44,
-    "low_days": 365
+    "low_days": 365,
+    "price": 94.71,
+    "usual": 152.61
   },
   {
     "category": "garden",
@@ -2023,11 +2022,11 @@
     "url": "https://www.amazon.it/dp/B07TC2Y6FT",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 114.95,
+    "low_days": 365,
     "price": 126.44,
     "usual": 199.66,
-    "other_seller": true,
-    "low": 114.95,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -2036,10 +2035,10 @@
     "url": "https://www.amazon.it/dp/B01LYA0T9B",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 53.17,
-    "usual": 82.62,
     "low": 53.17,
-    "low_days": 365
+    "low_days": 365,
+    "price": 53.17,
+    "usual": 82.62
   },
   {
     "category": "garden",
@@ -2048,9 +2047,144 @@
     "url": "https://www.amazon.it/dp/B07CXTG7JY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 57.25,
-    "usual": 87.35,
     "low": 57.25,
+    "low_days": 365,
+    "price": 57.25,
+    "usual": 87.35
+  },
+  {
+    "category": "tablets",
+    "name": "Samsung SM-X110 Galaxy Tab A9 8.7'' Wi-FI 8GB RAM 128GB Graphite EU",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CP18XF4Z",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 154.79,
+    "usual": 250.04,
+    "other_seller": true,
+    "low": 154.79,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "garden",
+    "name": "Keter Baule Samoa Coffre d'extérieur 116,4 x 44,7 x 57 cm en résine anthracite",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B093H37MGR",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 57.86,
+    "usual": 95.14,
+    "low": 57.86,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Campingaz Tour & Grill CV Plus, BBQ de Camping Portable 3-en-1, 2,4 kW",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CF2CQ8PZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 119.9,
+    "usual": 189.55,
+    "low": 107.89,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Kis 9726000 0616 02 Linear Armoire Range-Balais Plastique Gris Clair/Noir 68 x",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B00URUWIV2",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.0,
+    "usual": 91.7,
+    "low": 59.0,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Gardena Tondeuse Robot SILENO minimo 250 m²",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B08LVZKXNY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 341.93,
+    "usual": 517.39,
+    "low": 326.88,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "RYOBI Taille-Haies Bras Articulé 18V One+ 50 cm OHT1850X (sans Batterie)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B006NYH6IG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 71.6,
+    "usual": 104.7,
+    "low": 71.58,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "STIHL Rail R 40 cm/16\" 1,3 mm/0,050\" 325\" 3005 000 7013",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B087KNXH3L",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 58.98,
+    "usual": 84.5,
+    "other_seller": true,
+    "low": 58.98,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks GD40BV Soplador Aspirador de Hojas a Batería con Motor sin",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B00M1QJSFE",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 63.47,
+    "usual": 114.8,
+    "low": 63.47,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Fiskars Podadera con yunque para madera seca y dura",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B017D2JANA",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 52.55,
+    "usual": 88.45,
+    "low": 52.55,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks G40HT61K2 Cortasetos a Batería, Cuchillas de Doble Acción 61 cm",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0797J6CJG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 98.97,
+    "usual": 165.98,
+    "low": 98.19,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks G40ABK2 Soplador de Hojas a Batería Axial, con Control de Crucero",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B06XVGHDVV",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 75.25,
+    "usual": 113.77,
+    "low": 69.94,
     "low_days": 365
   }
 ]

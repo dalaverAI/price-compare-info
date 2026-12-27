@@ -47,7 +47,8 @@
       "note": "Photo shows the earlier M2 model in the same size.",
       "note_de": "Das Foto zeigt das frühere M2-Modell in derselben Größe."
     },
-    "ended": "2026-12-26"
+    "ended": "2026-12-26",
+    "best": true
   },
   {
     "category": "phones",
@@ -59,7 +60,7 @@
     "low": 371.03,
     "low_days": 365,
     "price": 371.03,
-    "usual": 764.07,
+    "usual": 762.82,
     "best": true
   },
   {
@@ -132,13 +133,11 @@
     "name": "LE CREUSET Signature Hohe Brat- und Servierpfanne aus Gusseisen",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DT1HKRG2",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 144.55,
     "low_days": 365,
-    "price": 144.55,
-    "usual": 217.54,
-    "other_seller": true
+    "ended": "2026-12-27"
   },
   {
     "category": "kitchen",
@@ -173,10 +172,10 @@
     "url": "https://www.amazon.it/dp/B0FHH24GG2",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 338.06,
+    "low": 333.03,
     "low_days": 365,
-    "price": 338.07,
-    "usual": 487.95,
+    "price": 333.03,
+    "usual": 487.39,
     "other_seller": true
   },
   {
@@ -215,7 +214,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 178.41,
-    "usual": 160.64,
+    "usual": 160.77,
     "other_seller": true
   },
   {
@@ -440,7 +439,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 156.72,
+    "usual": 156.4,
     "other_seller": true
   },
   {
@@ -562,7 +561,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 156.72
+    "usual": 156.42
   },
   {
     "category": "smarthome",
@@ -610,7 +609,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 113.9
+    "usual": 113.59
   },
   {
     "category": "smarthome",
@@ -646,7 +645,7 @@
     "low": 239.99,
     "low_days": 365,
     "price": 239.99,
-    "usual": 417.18,
+    "usual": 416.59,
     "other_seller": true
   },
   {
@@ -815,7 +814,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.81
+    "usual": 76.65
   },
   {
     "category": "smarthome",
@@ -839,7 +838,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.07
+    "usual": 174.54
   },
   {
     "category": "smarthome",
@@ -959,7 +958,7 @@
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 164.43
+    "usual": 164.07
   },
   {
     "category": "smarthome",
@@ -1166,7 +1165,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.77
+    "usual": 158.52
   },
   {
     "category": "smarthome",
@@ -1242,7 +1241,7 @@
     "low": 168.99,
     "low_days": 365,
     "price": 192.99,
-    "usual": 276.73
+    "usual": 276.36
   },
   {
     "category": "networking",
@@ -1315,7 +1314,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 190.99,
-    "usual": 330.73,
+    "usual": 330.21,
     "other_seller": true
   },
   {
@@ -1417,7 +1416,7 @@
     "low": 140.75,
     "low_days": 365,
     "price": 140.75,
-    "usual": 285.69,
+    "usual": 285.32,
     "other_seller": true,
     "best": true
   },
@@ -1457,7 +1456,7 @@
     "low": 65.44,
     "low_days": 365,
     "price": 65.44,
-    "usual": 109.92
+    "usual": 109.85
   },
   {
     "category": "pcparts",
@@ -1469,7 +1468,7 @@
     "low": 107.84,
     "low_days": 365,
     "price": 117.65,
-    "usual": 196.32
+    "usual": 196.04
   },
   {
     "category": "pcparts",
@@ -1494,7 +1493,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 144.51,
+    "usual": 144.29,
     "other_seller": true
   },
   {
@@ -1507,7 +1506,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 206.59
+    "usual": 206.01
   },
   {
     "category": "pcparts",
@@ -1571,7 +1570,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 125.99,
-    "usual": 249.05,
+    "usual": 248.31,
     "other_seller": true
   },
   {
@@ -1596,7 +1595,7 @@
     "low": 67.35,
     "low_days": 365,
     "price": 69.99,
-    "usual": 105.18,
+    "usual": 105.08,
     "other_seller": true
   },
   {
@@ -1621,7 +1620,7 @@
     "low": 177.17,
     "low_days": 365,
     "price": 177.17,
-    "usual": 259.0
+    "usual": 258.58
   },
   {
     "category": "pcparts",
@@ -1681,8 +1680,8 @@
     "checked": "2026-12-27",
     "low": 78.79,
     "low_days": 365,
-    "price": 79.58,
-    "usual": 127.47
+    "price": 78.97,
+    "usual": 127.3
   },
   {
     "category": "pcparts",
@@ -1793,7 +1792,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 224.68
+    "usual": 224.43
   },
   {
     "category": "music",
@@ -2201,8 +2200,7 @@
     "low": 786.66,
     "low_days": 365,
     "price": 786.66,
-    "usual": 1227.57,
-    "best": true
+    "usual": 1227.57
   },
   {
     "category": "sports",
@@ -2380,7 +2378,7 @@
     "low": 39.95,
     "low_days": 365,
     "price": 39.95,
-    "usual": 91.47
+    "usual": 91.27
   },
   {
     "category": "sports",
@@ -2404,7 +2402,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 210.02
+    "usual": 209.67
   },
   {
     "category": "sports",
@@ -2424,13 +2422,14 @@
     "name": "SHIMANO XT SM-RT86 - Rotore a 6 bulloni, 180 mm",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0BXGF3NDX",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 55.83,
     "low_days": 365,
-    "price": 55.84,
-    "usual": 87.49,
-    "other_seller": true
+    "price": 82.55,
+    "usual": 87.36,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "sports",
@@ -2442,7 +2441,7 @@
     "low": 141.99,
     "low_days": 365,
     "price": 154.99,
-    "usual": 234.08
+    "usual": 233.68
   },
   {
     "category": "sports",
@@ -2466,7 +2465,7 @@
     "low": 62.4,
     "low_days": 365,
     "price": 62.98,
-    "usual": 92.87
+    "usual": 92.77
   },
   {
     "category": "sports",
@@ -2502,7 +2501,7 @@
     "low": 54.34,
     "low_days": 365,
     "price": 60.0,
-    "usual": 86.13,
+    "usual": 86.01,
     "other_seller": true
   },
   {
@@ -2515,7 +2514,7 @@
     "low": 70.99,
     "low_days": 365,
     "price": 70.99,
-    "usual": 101.69
+    "usual": 101.6
   },
   {
     "category": "kids",
@@ -2535,14 +2534,11 @@
     "name": "Samsung SM-X110 Galaxy Tab A9 8.7'' Wi-Fi 8GB RAM 128GB Graphite EU",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CP18XF4Z",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 144.99,
     "low_days": 365,
-    "price": 144.99,
-    "usual": 353.51,
-    "other_seller": true,
-    "best": true
+    "ended": "2026-12-27"
   },
   {
     "category": "sports",
@@ -2580,7 +2576,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 201.61,
+    "usual": 201.43,
     "other_seller": true
   },
   {
@@ -2626,10 +2622,10 @@
     "url": "https://www.amazon.es/dp/B08FC3BXW8",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 50.76,
+    "low": 45.68,
     "low_days": 365,
-    "price": 50.76,
-    "usual": 97.31
+    "price": 45.68,
+    "usual": 97.12
   },
   {
     "category": "whisky",
@@ -2755,7 +2751,7 @@
     "low": 54.94,
     "low_days": 365,
     "price": 54.94,
-    "usual": 123.36,
+    "usual": 123.13,
     "best": true
   },
   {
@@ -2795,7 +2791,7 @@
     "low": 50.95,
     "low_days": 365,
     "price": 50.95,
-    "usual": 117.29,
+    "usual": 117.05,
     "best": true
   },
   {
@@ -2846,7 +2842,7 @@
     "low": 160.9,
     "low_days": 365,
     "price": 160.9,
-    "usual": 255.24
+    "usual": 254.73
   },
   {
     "category": "luggage",
@@ -2858,7 +2854,7 @@
     "low": 67.98,
     "low_days": 365,
     "price": 67.98,
-    "usual": 107.5
+    "usual": 107.35
   },
   {
     "category": "luggage",
@@ -2870,7 +2866,7 @@
     "low": 121.75,
     "low_days": 365,
     "price": 131.5,
-    "usual": 188.12
+    "usual": 187.8
   },
   {
     "category": "luggage",
@@ -2918,7 +2914,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 128.48
+    "usual": 128.31
   },
   {
     "category": "luggage",
@@ -2930,7 +2926,7 @@
     "low": 51.24,
     "low_days": 365,
     "price": 51.24,
-    "usual": 81.87
+    "usual": 81.77
   },
   {
     "category": "luggage",
@@ -2966,7 +2962,7 @@
     "low": 41.46,
     "low_days": 365,
     "price": 41.46,
-    "usual": 85.0,
+    "usual": 84.8,
     "other_seller": true
   },
   {
@@ -3015,7 +3011,7 @@
     "low": 159.99,
     "low_days": 365,
     "price": 159.99,
-    "usual": 262.07
+    "usual": 261.87
   },
   {
     "category": "beauty",
@@ -3039,7 +3035,7 @@
     "low": 37.69,
     "low_days": 365,
     "price": 37.69,
-    "usual": 57.56,
+    "usual": 57.5,
     "other_seller": true
   },
   {
@@ -3065,7 +3061,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 190.64
+    "usual": 190.32
   },
   {
     "category": "beauty",
@@ -3101,8 +3097,8 @@
     "checked": "2026-12-27",
     "low": 74.08,
     "low_days": 365,
-    "price": 74.08,
-    "usual": 136.17
+    "price": 81.0,
+    "usual": 136.08
   },
   {
     "category": "beauty",
@@ -3126,7 +3122,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 65.9
+    "usual": 65.88
   },
   {
     "category": "beauty",
@@ -3137,9 +3133,8 @@
     "checked": "2026-12-27",
     "low": 61.99,
     "low_days": 365,
-    "price": 61.99,
-    "usual": 102.12,
-    "other_seller": true
+    "price": 62.0,
+    "usual": 101.98
   },
   {
     "category": "beauty",
@@ -4396,10 +4391,10 @@
     "url": "https://www.amazon.fr/dp/B0C5DJPV3D",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 199.99,
-    "usual": 319.13,
     "low": 199.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 199.99,
+    "usual": 319.13
   },
   {
     "category": "beauty",
@@ -4408,10 +4403,10 @@
     "url": "https://www.amazon.fr/dp/B0F9X65B1D",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 74.99,
-    "usual": 117.84,
     "low": 74.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 74.99,
+    "usual": 117.84
   },
   {
     "category": "beauty",
@@ -4420,10 +4415,10 @@
     "url": "https://www.amazon.fr/dp/B0D5D6GQLB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 129.99,
-    "usual": 197.46,
     "low": 119.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 129.99,
+    "usual": 197.46
   },
   {
     "category": "beauty",
@@ -4432,11 +4427,11 @@
     "url": "https://www.amazon.fr/dp/B0CHYJY8GX",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 69.99,
+    "low_days": 365,
     "price": 69.99,
     "usual": 105.18,
-    "other_seller": true,
-    "low": 69.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4445,11 +4440,11 @@
     "url": "https://www.amazon.fr/dp/B0B3RKBZSN",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 45.0,
+    "low_days": 365,
     "price": 45.0,
     "usual": 67.54,
-    "other_seller": true,
-    "low": 45.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4458,10 +4453,10 @@
     "url": "https://www.amazon.fr/dp/B0GLRM5P28",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 41.28,
-    "usual": 61.88,
     "low": 35.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 41.28,
+    "usual": 61.88
   },
   {
     "category": "beauty",
@@ -4470,10 +4465,10 @@
     "url": "https://www.amazon.fr/dp/B0D4WSKT76",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 129.97,
-    "usual": 192.86,
     "low": 129.97,
-    "low_days": 365
+    "low_days": 365,
+    "price": 129.97,
+    "usual": 192.86
   },
   {
     "category": "beauty",
@@ -4482,10 +4477,10 @@
     "url": "https://www.amazon.fr/dp/B0H8Q5LHMQ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 33.99,
-    "usual": 50.03,
     "low": 32.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 33.99,
+    "usual": 50.03
   },
   {
     "category": "beauty",
@@ -4494,10 +4489,10 @@
     "url": "https://www.amazon.fr/dp/B0GZP29Q4V",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 349.95,
-    "usual": 514.75,
     "low": 349.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 349.95,
+    "usual": 514.75
   },
   {
     "category": "beauty",
@@ -4506,10 +4501,10 @@
     "url": "https://www.amazon.fr/dp/B0CGHZNB9W",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 168.99,
-    "usual": 247.2,
     "low": 168.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 168.99,
+    "usual": 247.2
   },
   {
     "category": "beauty",
@@ -4518,10 +4513,10 @@
     "url": "https://www.amazon.fr/dp/B09KHKWVVC",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 276.48,
-    "usual": 404.0,
     "low": 276.29,
-    "low_days": 365
+    "low_days": 365,
+    "price": 276.48,
+    "usual": 404.0
   },
   {
     "category": "beauty",
@@ -4530,10 +4525,10 @@
     "url": "https://www.amazon.fr/dp/B0HC63KZBC",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 348.99,
-    "usual": 503.42,
     "low": 348.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 348.99,
+    "usual": 503.42
   },
   {
     "category": "beauty",
@@ -4542,10 +4537,10 @@
     "url": "https://www.amazon.fr/dp/B0B71VWHJN",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 188.99,
-    "usual": 272.1,
     "low": 188.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 188.99,
+    "usual": 272.1
   },
   {
     "category": "beauty",
@@ -4554,11 +4549,11 @@
     "url": "https://www.amazon.fr/dp/B0BGLD2T61",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 79.99,
+    "low_days": 365,
     "price": 79.99,
     "usual": 114.87,
-    "other_seller": true,
-    "low": 79.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4567,10 +4562,10 @@
     "url": "https://www.amazon.fr/dp/B09ZFBVG59",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 278.99,
-    "usual": 400.6,
     "low": 278.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 278.99,
+    "usual": 400.6
   },
   {
     "category": "beauty",
@@ -4579,10 +4574,10 @@
     "url": "https://www.amazon.fr/dp/B085F9FLCZ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 36.0,
-    "usual": 51.55,
     "low": 36.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 36.0,
+    "usual": 51.55
   },
   {
     "category": "beauty",
@@ -4591,11 +4586,11 @@
     "url": "https://www.amazon.es/dp/B0FCG3X22C",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 47.02,
+    "low_days": 365,
     "price": 47.4,
     "usual": 89.45,
-    "other_seller": true,
-    "low": 47.02,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4604,10 +4599,10 @@
     "url": "https://www.amazon.es/dp/B0DP4CQRX8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 59.99,
-    "usual": 112.43,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.99,
+    "usual": 112.43
   },
   {
     "category": "beauty",
@@ -4616,10 +4611,10 @@
     "url": "https://www.amazon.es/dp/B09TLK3N2K",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 40.97,
-    "usual": 72.85,
     "low": 40.97,
-    "low_days": 365
+    "low_days": 365,
+    "price": 40.97,
+    "usual": 72.85
   },
   {
     "category": "beauty",
@@ -4628,10 +4623,10 @@
     "url": "https://www.amazon.es/dp/B0H1J6MLDZ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 39.99,
-    "usual": 68.6,
     "low": 39.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 39.99,
+    "usual": 68.6
   },
   {
     "category": "beauty",
@@ -4640,10 +4635,10 @@
     "url": "https://www.amazon.es/dp/B095H9X4K3",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 59.99,
-    "usual": 101.15,
     "low": 59.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.99,
+    "usual": 101.15
   },
   {
     "category": "beauty",
@@ -4652,11 +4647,11 @@
     "url": "https://www.amazon.es/dp/B0CMD67T4M",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 37.23,
+    "low_days": 365,
     "price": 37.23,
     "usual": 62.34,
-    "other_seller": true,
-    "low": 37.23,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4665,10 +4660,10 @@
     "url": "https://www.amazon.es/dp/B0DTQ5SVQM",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 29.99,
-    "usual": 50.2,
     "low": 29.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 29.99,
+    "usual": 50.2
   },
   {
     "category": "beauty",
@@ -4677,10 +4672,10 @@
     "url": "https://www.amazon.es/dp/B0GZP9577J",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 299.99,
-    "usual": 498.88,
     "low": 299.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 299.99,
+    "usual": 498.88
   },
   {
     "category": "beauty",
@@ -4689,10 +4684,10 @@
     "url": "https://www.amazon.es/dp/B0HF4T91J8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 69.95,
-    "usual": 116.03,
     "low": 69.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.95,
+    "usual": 116.03
   },
   {
     "category": "beauty",
@@ -4701,11 +4696,11 @@
     "url": "https://www.amazon.es/dp/B08R3ZHHVZ",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 44.75,
+    "low_days": 365,
     "price": 49.16,
     "usual": 80.94,
-    "other_seller": true,
-    "low": 44.75,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4714,9 +4709,22 @@
     "url": "https://www.amazon.es/dp/B0DCGHKMNL",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 169.99,
-    "usual": 278.64,
     "low": 169.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 169.99,
+    "usual": 278.64
+  },
+  {
+    "category": "laptops",
+    "name": "Lenovo Laptop THINKPAD P1 16\" 64 GB RAM 1 TB SSD QWERTY Español",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DJL3TY5D",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 3238.21,
+    "usual": 5224.02,
+    "low": 3238.21,
+    "low_days": 365,
+    "best": true
   }
 ]

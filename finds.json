@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2334.42
+    "usual": 2334.77
   },
   {
     "category": "tablets",
@@ -137,7 +137,7 @@
     "low": 144.55,
     "low_days": 365,
     "price": 144.55,
-    "usual": 217.91,
+    "usual": 217.83,
     "other_seller": true
   },
   {
@@ -176,7 +176,7 @@
     "low": 338.06,
     "low_days": 365,
     "price": 338.07,
-    "usual": 488.58,
+    "usual": 488.42,
     "other_seller": true
   },
   {
@@ -215,7 +215,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 178.41,
-    "usual": 160.42
+    "usual": 160.49
   },
   {
     "category": "kitchen",
@@ -227,7 +227,7 @@
     "low": 152.0,
     "low_days": 365,
     "price": 152.0,
-    "usual": 223.74,
+    "usual": 223.62,
     "other_seller": true
   },
   {
@@ -292,8 +292,7 @@
     "low_days": 365,
     "price": 1099.39,
     "usual": 2014.7,
-    "other_seller": true,
-    "best": true
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -305,7 +304,7 @@
     "low": 1092.49,
     "low_days": 365,
     "price": 1149.99,
-    "usual": 1644.19,
+    "usual": 1643.45,
     "other_seller": true
   },
   {
@@ -318,7 +317,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1056.12,
+    "usual": 1055.52,
     "other_seller": true,
     "best": true
   },
@@ -357,7 +356,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 170.39
+    "usual": 170.16
   },
   {
     "category": "smarthome",
@@ -393,7 +392,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.44
+    "usual": 81.37
   },
   {
     "category": "smarthome",
@@ -429,7 +428,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.8
+    "usual": 112.73
   },
   {
     "category": "smarthome",
@@ -441,7 +440,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 157.09,
+    "usual": 157.0,
     "other_seller": true
   },
   {
@@ -563,7 +562,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 157.09
+    "usual": 156.97
   },
   {
     "category": "smarthome",
@@ -599,7 +598,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.99
+    "usual": 81.92
   },
   {
     "category": "smarthome",
@@ -611,7 +610,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 114.25
+    "usual": 114.16
   },
   {
     "category": "smarthome",
@@ -647,7 +646,7 @@
     "low": 239.99,
     "low_days": 365,
     "price": 239.99,
-    "usual": 418.08,
+    "usual": 417.88,
     "other_seller": true
   },
   {
@@ -684,7 +683,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.97
+    "usual": 124.88
   },
   {
     "category": "smarthome",
@@ -696,7 +695,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.67
+    "usual": 175.44
   },
   {
     "category": "smarthome",
@@ -720,7 +719,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.39
+    "usual": 82.32
   },
   {
     "category": "smarthome",
@@ -816,7 +815,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.02
+    "usual": 76.95
   },
   {
     "category": "smarthome",
@@ -828,7 +827,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.99
+    "usual": 124.84
   },
   {
     "category": "smarthome",
@@ -840,7 +839,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.67
+    "usual": 175.52
   },
   {
     "category": "smarthome",
@@ -888,7 +887,7 @@
     "low": 54.46,
     "low_days": 365,
     "price": 54.46,
-    "usual": 90.83
+    "usual": 90.73
   },
   {
     "category": "smarthome",
@@ -948,7 +947,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.23
+    "usual": 77.16
   },
   {
     "category": "smarthome",
@@ -960,7 +959,7 @@
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 164.89
+    "usual": 164.74
   },
   {
     "category": "smarthome",
@@ -984,7 +983,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.57,
+    "usual": 153.54,
     "other_seller": true
   },
   {
@@ -1046,7 +1045,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.36
+    "usual": 72.29
   },
   {
     "category": "smarthome",
@@ -1155,7 +1154,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 242.12
+    "usual": 241.94
   },
   {
     "category": "smarthome",
@@ -1167,7 +1166,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.19
+    "usual": 159.06
   },
   {
     "category": "smarthome",
@@ -1179,7 +1178,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.8,
+    "usual": 158.68,
     "other_seller": true
   },
   {
@@ -1241,7 +1240,7 @@
     "low": 168.99,
     "low_days": 365,
     "price": 192.99,
-    "usual": 277.35
+    "usual": 277.16
   },
   {
     "category": "networking",
@@ -1265,7 +1264,7 @@
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 329.73
+    "usual": 329.51
   },
   {
     "category": "networking",
@@ -1277,7 +1276,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 616.58
+    "usual": 616.15
   },
   {
     "category": "networking",
@@ -1340,7 +1339,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.59,
+    "usual": 76.55,
     "other_seller": true
   },
   {
@@ -1379,7 +1378,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.73
+    "usual": 172.66
   },
   {
     "category": "networking",
@@ -1403,7 +1402,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.83,
+    "usual": 76.79,
     "other_seller": true
   },
   {
@@ -1416,7 +1415,7 @@
     "low": 140.75,
     "low_days": 365,
     "price": 140.75,
-    "usual": 286.32,
+    "usual": 286.14,
     "other_seller": true,
     "best": true
   },
@@ -1456,7 +1455,7 @@
     "low": 65.44,
     "low_days": 365,
     "price": 65.44,
-    "usual": 110.02
+    "usual": 109.98
   },
   {
     "category": "pcparts",
@@ -1468,7 +1467,7 @@
     "low": 107.84,
     "low_days": 365,
     "price": 117.65,
-    "usual": 196.67
+    "usual": 196.55
   },
   {
     "category": "pcparts",
@@ -1480,7 +1479,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 135.47,
+    "usual": 135.4,
     "other_seller": true
   },
   {
@@ -1506,7 +1505,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 207.35
+    "usual": 207.1
   },
   {
     "category": "pcparts",
@@ -1570,7 +1569,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 125.99,
-    "usual": 250.18,
+    "usual": 249.93,
     "other_seller": true
   },
   {
@@ -1583,7 +1582,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 126.69
+    "usual": 126.63
   },
   {
     "category": "pcparts",
@@ -1608,7 +1607,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 120.3
+    "usual": 120.26
   },
   {
     "category": "pcparts",
@@ -1620,7 +1619,7 @@
     "low": 177.17,
     "low_days": 365,
     "price": 177.17,
-    "usual": 259.63
+    "usual": 259.49
   },
   {
     "category": "pcparts",
@@ -1645,7 +1644,7 @@
     "low": 80.2,
     "low_days": 365,
     "price": 82.68,
-    "usual": 118.46
+    "usual": 118.41
   },
   {
     "category": "pcparts",
@@ -1657,7 +1656,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 198.96
+    "usual": 198.8
   },
   {
     "category": "pcparts",
@@ -1669,7 +1668,7 @@
     "low": 248.96,
     "low_days": 365,
     "price": 251.94,
-    "usual": 470.87
+    "usual": 470.55
   },
   {
     "category": "pcparts",
@@ -1681,7 +1680,7 @@
     "low": 78.79,
     "low_days": 365,
     "price": 79.58,
-    "usual": 127.72
+    "usual": 127.67
   },
   {
     "category": "pcparts",
@@ -1702,10 +1701,10 @@
     "url": "https://www.amazon.de/dp/B0B3YBSDSJ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 95.27,
-    "usual": 141.67,
     "low": 95.27,
-    "low_days": 365
+    "low_days": 365,
+    "price": 95.27,
+    "usual": 141.67
   },
   {
     "category": "music",
@@ -1714,10 +1713,10 @@
     "url": "https://www.amazon.de/dp/B0CSM4HPJK",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 110.54,
-    "usual": 160.15,
     "low": 104.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 110.54,
+    "usual": 160.15
   },
   {
     "category": "music",
@@ -1727,11 +1726,11 @@
     "usual_cap": 130.01,
     "deal": true,
     "checked": "2026-12-27",
+    "low": 89.0,
+    "low_days": 365,
     "price": 89.0,
     "usual": 130.01,
-    "other_seller": true,
-    "low": 89.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -1740,10 +1739,10 @@
     "url": "https://www.amazon.it/dp/B0CD1F1VG1",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 145.4,
-    "usual": 262.6,
     "low": 145.4,
-    "low_days": 365
+    "low_days": 365,
+    "price": 145.4,
+    "usual": 262.6
   },
   {
     "category": "music",
@@ -1752,11 +1751,11 @@
     "url": "https://www.amazon.it/dp/B005HNZ5FK",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 274.86,
+    "low_days": 365,
     "price": 275.41,
     "usual": 496.79,
-    "other_seller": true,
-    "low": 274.86,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -1765,10 +1764,10 @@
     "url": "https://www.amazon.it/dp/B004L9IJP4",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 186.08,
-    "usual": 306.62,
     "low": 186.08,
-    "low_days": 365
+    "low_days": 365,
+    "price": 186.08,
+    "usual": 306.62
   },
   {
     "category": "music",
@@ -1777,10 +1776,10 @@
     "url": "https://www.amazon.it/dp/B0FQTRJ4GH",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 77.29,
-    "usual": 117.5,
     "low": 72.05,
-    "low_days": 365
+    "low_days": 365,
+    "price": 77.29,
+    "usual": 117.5
   },
   {
     "category": "music",
@@ -1789,9 +1788,146 @@
     "url": "https://www.amazon.it/dp/B0C6X9N16L",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 153.5,
-    "usual": 225.0,
     "low": 153.5,
+    "low_days": 365,
+    "price": 153.5,
+    "usual": 225.0
+  },
+  {
+    "category": "music",
+    "name": "beyerdynamic Microphone Dynamique M 70 Pro X pour Diffusion en continu et",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B096L9CVRB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 110.09,
+    "usual": 175.59,
+    "other_seller": true,
+    "low": 106.26,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "BOSS SY-300 Guitar Synthesizer",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B00YVV88N0",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 524.32,
+    "usual": 777.44,
+    "other_seller": true,
+    "low": 524.32,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "Behringer Edge Analog Synthesizer",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0C6X9N16L",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 153.5,
+    "usual": 222.82,
+    "low": 153.5,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "YAMAHA SEQTRAK Groovebox Nomade, Noir",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CSRWQNTG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 200.7,
+    "usual": 287.55,
+    "low": 200.7,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "Fender Pickguard Strat S/S/S Texas Special Pre-cableado Tortuga",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07W9J1RXQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 214.68,
+    "usual": 394.87,
+    "low": 211.62,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "music",
+    "name": "Brazo de estudio profesional premium RØDE Microphones PSA1+ (Azul)",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FQTRJ4GH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 75.99,
+    "usual": 122.78,
+    "low": 75.99,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "VOX Amplificador de Guitarra Ampli 50W Nutube Brian May",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0BZZSDM86",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 189.0,
+    "usual": 289.97,
+    "low": 172.0,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "Shure VP82 Dynamic Microphone, Multipattern",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B005HNZ5FK",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 272.79,
+    "usual": 410.69,
+    "other_seller": true,
+    "low": 272.79,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "Korg nanoKEY Fold - Controlador de Teclado MIDI Plegable de 25 Teclas con USB-C",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DM9L58MY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 66.0,
+    "usual": 95.38,
+    "low": 66.0,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "BOSS BIC-P18 Cable de instrumento con conectores rectos de 1/4 de pulgada",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B08T9C9Y6W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 84.64,
+    "usual": 121.93,
+    "low": 84.64,
+    "low_days": 365
+  },
+  {
+    "category": "music",
+    "name": "Yamaha FC3A Pedal de pie de sostenido estilo piano con medio pedal, negro",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B00VWILIZ0",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 77.92,
+    "usual": 111.97,
+    "other_seller": true,
+    "low": 74.83,
     "low_days": 365
   }
 ]

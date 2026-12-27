@@ -38,6 +38,7 @@ CATS = {  # name EN, name DE, "see all" EN, "see all" DE
     "perfumes": ("Perfumes", "Parfum", "See all perfumes", "Alle Parfums"),
     "designer": ("Designer", "Designer", "See all designer finds", "Alle Designer-Funde"),
     "ski": ("Ski equipment", "Skiausrüstung", "See all ski equipment", "Alle Skiausrüstungs-Funde"),
+    "whisky": ("Single malt whisky", "Single-Malt-Whisky", "See all single malts", "Alle Single Malts"),
 }
 TEXT = {
     "en": dict(front="Best find in each category", lead="One pick per category. Open a category to see everything found so far.",
@@ -79,6 +80,7 @@ ART.update({
     "perfumes": '<rect x="66" y="56" width="68" height="60" rx="8"/><rect x="88" y="38" width="24" height="18"/><rect x="84" y="22" width="32" height="16" rx="3"/><path d="M80 84h40"/>',
     "designer": '<path d="M54 56h92l10 58H44z"/><path d="M76 56V44a24 24 0 0 1 48 0v12"/>',
     "ski": '<path d="M62 22l66 92M138 22l-66 92"/><path d="M128 114c6 4 12 2 14-4M72 114c-6 4-12 2-14-4"/><circle cx="62" cy="22" r="3"/><circle cx="138" cy="22" r="3"/>',
+    "whisky": '<path d="M62 42h76l-8 70H70z"/><path d="M66 76h68"/><rect x="82" y="84" width="16" height="16" rx="2"/><rect x="103" y="82" width="16" height="16" rx="2"/>',
 })
 START, END = "<!-- finds -->", "<!-- /finds -->"
 

@@ -97,7 +97,7 @@
     "low": 132.73,
     "low_days": 365,
     "price": 132.73,
-    "usual": 192.67
+    "usual": 192.54
   },
   {
     "category": "audio",
@@ -137,7 +137,7 @@
     "low": 144.55,
     "low_days": 365,
     "price": 144.55,
-    "usual": 217.66,
+    "usual": 217.54,
     "other_seller": true
   },
   {
@@ -202,7 +202,7 @@
     "low": 165.0,
     "low_days": 365,
     "price": 171.0,
-    "usual": 253.07
+    "usual": 252.93
   },
   {
     "category": "kitchen",
@@ -215,7 +215,8 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 178.41,
-    "usual": 160.57
+    "usual": 160.64,
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -317,7 +318,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1054.34,
+    "usual": 1053.43,
     "other_seller": true
   },
   {
@@ -500,7 +501,7 @@
     "low": 179.0,
     "low_days": 365,
     "price": 179.0,
-    "usual": 270.37,
+    "usual": 270.21,
     "other_seller": true
   },
   {
@@ -633,7 +634,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.12
+    "usual": 87.04
   },
   {
     "category": "smarthome",
@@ -645,7 +646,7 @@
     "low": 239.99,
     "low_days": 365,
     "price": 239.99,
-    "usual": 417.49,
+    "usual": 417.18,
     "other_seller": true
   },
   {
@@ -1165,7 +1166,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.9
+    "usual": 158.77
   },
   {
     "category": "smarthome",
@@ -1177,7 +1178,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.52,
+    "usual": 158.39,
     "other_seller": true
   },
   {
@@ -1239,7 +1240,7 @@
     "low": 168.99,
     "low_days": 365,
     "price": 192.99,
-    "usual": 276.92
+    "usual": 276.73
   },
   {
     "category": "networking",
@@ -1311,8 +1312,8 @@
     "checked": "2026-12-27",
     "low": 149.99,
     "low_days": 365,
-    "price": 149.99,
-    "usual": 331.05,
+    "price": 190.99,
+    "usual": 330.73,
     "other_seller": true
   },
   {
@@ -1351,7 +1352,7 @@
     "low": 30.51,
     "low_days": 365,
     "price": 30.51,
-    "usual": 78.47,
+    "usual": 78.41,
     "best": true
   },
   {
@@ -1414,7 +1415,7 @@
     "low": 140.75,
     "low_days": 365,
     "price": 140.75,
-    "usual": 285.89,
+    "usual": 285.69,
     "other_seller": true,
     "best": true
   },
@@ -1491,7 +1492,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 144.62,
+    "usual": 144.51,
     "other_seller": true
   },
   {
@@ -1568,7 +1569,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 125.99,
-    "usual": 249.43,
+    "usual": 249.05,
     "other_seller": true
   },
   {
@@ -1618,7 +1619,7 @@
     "low": 177.17,
     "low_days": 365,
     "price": 177.17,
-    "usual": 259.22
+    "usual": 259.0
   },
   {
     "category": "pcparts",
@@ -1630,7 +1631,7 @@
     "low": 138.9,
     "low_days": 365,
     "price": 157.04,
-    "usual": 226.34,
+    "usual": 226.21,
     "other_seller": true
   },
   {
@@ -1679,7 +1680,7 @@
     "low": 78.79,
     "low_days": 365,
     "price": 79.58,
-    "usual": 127.56
+    "usual": 127.47
   },
   {
     "category": "pcparts",
@@ -1778,7 +1779,7 @@
     "low": 72.05,
     "low_days": 365,
     "price": 77.29,
-    "usual": 117.38
+    "usual": 117.3
   },
   {
     "category": "music",
@@ -1790,7 +1791,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 224.8
+    "usual": 224.68
   },
   {
     "category": "music",
@@ -1828,7 +1829,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 222.81
+    "usual": 222.8
   },
   {
     "category": "music",
@@ -1852,7 +1853,7 @@
     "low": 211.62,
     "low_days": 365,
     "price": 214.68,
-    "usual": 394.47,
+    "usual": 394.16,
     "best": true
   },
   {
@@ -1862,10 +1863,10 @@
     "url": "https://www.amazon.es/dp/B0FQTRJ4GH",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 75.99,
+    "low": 69.36,
     "low_days": 365,
-    "price": 75.99,
-    "usual": 122.66
+    "price": 69.36,
+    "usual": 122.56
   },
   {
     "category": "music",
@@ -1902,7 +1903,7 @@
     "low": 66.0,
     "low_days": 365,
     "price": 66.0,
-    "usual": 95.33
+    "usual": 95.29
   },
   {
     "category": "music",
@@ -1939,7 +1940,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 279.94,
+    "usual": 279.78,
     "other_seller": true
   },
   {
@@ -2045,12 +2046,13 @@
     "name": "BLACK+DECKER Idropulitrice ad Alta Pressione BXPW1400PE con Patio Cleaner e",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B07CXTG7JY",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 57.25,
     "low_days": 365,
-    "price": 57.25,
-    "usual": 87.3
+    "price": 94.9,
+    "usual": 87.26,
+    "ended": "2026-12-27"
   },
   {
     "category": "tablets",
@@ -2534,7 +2536,7 @@
     "low": 144.99,
     "low_days": 365,
     "price": 144.99,
-    "usual": 353.66,
+    "usual": 353.51,
     "other_seller": true,
     "best": true
   },
@@ -2574,7 +2576,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 201.71,
+    "usual": 201.61,
     "other_seller": true
   },
   {
@@ -2623,7 +2625,7 @@
     "low": 50.76,
     "low_days": 365,
     "price": 50.76,
-    "usual": 97.4
+    "usual": 97.31
   },
   {
     "category": "whisky",
@@ -2732,11 +2734,11 @@
     "url": "https://www.amazon.fr/dp/B093MPXCRW",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 32.99,
+    "low_days": 365,
     "price": 34.98,
     "usual": 88.02,
     "other_seller": true,
-    "low": 32.99,
-    "low_days": 365,
     "best": true
   },
   {
@@ -2746,10 +2748,10 @@
     "url": "https://www.amazon.es/dp/B0H96VNWF9",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 54.94,
-    "usual": 123.36,
     "low": 54.94,
     "low_days": 365,
+    "price": 54.94,
+    "usual": 123.36,
     "best": true
   },
   {
@@ -2759,11 +2761,11 @@
     "url": "https://www.amazon.de/dp/B0HFVG76J7",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 54.99,
+    "low_days": 365,
     "price": 54.99,
     "usual": 172.43,
     "other_seller": true,
-    "low": 54.99,
-    "low_days": 365,
     "best": true
   },
   {
@@ -2773,10 +2775,10 @@
     "url": "https://www.amazon.it/dp/B077GWQC2W",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 37.37,
-    "usual": 98.91,
     "low": 37.37,
     "low_days": 365,
+    "price": 37.37,
+    "usual": 98.91,
     "best": true
   },
   {
@@ -2786,10 +2788,367 @@
     "url": "https://www.amazon.it/dp/B0D4SGLBY4",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 50.95,
-    "usual": 117.29,
     "low": 50.95,
     "low_days": 365,
+    "price": 50.95,
+    "usual": 117.29,
     "best": true
+  },
+  {
+    "category": "ski",
+    "name": "Fischer Scarponi da scialpinismo TRAVERS CTX Unisex Mis. 26, 5 Blu",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FPGGT34Z",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 225.87,
+    "usual": 460.89,
+    "low": 170.54,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors - Cartera azul marino, Equipaje, No Size",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07FN7TXK3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 89.0,
+    "usual": 195.0,
+    "other_seller": true,
+    "low": 89.0,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "luggage",
+    "name": "Kipling Gabbie Umhängetasche, Leicht, Mittlere Größe mit mehreren Fächern",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GHZ338HB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.95,
+    "usual": 81.89,
+    "low": 49.95,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE Damen Aconcagua Hooded Parka, Endless Dusk, XL",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FX3CDDR9",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 160.9,
+    "usual": 255.24,
+    "low": 160.9,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BN25X1GM",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 67.98,
+    "usual": 107.5,
+    "low": 67.98,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck LOGODUCK + Trolley Large EXP",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FXHB3JC1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 131.5,
+    "usual": 188.12,
+    "low": 121.75,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "American Tourister Hypertwist Trolley da cabina, 55 cm",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0C789F735",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 54.99,
+    "usual": 117.15,
+    "low": 54.99,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Samsonite Litebeam Trolley sottosedile 2 ruote, 45 cm",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CGMD9CJF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 63.72,
+    "usual": 103.4,
+    "low": 63.72,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GH9P6HN2",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.95,
+    "usual": 81.01,
+    "low": 39.96,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Eastpak Tranverz S Trolley Cabina 42L (51 x 32,5 x 24 cm)",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FZC993KW",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 128.48,
+    "low": 79.99,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck HUNTER CROSSOVER",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F6VM9VZW",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 51.24,
+    "usual": 81.87,
+    "low": 51.24,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE W HEDGEHOG MID GORE-TEX Sneaker",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DGLRR9HF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 102.95,
+    "usual": 150.71,
+    "low": 99.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FJQCXW9J",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 24.65,
+    "usual": 58.0,
+    "low": 24.65,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "BaByliss - E991E - Tondeuse cheveux Super-X Metal Series Édition Speciale avec",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0B3RJYTM8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 41.46,
+    "usual": 85.0,
+    "other_seller": true,
+    "low": 41.46,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean Smart 9400 elektrische Zahnbürste",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CGHZNB9W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 129.99,
+    "usual": 253.77,
+    "low": 129.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare Next-Generation DiamondClean 8500 elektrische Zahnbürste",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GZPQ7YHG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 159.2,
+    "usual": 293.9,
+    "low": 159.2,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Estée Lauder Revitalizing Supreme+ Night Power Bounce Cream, 30 ml",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FK5SJXSB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 31.94,
+    "usual": 57.32,
+    "low": 31.94,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0B71VWHJN",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 159.99,
+    "usual": 262.07,
+    "low": 159.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare 4100 – elektrische Sonicare Zahnbürste für Erwachsene mit 1 x",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CHMMT791",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.99,
+    "usual": 77.35,
+    "low": 49.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Chanel STYLO SOURCIL Augenbrauenstift Nr. 158 Brun Profond 0,65 g Marke",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DV9SNJFT",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 37.69,
+    "usual": 57.56,
+    "other_seller": true,
+    "low": 37.69,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Nº 5 Deo Vapo 100 Ml",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B08R3ZHHVZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 47.58,
+    "usual": 70.6,
+    "other_seller": true,
+    "low": 44.8,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean 9000",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0D4WSKT76",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 129.99,
+    "usual": 190.64,
+    "low": 129.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Noir Allure Mascara #10 Noir 6g",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DV9RMBB6",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 37.5,
+    "usual": 54.62,
+    "other_seller": true,
+    "low": 37.5,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Serie 5 Sport Rasoio Elettrico Barba, 2 Accessori, N1500S Nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0HH9QCQYL",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.99,
+    "usual": 111.74,
+    "low": 59.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B iO 5 Spazzolino Elettrico Ricaricabile, con 1 Testina di Ricambio, Nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F2J88LBR",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 74.08,
+    "usual": 136.17,
+    "low": 74.08,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Serie 5000 Rasoio elettrico da uomo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CFY8H4ST",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 133.07,
+    "low": 79.96,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B iO 2 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0G346KJGS",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 39.99,
+    "usual": 65.9,
+    "low": 39.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Silk-Épil 7 Epilatore Elettrico Donna, Accessori, 7-030, Argento",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GGZSZ16Q",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 61.99,
+    "usual": 102.12,
+    "other_seller": true,
+    "low": 61.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B Smart 5 5000N CrossAction Spazzolino Elettrico Ricaricabile, Bianco",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07DGNCBY5",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 100.63,
+    "usual": 164.44,
+    "other_seller": true,
+    "low": 100.05,
+    "low_days": 365
   }
 ]

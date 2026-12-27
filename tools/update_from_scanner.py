@@ -33,7 +33,7 @@ CATEGORIES = {
     "Cameras, watches and PC gear": "cameras", "High-end kids": "kids", "Power tools": "tools",
     "Le Creuset and Smeg": "kitchen", "Smart home": "smarthome", "Networking and storage": "networking", "PC parts": "pcparts",
     "Musical instruments": "music", "Garden": "garden", "Sports and outdoor": "sports", "Luggage": "luggage", "Beauty": "beauty",
-    "Perfumes": "perfumes", "Designer": "designer", "Ski equipment": "ski", "Single malt whisky": "whisky",
+    "Perfumes": "perfumes", "Designer": "designer", "Ski equipment": "ski", "Single malt whisky": "whisky", "Fine wine": "wine",
 }
 
 
@@ -90,7 +90,7 @@ def new_deals(scanner, state, listed, skip):
     now, new = datetime.now(timezone.utc), {}
     for deal in load(scanner / "deals.json", []):
         key = f"{deal['site']} {deal['asin']}"
-        if deal["kind"] == LISTING_ONLY:
+        if deal["kind"] == LISTING_ONLY or deal["category"] not in MIXED | CATEGORIES:
             continue
         if key not in listed and deal["asin"] not in skip and now - datetime.fromisoformat(deal["found"]) <= MAX_AGE\
                 and state.get(key, {}).get("read", "")[:16] < deal["found"][:16]:

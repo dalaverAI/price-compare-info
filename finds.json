@@ -372,7 +372,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 118.75
+    "usual": 118.4
   },
   {
     "category": "smarthome",
@@ -408,7 +408,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 91.68
+    "usual": 91.43
   },
   {
     "category": "smarthome",
@@ -507,7 +507,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 71.94
+    "usual": 71.77
   },
   {
     "category": "smarthome",
@@ -664,7 +664,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 93.17
+    "usual": 92.99
   },
   {
     "category": "smarthome",
@@ -724,7 +724,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.17
+    "usual": 85.99
   },
   {
     "category": "smarthome",
@@ -736,7 +736,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.35
+    "usual": 92.11
   },
   {
     "category": "smarthome",
@@ -892,7 +892,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.06
+    "usual": 112.81
   },
   {
     "category": "smarthome",
@@ -1014,7 +1014,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.71
+    "usual": 158.41
   },
   {
     "category": "smarthome",
@@ -1087,7 +1087,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.93
+    "usual": 76.77
   },
   {
     "category": "smarthome",
@@ -1210,7 +1210,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 63.75,
+    "usual": 63.56,
     "other_seller": true
   },
   {
@@ -1284,7 +1284,7 @@
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 81.21,
+    "usual": 81.07,
     "other_seller": true
   },
   {
@@ -1335,7 +1335,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.4,
+    "usual": 76.29,
     "other_seller": true
   },
   {
@@ -1552,7 +1552,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 217.5,
+    "usual": 217.02,
     "best": true
   },
   {
@@ -1688,7 +1688,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 116.55
+    "usual": 116.38
   },
   {
     "category": "music",
@@ -1700,7 +1700,7 @@
     "low": 95.27,
     "low_days": 365,
     "price": 95.27,
-    "usual": 141.24
+    "usual": 140.96
   },
   {
     "category": "music",
@@ -1712,7 +1712,7 @@
     "low": 104.99,
     "low_days": 365,
     "price": 110.54,
-    "usual": 159.87
+    "usual": 159.69
   },
   {
     "category": "music",
@@ -1874,7 +1874,7 @@
     "low": 172.0,
     "low_days": 365,
     "price": 189.0,
-    "usual": 289.45
+    "usual": 289.1
   },
   {
     "category": "music",
@@ -1998,7 +1998,7 @@
     "low": 80.04,
     "low_days": 365,
     "price": 80.04,
-    "usual": 129.43
+    "usual": 129.22
   },
   {
     "category": "garden",
@@ -2032,10 +2032,10 @@
     "url": "https://www.amazon.it/dp/B01LYA0T9B",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 53.17,
+    "low": 53.05,
     "low_days": 365,
-    "price": 53.17,
-    "usual": 82.52
+    "price": 53.05,
+    "usual": 82.42
   },
   {
     "category": "garden",
@@ -2074,7 +2074,7 @@
     "low": 57.86,
     "low_days": 365,
     "price": 57.86,
-    "usual": 94.99
+    "usual": 94.87
   },
   {
     "category": "garden",
@@ -2086,7 +2086,7 @@
     "low": 107.89,
     "low_days": 365,
     "price": 119.9,
-    "usual": 189.24
+    "usual": 188.97
   },
   {
     "category": "garden",
@@ -2134,7 +2134,7 @@
     "low": 58.98,
     "low_days": 365,
     "price": 58.98,
-    "usual": 84.4,
+    "usual": 84.32,
     "other_seller": true
   },
   {
@@ -2159,7 +2159,7 @@
     "low": 47.3,
     "low_days": 365,
     "price": 47.3,
-    "usual": 88.3
+    "usual": 88.17
   },
   {
     "category": "garden",
@@ -2183,7 +2183,7 @@
     "low": 69.94,
     "low_days": 365,
     "price": 75.25,
-    "usual": 113.6
+    "usual": 113.46
   },
   {
     "category": "laptops",
@@ -2247,7 +2247,7 @@
     "low": 106.37,
     "low_days": 365,
     "price": 108.45,
-    "usual": 186.39
+    "usual": 186.07
   },
   {
     "category": "sports",
@@ -3546,7 +3546,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.53
+    "usual": 59.5
   },
   {
     "category": "beauty",
@@ -3678,9 +3678,9 @@
     "checked": "2026-12-27",
     "low": 42.18,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 59.97,
-    "usual": 70.2,
-    "ended": "2026-12-27"
+    "usual": 70.2
   },
   {
     "category": "perfumes",
@@ -3782,7 +3782,7 @@
     "low": 141.99,
     "low_days": 365,
     "price": 170.99,
-    "usual": 278.83
+    "usual": 278.19
   },
   {
     "category": "sports",
@@ -3818,7 +3818,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 310.18
+    "usual": 309.83
   },
   {
     "category": "luggage",
@@ -3837,13 +3837,14 @@
     "name": "Eastpak TRANVERZ S Valise, 45 cm, 42 L",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0D8KKLWN3",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 91.62,
     "low_days": 365,
-    "price": 92.87,
-    "usual": 150.55,
-    "other_seller": true
+    "price": 171.39,
+    "usual": 150.51,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "luggage",
@@ -3867,7 +3868,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 137.74
+    "usual": 137.29
   },
   {
     "category": "luggage",
@@ -3879,7 +3880,7 @@
     "low": 64.98,
     "low_days": 365,
     "price": 64.98,
-    "usual": 111.23,
+    "usual": 111.08,
     "other_seller": true
   },
   {
@@ -3892,7 +3893,7 @@
     "low": 128.94,
     "low_days": 365,
     "price": 128.94,
-    "usual": 216.78
+    "usual": 216.48
   },
   {
     "category": "luggage",
@@ -3904,7 +3905,7 @@
     "low": 78.22,
     "low_days": 365,
     "price": 79.0,
-    "usual": 128.32
+    "usual": 128.12
   },
   {
     "category": "luggage",
@@ -3916,7 +3917,7 @@
     "low": 89.95,
     "low_days": 365,
     "price": 95.94,
-    "usual": 152.65
+    "usual": 152.29
   },
   {
     "category": "luggage",
@@ -3928,7 +3929,7 @@
     "low": 47.35,
     "low_days": 365,
     "price": 51.6,
-    "usual": 81.25
+    "usual": 81.17
   },
   {
     "category": "luggage",
@@ -3964,7 +3965,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 123.23,
+    "usual": 122.47,
     "other_seller": true
   },
   {
@@ -3977,7 +3978,7 @@
     "low": 29.9,
     "low_days": 365,
     "price": 31.7,
-    "usual": 60.97
+    "usual": 60.85
   },
   {
     "category": "beauty",
@@ -4013,7 +4014,7 @@
     "low": 315.03,
     "low_days": 365,
     "price": 315.03,
-    "usual": 538.94,
+    "usual": 538.2,
     "other_seller": true
   },
   {
@@ -4038,7 +4039,7 @@
     "low": 99.95,
     "low_days": 365,
     "price": 99.95,
-    "usual": 162.01,
+    "usual": 161.55,
     "other_seller": true
   },
   {
@@ -4063,7 +4064,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 89.0,
-    "usual": 173.49
+    "usual": 173.2
   },
   {
     "category": "home",
@@ -4782,11 +4783,11 @@
     "url": "https://www.amazon.de/dp/B077QYBL84",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 248.12,
+    "low_days": 365,
     "price": 248.12,
     "usual": 498.04,
-    "other_seller": true,
-    "low": 248.12,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "kids",
@@ -4795,10 +4796,120 @@
     "url": "https://www.amazon.fr/dp/B0CJJZWQZG",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 159.95,
+    "low_days": 365,
     "price": 159.95,
     "usual": 230.97,
+    "other_seller": true
+  },
+  {
+    "category": "designer",
+    "name": "Tom Ford FT0711 Occhiali, 01A, Unica Unisex-Adulto",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07JGZB9HK",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 217.0,
+    "usual": 395.45,
     "other_seller": true,
-    "low": 159.95,
+    "low": 207.99,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Calvin Klein Men's Sunglasses CK25532S",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GPRW1KV7",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 57.45,
+    "usual": 103.04,
+    "low": 57.45,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Diesel Orologio Analogico Quarzo Uomo con Cinturino in Pelle DZ7419",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07N339WN1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 136.52,
+    "usual": 241.82,
+    "low": 135.32,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors Orologio Runway da uomo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08ZDTCMLY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 76.03,
+    "usual": 134.4,
+    "low": 76.03,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors Hamilton Moderne Large Leather Tote Bag",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FCJHGLJN",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 156.99,
+    "usual": 275.1,
+    "low": 156.99,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Philipp Plein Orologio da uomo analogico automatico $KELETON",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09SHLTF3R",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 373.65,
+    "usual": 645.61,
+    "other_seller": true,
+    "low": 358.8,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Diesel Orologio Griffed da uomo, movimento cronografo al quarzo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07VDNTQ21",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 116.0,
+    "usual": 196.46,
+    "low": 116.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Carrera Occhiali da Sole 1055/S Black/Dark Grey Shaded 62/15/145 uomo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BVHCZPF1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 68.77,
+    "usual": 129.13,
+    "low": 68.77,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Tommy Hilfiger Th Joy Satchel AW0AW19067 Satchel, NERO (nero), taglia unica",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08RZ7BJD7",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 65.35,
+    "usual": 107.21,
+    "low": 64.86,
     "low_days": 365
   }
 ]

@@ -84,7 +84,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 192.76,
-    "usual": 322.37,
+    "usual": 322.08,
     "best": true
   },
   {
@@ -105,12 +105,14 @@
     "name": "Panasonic SC-GNW30 Enceinte Tour de Cou sans Fil, Home cinéma",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0FJMFLNLD",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 113.68,
     "low_days": 365,
-    "price": 190.12,
-    "usual": 230.41
+    "price": 199.38,
+    "usual": 230.32,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "kitchen",
@@ -122,7 +124,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 263.07,
+    "usual": 262.87,
     "other_seller": true,
     "best": true
   },
@@ -149,7 +151,7 @@
     "low": 324.41,
     "low_days": 365,
     "price": 324.41,
-    "usual": 469.61,
+    "usual": 469.31,
     "other_seller": true
   },
   {
@@ -162,7 +164,7 @@
     "low": 153.26,
     "low_days": 365,
     "price": 153.26,
-    "usual": 228.45,
+    "usual": 228.28,
     "other_seller": true
   },
   {
@@ -188,7 +190,7 @@
     "low": 150.74,
     "low_days": 365,
     "price": 150.74,
-    "usual": 223.87,
+    "usual": 223.71,
     "other_seller": true
   },
   {
@@ -252,7 +254,7 @@
     "low": 888.0,
     "low_days": 365,
     "price": 888.0,
-    "usual": 1321.42
+    "usual": 1318.94
   },
   {
     "category": "garden",
@@ -277,7 +279,7 @@
     "low": 1131.44,
     "low_days": 365,
     "price": 1131.44,
-    "usual": 2053.97,
+    "usual": 2051.85,
     "other_seller": true
   },
   {
@@ -290,7 +292,7 @@
     "low": 1080.26,
     "low_days": 365,
     "price": 1099.39,
-    "usual": 2012.0,
+    "usual": 2009.4,
     "other_seller": true
   },
   {
@@ -367,7 +369,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 113.55
+    "usual": 113.43
   },
   {
     "category": "smarthome",
@@ -379,7 +381,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.11
+    "usual": 118.93
   },
   {
     "category": "smarthome",
@@ -403,7 +405,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.75
+    "usual": 86.65
   },
   {
     "category": "smarthome",
@@ -452,7 +454,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.82
+    "usual": 99.7
   },
   {
     "category": "smarthome",
@@ -476,7 +478,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.68
+    "usual": 76.59
   },
   {
     "category": "smarthome",
@@ -488,7 +490,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.01
+    "usual": 137.85
   },
   {
     "category": "smarthome",
@@ -525,7 +527,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 165.13
+    "usual": 164.93
   },
   {
     "category": "smarthome",
@@ -573,7 +575,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.62
+    "usual": 124.48
   },
   {
     "category": "smarthome",
@@ -585,7 +587,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.41
+    "usual": 175.12
   },
   {
     "category": "smarthome",
@@ -621,7 +623,7 @@
     "low": 80.24,
     "low_days": 365,
     "price": 80.24,
-    "usual": 140.12
+    "usual": 140.0
   },
   {
     "category": "smarthome",
@@ -658,7 +660,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 168.98
+    "usual": 168.8
   },
   {
     "category": "smarthome",
@@ -670,7 +672,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 93.43
+    "usual": 93.29
   },
   {
     "category": "smarthome",
@@ -754,7 +756,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.36
+    "usual": 113.26
   },
   {
     "category": "smarthome",
@@ -766,7 +768,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 86.22
+    "usual": 86.11
   },
   {
     "category": "smarthome",
@@ -778,7 +780,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.26
+    "usual": 77.16
   },
   {
     "category": "smarthome",
@@ -790,7 +792,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.84
+    "usual": 138.68
   },
   {
     "category": "smarthome",
@@ -934,7 +936,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.95
+    "usual": 138.79
   },
   {
     "category": "smarthome",
@@ -995,7 +997,7 @@
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 249.12,
+    "usual": 248.95,
     "other_seller": true
   },
   {
@@ -1056,7 +1058,7 @@
     "low": 164.99,
     "low_days": 365,
     "price": 164.99,
-    "usual": 245.0
+    "usual": 244.76
   },
   {
     "category": "smarthome",
@@ -1117,7 +1119,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.76
+    "usual": 138.64
   },
   {
     "category": "smarthome",
@@ -1129,7 +1131,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.35
+    "usual": 72.28
   },
   {
     "category": "smarthome",
@@ -1141,7 +1143,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 164.27
+    "usual": 164.15
   },
   {
     "category": "smarthome",
@@ -1190,7 +1192,7 @@
     "low": 95.98,
     "low_days": 365,
     "price": 95.98,
-    "usual": 138.43
+    "usual": 138.35
   },
   {
     "category": "networking",
@@ -1251,7 +1253,7 @@
     "low": 96.68,
     "low_days": 365,
     "price": 96.68,
-    "usual": 187.11
+    "usual": 186.98
   },
   {
     "category": "networking",
@@ -1325,7 +1327,7 @@
     "low": 56.41,
     "low_days": 365,
     "price": 56.57,
-    "usual": 90.78,
+    "usual": 90.67,
     "other_seller": true
   },
   {
@@ -1364,7 +1366,7 @@
     "low": 45.96,
     "low_days": 365,
     "price": 45.96,
-    "usual": 79.72,
+    "usual": 79.66,
     "other_seller": true
   },
   {
@@ -1442,7 +1444,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 162.57
+    "usual": 162.35
   },
   {
     "category": "pcparts",
@@ -1478,7 +1480,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 135.36,
+    "usual": 135.29,
     "other_seller": true
   },
   {
@@ -1529,7 +1531,7 @@
     "low": 45.9,
     "low_days": 365,
     "price": 45.9,
-    "usual": 67.42,
+    "usual": 67.32,
     "other_seller": true
   },
   {
@@ -1542,7 +1544,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 136.49,
-    "usual": 198.69,
+    "usual": 198.55,
     "other_seller": true
   },
   {
@@ -1555,7 +1557,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 218.12,
+    "usual": 217.86,
     "best": true
   },
   {
@@ -1691,7 +1693,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 116.78
+    "usual": 116.68
   },
   {
     "category": "music",
@@ -1741,7 +1743,7 @@
     "low": 145.4,
     "low_days": 365,
     "price": 145.4,
-    "usual": 262.47
+    "usual": 262.23
   },
   {
     "category": "music",
@@ -1766,7 +1768,7 @@
     "low": 186.08,
     "low_days": 365,
     "price": 186.08,
-    "usual": 306.31
+    "usual": 306.02
   },
   {
     "category": "music",
@@ -1952,7 +1954,7 @@
     "low": 112.36,
     "low_days": 365,
     "price": 112.36,
-    "usual": 170.54
+    "usual": 170.43
   },
   {
     "category": "garden",
@@ -1976,7 +1978,7 @@
     "low": 56.95,
     "low_days": 365,
     "price": 58.03,
-    "usual": 83.89
+    "usual": 83.84
   },
   {
     "category": "garden",
@@ -1988,7 +1990,7 @@
     "low": 63.48,
     "low_days": 365,
     "price": 63.48,
-    "usual": 104.25,
+    "usual": 104.18,
     "other_seller": true
   },
   {
@@ -2001,7 +2003,7 @@
     "low": 80.04,
     "low_days": 365,
     "price": 80.04,
-    "usual": 129.74
+    "usual": 129.63
   },
   {
     "category": "garden",
@@ -2013,7 +2015,7 @@
     "low": 91.44,
     "low_days": 365,
     "price": 94.71,
-    "usual": 152.61
+    "usual": 152.49
   },
   {
     "category": "garden",
@@ -2025,7 +2027,7 @@
     "low": 114.95,
     "low_days": 365,
     "price": 126.44,
-    "usual": 199.66,
+    "usual": 199.53,
     "other_seller": true
   },
   {
@@ -2038,7 +2040,7 @@
     "low": 53.17,
     "low_days": 365,
     "price": 53.17,
-    "usual": 82.62
+    "usual": 82.57
   },
   {
     "category": "garden",
@@ -2062,7 +2064,7 @@
     "low": 154.79,
     "low_days": 365,
     "price": 154.79,
-    "usual": 250.04,
+    "usual": 249.95,
     "other_seller": true
   },
   {
@@ -2123,7 +2125,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 104.7
+    "usual": 104.64
   },
   {
     "category": "garden",
@@ -2518,11 +2520,11 @@
     "url": "https://www.amazon.fr/dp/B0CS3YTFDK",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 79.95,
+    "low_days": 365,
     "price": 79.95,
     "usual": 116.75,
-    "other_seller": true,
-    "low": 79.95,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "tablets",
@@ -2531,11 +2533,11 @@
     "url": "https://www.amazon.es/dp/B0CP18XF4Z",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 144.99,
+    "low_days": 365,
     "price": 144.99,
     "usual": 353.66,
     "other_seller": true,
-    "low": 144.99,
-    "low_days": 365,
     "best": true
   },
   {
@@ -2545,10 +2547,10 @@
     "url": "https://www.amazon.fr/dp/B084DV41TP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 35.99,
-    "usual": 88.21,
     "low": 35.99,
     "low_days": 365,
+    "price": 35.99,
+    "usual": 88.21,
     "best": true
   },
   {
@@ -2558,11 +2560,11 @@
     "url": "https://www.amazon.fr/dp/B09Q3FV3GZ",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 38.43,
+    "low_days": 365,
     "price": 44.43,
     "usual": 83.97,
-    "other_seller": true,
-    "low": 38.43,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -2571,11 +2573,11 @@
     "url": "https://www.amazon.fr/dp/B07Y7PTL3B",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 119.99,
+    "low_days": 365,
     "price": 119.99,
     "usual": 201.71,
-    "other_seller": true,
-    "low": 119.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -2584,10 +2586,10 @@
     "url": "https://www.amazon.fr/dp/B0GH233457",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 169.48,
-    "usual": 280.36,
     "low": 169.48,
-    "low_days": 365
+    "low_days": 365,
+    "price": 169.48,
+    "usual": 280.36
   },
   {
     "category": "sports",
@@ -2596,10 +2598,10 @@
     "url": "https://www.amazon.fr/dp/B0FHWMG1N7",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 76.27,
-    "usual": 121.18,
     "low": 76.27,
-    "low_days": 365
+    "low_days": 365,
+    "price": 76.27,
+    "usual": 121.18
   },
   {
     "category": "sports",
@@ -2608,10 +2610,10 @@
     "url": "https://www.amazon.fr/dp/B0DJT3T9PM",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 54.0,
-    "usual": 84.33,
     "low": 51.3,
-    "low_days": 365
+    "low_days": 365,
+    "price": 54.0,
+    "usual": 84.33
   },
   {
     "category": "sports",
@@ -2620,9 +2622,95 @@
     "url": "https://www.amazon.es/dp/B08FC3BXW8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 50.76,
-    "usual": 97.4,
     "low": 50.76,
+    "low_days": 365,
+    "price": 50.76,
+    "usual": 97.4
+  },
+  {
+    "category": "whisky",
+    "name": "Roseisle Origami Kite II, Special Release 2024, Single Malt Scotch Whisky",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DH8Z8DYB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 52.47,
+    "usual": 82.95,
+    "low": 47.76,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "Finlaggan RED WINE CASK MATURED Islay Single Malt Whisky 46% Vol. 0",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07STXMBGM",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 32.17,
+    "usual": 51.79,
+    "low": 32.17,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "whisky",
+    "name": "Ardbeg SCORCH Islay Single Malt Limited Edition 46% Vol. 0,7l in Giftbox",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B096ZFCJ21",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 161.69,
+    "usual": 256.75,
+    "low": 148.34,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "The Quiet Man 12 yo single malt",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B06WLGVV1F",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 37.42,
+    "usual": 57.09,
+    "low": 37.42,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "Scapa Scapa The Orcadian Skiren Scotch di Malto Singolo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B01LWN3J7G",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 54.3,
+    "usual": 79.9,
+    "other_seller": true,
+    "low": 50.5,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "Mortlach Ed. Special Releases 2022, 0,7L",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0BN4C464K",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 143.48,
+    "usual": 210.54,
+    "low": 126.4,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "Fuji Single Malt Japanes Whisky",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CJ39CQYJ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.37,
+    "usual": 71.11,
+    "low": 43.43,
     "low_days": 365
   }
 ]

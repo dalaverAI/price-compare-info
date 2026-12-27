@@ -416,7 +416,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 91.85
+    "usual": 91.68
   },
   {
     "category": "smarthome",
@@ -514,7 +514,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.06
+    "usual": 71.94
   },
   {
     "category": "smarthome",
@@ -538,7 +538,7 @@
     "low": 115.0,
     "low_days": 365,
     "price": 119.0,
-    "usual": 174.09
+    "usual": 173.83
   },
   {
     "category": "smarthome",
@@ -731,7 +731,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.3
+    "usual": 86.17
   },
   {
     "category": "smarthome",
@@ -743,7 +743,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.53
+    "usual": 92.35
   },
   {
     "category": "smarthome",
@@ -803,7 +803,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.66
+    "usual": 138.45
   },
   {
     "category": "smarthome",
@@ -851,7 +851,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.33
+    "usual": 119.11
   },
   {
     "category": "smarthome",
@@ -899,7 +899,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.25
+    "usual": 113.06
   },
   {
     "category": "smarthome",
@@ -1021,7 +1021,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.92
+    "usual": 158.71
   },
   {
     "category": "smarthome",
@@ -1094,7 +1094,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.05
+    "usual": 76.93
   },
   {
     "category": "smarthome",
@@ -1198,12 +1198,14 @@
     "name": "D-Link DWM-314-G 5G M2M VPN Router (Robuster Industrie 5G NR Router, Dual-SIM",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B00PS05DI6",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 181.3,
     "low_days": 365,
-    "price": 181.3,
-    "usual": 299.46
+    "price": 277.52,
+    "usual": 299.16,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "networking",
@@ -1215,7 +1217,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 63.89,
+    "usual": 63.75,
     "other_seller": true
   },
   {
@@ -1276,7 +1278,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 615.44
+    "usual": 614.72
   },
   {
     "category": "networking",
@@ -1288,7 +1290,7 @@
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 81.31,
+    "usual": 81.21,
     "other_seller": true
   },
   {
@@ -1301,7 +1303,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 410.58
+    "usual": 410.01
   },
   {
     "category": "networking",
@@ -1339,7 +1341,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.47,
+    "usual": 76.4,
     "other_seller": true
   },
   {
@@ -1390,7 +1392,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 79.88
+    "usual": 79.8
   },
   {
     "category": "networking",
@@ -1556,7 +1558,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 217.86,
+    "usual": 217.5,
     "best": true
   },
   {
@@ -1692,7 +1694,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 116.68
+    "usual": 116.55
   },
   {
     "category": "music",
@@ -1704,7 +1706,7 @@
     "low": 95.27,
     "low_days": 365,
     "price": 95.27,
-    "usual": 141.44
+    "usual": 141.24
   },
   {
     "category": "music",
@@ -1716,7 +1718,7 @@
     "low": 104.99,
     "low_days": 365,
     "price": 110.54,
-    "usual": 160.0
+    "usual": 159.87
   },
   {
     "category": "music",
@@ -1754,7 +1756,7 @@
     "low": 274.86,
     "low_days": 365,
     "price": 275.41,
-    "usual": 496.14,
+    "usual": 495.59,
     "other_seller": true
   },
   {
@@ -1878,7 +1880,7 @@
     "low": 172.0,
     "low_days": 365,
     "price": 189.0,
-    "usual": 289.71
+    "usual": 289.45
   },
   {
     "category": "music",
@@ -2002,7 +2004,7 @@
     "low": 80.04,
     "low_days": 365,
     "price": 80.04,
-    "usual": 129.63
+    "usual": 129.43
   },
   {
     "category": "garden",
@@ -2063,10 +2065,10 @@
     "checked": "2026-12-27",
     "low": 154.79,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 322.92,
     "usual": 249.85,
-    "other_seller": true,
-    "ended": "2026-12-27"
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -2078,7 +2080,7 @@
     "low": 57.86,
     "low_days": 365,
     "price": 57.86,
-    "usual": 95.08
+    "usual": 94.99
   },
   {
     "category": "garden",
@@ -2090,7 +2092,7 @@
     "low": 107.89,
     "low_days": 365,
     "price": 119.9,
-    "usual": 189.43
+    "usual": 189.24
   },
   {
     "category": "garden",
@@ -2114,7 +2116,7 @@
     "low": 326.88,
     "low_days": 365,
     "price": 341.93,
-    "usual": 516.87
+    "usual": 515.97
   },
   {
     "category": "garden",
@@ -2138,7 +2140,7 @@
     "low": 58.98,
     "low_days": 365,
     "price": 58.98,
-    "usual": 84.46,
+    "usual": 84.4,
     "other_seller": true
   },
   {
@@ -2151,7 +2153,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 114.69
+    "usual": 114.5
   },
   {
     "category": "garden",
@@ -2160,10 +2162,10 @@
     "url": "https://www.amazon.es/dp/B017D2JANA",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 52.55,
+    "low": 47.3,
     "low_days": 365,
-    "price": 52.55,
-    "usual": 88.4
+    "price": 47.3,
+    "usual": 88.3
   },
   {
     "category": "garden",
@@ -2175,7 +2177,7 @@
     "low": 98.19,
     "low_days": 365,
     "price": 98.97,
-    "usual": 165.9
+    "usual": 165.77
   },
   {
     "category": "garden",
@@ -2187,7 +2189,7 @@
     "low": 69.94,
     "low_days": 365,
     "price": 75.25,
-    "usual": 113.7
+    "usual": 113.6
   },
   {
     "category": "laptops",
@@ -2199,7 +2201,7 @@
     "low": 786.66,
     "low_days": 365,
     "price": 786.66,
-    "usual": 1228.77,
+    "usual": 1227.57,
     "best": true
   },
   {
@@ -2212,7 +2214,7 @@
     "low": 46.09,
     "low_days": 365,
     "price": 46.09,
-    "usual": 83.44,
+    "usual": 83.39,
     "other_seller": true
   },
   {
@@ -2233,13 +2235,14 @@
     "name": "Shimano XT SM-RT86 Rotor, 6 Bolzen, einfarbig, 180 mm",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0BXGF3NDX",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 56.73,
     "low_days": 365,
-    "price": 56.74,
-    "usual": 98.9,
-    "other_seller": true
+    "price": 115.03,
+    "usual": 98.72,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "sports",
@@ -2251,7 +2254,7 @@
     "low": 106.37,
     "low_days": 365,
     "price": 108.45,
-    "usual": 186.62
+    "usual": 186.39
   },
   {
     "category": "sports",
@@ -3390,10 +3393,10 @@
     "url": "https://www.amazon.it/dp/B0FMKQSFYH",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 106.0,
-    "usual": 152.45,
     "low": 106.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 106.0,
+    "usual": 152.45
   },
   {
     "category": "beauty",
@@ -3402,10 +3405,10 @@
     "url": "https://www.amazon.it/dp/B0GZP29Q4V",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 339.93,
-    "usual": 553.08,
     "low": 339.93,
-    "low_days": 365
+    "low_days": 365,
+    "price": 339.93,
+    "usual": 553.08
   },
   {
     "category": "beauty",
@@ -3414,11 +3417,11 @@
     "url": "https://www.amazon.it/dp/B0CHYJY8GX",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 69.99,
+    "low_days": 365,
     "price": 69.99,
     "usual": 113.75,
-    "other_seller": true,
-    "low": 69.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3427,11 +3430,11 @@
     "url": "https://www.amazon.it/dp/B0C8123MZS",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 110.37,
+    "low_days": 365,
     "price": 110.37,
     "usual": 178.51,
-    "other_seller": true,
-    "low": 110.37,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3440,10 +3443,10 @@
     "url": "https://www.amazon.it/dp/B0G67LZ6KZ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 31.99,
-    "usual": 50.91,
     "low": 28.89,
-    "low_days": 365
+    "low_days": 365,
+    "price": 31.99,
+    "usual": 50.91
   },
   {
     "category": "beauty",
@@ -3452,10 +3455,10 @@
     "url": "https://www.amazon.it/dp/B0CGHZNB9W",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 159.93,
-    "usual": 252.93,
     "low": 159.93,
-    "low_days": 365
+    "low_days": 365,
+    "price": 159.93,
+    "usual": 252.93
   },
   {
     "category": "beauty",
@@ -3464,10 +3467,10 @@
     "url": "https://www.amazon.it/dp/B0GK1XVY2L",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 102.39,
-    "usual": 161.72,
     "low": 92.15,
-    "low_days": 365
+    "low_days": 365,
+    "price": 102.39,
+    "usual": 161.72
   },
   {
     "category": "beauty",
@@ -3476,11 +3479,11 @@
     "url": "https://www.amazon.it/dp/B01M8N9SLV",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 47.5,
+    "low_days": 365,
     "price": 47.5,
     "usual": 73.91,
-    "other_seller": true,
-    "low": 47.5,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3489,10 +3492,10 @@
     "url": "https://www.amazon.it/dp/B0GNMZCWXB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 32.99,
-    "usual": 51.31,
     "low": 29.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 32.99,
+    "usual": 51.31
   },
   {
     "category": "beauty",
@@ -3501,10 +3504,10 @@
     "url": "https://www.amazon.it/dp/B0G16Q26WY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 34.9,
-    "usual": 53.55,
     "low": 34.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 34.9,
+    "usual": 53.55
   },
   {
     "category": "beauty",
@@ -3513,10 +3516,10 @@
     "url": "https://www.amazon.it/dp/B0F2J8W6CB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 119.99,
-    "usual": 179.75,
     "low": 118.2,
-    "low_days": 365
+    "low_days": 365,
+    "price": 119.99,
+    "usual": 179.75
   },
   {
     "category": "beauty",
@@ -3525,10 +3528,10 @@
     "url": "https://www.amazon.it/dp/B0C31F1V9P",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 70.12,
-    "usual": 104.74,
     "low": 70.12,
-    "low_days": 365
+    "low_days": 365,
+    "price": 70.12,
+    "usual": 104.74
   },
   {
     "category": "beauty",
@@ -3537,10 +3540,10 @@
     "url": "https://www.amazon.it/dp/B0DB9KKF58",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 75.08,
-    "usual": 111.78,
     "low": 75.08,
-    "low_days": 365
+    "low_days": 365,
+    "price": 75.08,
+    "usual": 111.78
   },
   {
     "category": "beauty",
@@ -3549,10 +3552,10 @@
     "url": "https://www.amazon.it/dp/B0DP195241",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 39.99,
-    "usual": 59.53,
     "low": 39.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 39.99,
+    "usual": 59.53
   },
   {
     "category": "beauty",
@@ -3561,10 +3564,10 @@
     "url": "https://www.amazon.it/dp/B0CQRRCRXY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 106.95,
-    "usual": 158.96,
     "low": 106.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 106.95,
+    "usual": 158.96
   },
   {
     "category": "beauty",
@@ -3573,10 +3576,10 @@
     "url": "https://www.amazon.it/dp/B0D6YPK36H",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 49.9,
-    "usual": 73.64,
     "low": 44.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.9,
+    "usual": 73.64
   },
   {
     "category": "beauty",
@@ -3585,10 +3588,10 @@
     "url": "https://www.amazon.it/dp/B0F2J6B9ZK",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 59.98,
-    "usual": 88.18,
     "low": 59.89,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.98,
+    "usual": 88.18
   },
   {
     "category": "beauty",
@@ -3597,10 +3600,10 @@
     "url": "https://www.amazon.it/dp/B0GZNZG3QX",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 239.99,
-    "usual": 350.62,
     "low": 223.44,
-    "low_days": 365
+    "low_days": 365,
+    "price": 239.99,
+    "usual": 350.62
   },
   {
     "category": "beauty",
@@ -3609,10 +3612,10 @@
     "url": "https://www.amazon.it/dp/B0HC63KZBC",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 349.98,
-    "usual": 508.72,
     "low": 349.98,
-    "low_days": 365
+    "low_days": 365,
+    "price": 349.98,
+    "usual": 508.72
   },
   {
     "category": "beauty",
@@ -3621,11 +3624,11 @@
     "url": "https://www.amazon.it/dp/B0C6398BZK",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 59.9,
+    "low_days": 365,
     "price": 59.9,
     "usual": 86.5,
-    "other_seller": true,
-    "low": 59.9,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3634,10 +3637,10 @@
     "url": "https://www.amazon.it/dp/B0HC6GMHSS",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 109.97,
-    "usual": 157.89,
     "low": 109.97,
-    "low_days": 365
+    "low_days": 365,
+    "price": 109.97,
+    "usual": 157.89
   },
   {
     "category": "beauty",
@@ -3646,10 +3649,10 @@
     "url": "https://www.amazon.it/dp/B0B1DV8KG8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 34.99,
-    "usual": 50.03,
     "low": 34.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 34.99,
+    "usual": 50.03
   },
   {
     "category": "beauty",
@@ -3658,10 +3661,10 @@
     "url": "https://www.amazon.it/dp/B0GX23H363",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 36.69,
-    "usual": 52.45,
     "low": 27.09,
-    "low_days": 365
+    "low_days": 365,
+    "price": 36.69,
+    "usual": 52.45
   },
   {
     "category": "perfumes",
@@ -3670,10 +3673,10 @@
     "url": "https://www.amazon.de/dp/B0BSHH7MQM",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 54.99,
-    "usual": 84.91,
     "low": 51.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 54.99,
+    "usual": 84.91
   },
   {
     "category": "perfumes",
@@ -3682,10 +3685,10 @@
     "url": "https://www.amazon.de/dp/B0FHMRB8J3",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 42.18,
-    "usual": 70.36,
     "low": 42.18,
-    "low_days": 365
+    "low_days": 365,
+    "price": 42.18,
+    "usual": 70.36
   },
   {
     "category": "perfumes",
@@ -3694,11 +3697,11 @@
     "url": "https://www.amazon.de/dp/B0FB48J3Q4",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 59.99,
+    "low_days": 365,
     "price": 59.99,
     "usual": 90.72,
-    "other_seller": true,
-    "low": 59.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "perfumes",
@@ -3707,11 +3710,11 @@
     "url": "https://www.amazon.de/dp/979077320X",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 91.62,
+    "low_days": 365,
     "price": 91.62,
     "usual": 138.4,
-    "other_seller": true,
-    "low": 91.62,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "perfumes",
@@ -3720,10 +3723,10 @@
     "url": "https://www.amazon.de/dp/B08R3W7BF4",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 99.57,
-    "usual": 149.24,
     "low": 99.57,
-    "low_days": 365
+    "low_days": 365,
+    "price": 99.57,
+    "usual": 149.24
   },
   {
     "category": "perfumes",
@@ -3732,11 +3735,11 @@
     "url": "https://www.amazon.de/dp/B06XDRYNFX",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 56.27,
+    "low_days": 365,
     "price": 61.0,
     "usual": 90.46,
-    "other_seller": true,
-    "low": 56.27,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "perfumes",
@@ -3745,11 +3748,11 @@
     "url": "https://www.amazon.it/dp/979077320X",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 95.56,
+    "low_days": 365,
     "price": 96.87,
     "usual": 142.54,
-    "other_seller": true,
-    "low": 95.56,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "perfumes",
@@ -3758,10 +3761,10 @@
     "url": "https://www.amazon.it/dp/B0FXMJQFBK",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 51.08,
-    "usual": 74.55,
     "low": 47.63,
-    "low_days": 365
+    "low_days": 365,
+    "price": 51.08,
+    "usual": 74.55
   },
   {
     "category": "designer",
@@ -3770,11 +3773,304 @@
     "url": "https://www.amazon.de/dp/B0DS6K4CRT",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 154.94,
+    "low_days": 365,
     "price": 154.94,
     "usual": 352.14,
     "other_seller": true,
-    "low": 154.94,
-    "low_days": 365,
     "best": true
+  },
+  {
+    "category": "sports",
+    "name": "POC Kortal Race MIPS – Casco MTB Enduro con MIPS & RECCO",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FHNDYBQ3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 170.99,
+    "usual": 278.83,
+    "low": 141.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "POC Cularis MIPS – Casco MTB Trail & XC con MIPS Air Node",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0D9YQ17ZH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 134.49,
+    "usual": 193.06,
+    "low": 129.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "POC Aspire Mid – gafas de sol deportivas y lifestyle con lente Clarity",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DWSR1KVF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 99.99,
+    "usual": 143.18,
+    "low": 99.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "ABUS Casco de Bicicleta HYP-E B.LACE, Talla L, Gris",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DBVZKWDJ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 216.99,
+    "usual": 310.18,
+    "low": 216.99,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Hauptstadtkoffer - Alex - Set de 3 Valises rigides Bagage Trolley 4 Roues, (S",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B00518KPTM",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 76.31,
+    "usual": 133.51,
+    "low": 76.31,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Eastpak TRANVERZ S Valise, 45 cm, 42 L",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0D8KKLWN3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 92.87,
+    "usual": 150.55,
+    "other_seller": true,
+    "low": 91.62,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "American Tourister Soundbox Valise 4 Roues, 55 cm",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DX2FKPZB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 97.95,
+    "usual": 152.86,
+    "low": 97.95,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "American Tourister Bon Air Maleta trolley grande, 75 cm",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B076CRLVYM",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 137.74,
+    "low": 79.99,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE Y THERMOBALL TRACTION MULE II Pantuflas",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0BZ8YS6GB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 64.98,
+    "usual": 111.23,
+    "other_seller": true,
+    "low": 64.98,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE M Aconcagua Hooded Jkt Drkchn S EU",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FX3H862N",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 128.94,
+    "usual": 216.78,
+    "low": 128.94,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Eastpak TRANVERZ L Maleta, 79 x 40 x 33 cm, 121 L",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0771G89DF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.0,
+    "usual": 128.32,
+    "low": 78.22,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "HAUPTSTADTKOFFER - Spree - Equipaje de Mano, Maleta rígida, Trolley expandible",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B01M249CHA",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 95.94,
+    "usual": 152.65,
+    "low": 89.95,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Eastpak Leatherface S + Bolsa de Viaje, 55 x 34 x 26 cm, 41 L",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07KY8Q9GC",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 51.6,
+    "usual": 81.25,
+    "low": 47.35,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "American Tourister Wavebreaker Disney Maleta trolley de cabina, 55 cm",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0846JPC73",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 74.95,
+    "usual": 111.05,
+    "low": 74.95,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE NF0A5LWF32F1 W THERMOBALL PROGRESSIVE ZIP II WP Mujer GARDENIA",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09TRZQBX9",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 77.0,
+    "usual": 110.91,
+    "low": 72.2,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Rowenta Stylo Contour des Yeux Anti-Fatigue, Réduit les Signes de Fatigue",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B08NK7QTVJ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.95,
+    "usual": 123.23,
+    "other_seller": true,
+    "low": 49.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Estée Lauder Double Wear Fond de Teint Mat Longue Tenue Stay-in-Place SPF 10",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GFH1VSPJ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 31.7,
+    "usual": 60.97,
+    "low": 29.9,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean 9000 nouvelle génération",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GZP39LR9",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 485.56,
+    "usual": 840.29,
+    "low": 399.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Lumea série 8000, Épilateur à lumière pulsée",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B098P52S8V",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 299.95,
+    "usual": 518.32,
+    "low": 289.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Rasoir Electrique Homme Series 9+ Pro 9660CCE Noir",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0HC6DPFN5",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 315.03,
+    "usual": 538.94,
+    "other_seller": true,
+    "low": 315.03,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Estée Lauder Revitalizing Supreme+ Night Crème de Nuit Repulpante",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DB9KKF58",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 63.34,
+    "usual": 103.08,
+    "low": 63.34,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B Pro 5000 Brosse À Dents Électrique Rechargeable Avec 1 Manche Connecté",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B07DGNCBY5",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 99.95,
+    "usual": 162.01,
+    "other_seller": true,
+    "low": 99.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare G3 Premium Gum Care",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DHZQY2DW",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 34.99,
+    "usual": 69.76,
+    "low": 34.0,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO UFO 3, hidratación facial profunda, Spa facial 5 en 1",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0C7ZZM4RY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 89.0,
+    "usual": 173.49,
+    "low": 89.0,
+    "low_days": 365
   }
 ]

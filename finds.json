@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2334.77
+    "usual": 2335.11
   },
   {
     "category": "tablets",
@@ -175,7 +175,7 @@
     "low": 338.06,
     "low_days": 365,
     "price": 338.07,
-    "usual": 488.42,
+    "usual": 488.19,
     "other_seller": true
   },
   {
@@ -303,7 +303,7 @@
     "low": 1092.49,
     "low_days": 365,
     "price": 1149.99,
-    "usual": 1643.45,
+    "usual": 1642.34,
     "other_seller": true
   },
   {
@@ -355,7 +355,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 170.16
+    "usual": 169.94
   },
   {
     "category": "smarthome",
@@ -439,7 +439,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 157.0,
+    "usual": 156.86,
     "other_seller": true
   },
   {
@@ -561,7 +561,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 156.97
+    "usual": 156.84
   },
   {
     "category": "smarthome",
@@ -597,7 +597,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.92
+    "usual": 81.81
   },
   {
     "category": "smarthome",
@@ -609,7 +609,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 114.16
+    "usual": 114.03
   },
   {
     "category": "smarthome",
@@ -682,7 +682,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.88
+    "usual": 124.73
   },
   {
     "category": "smarthome",
@@ -694,7 +694,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.44
+    "usual": 175.22
   },
   {
     "category": "smarthome",
@@ -718,7 +718,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.32
+    "usual": 82.22
   },
   {
     "category": "smarthome",
@@ -814,7 +814,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.95
+    "usual": 76.88
   },
   {
     "category": "smarthome",
@@ -838,7 +838,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.52
+    "usual": 175.3
   },
   {
     "category": "smarthome",
@@ -886,7 +886,7 @@
     "low": 54.46,
     "low_days": 365,
     "price": 54.46,
-    "usual": 90.73
+    "usual": 90.63
   },
   {
     "category": "smarthome",
@@ -946,7 +946,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.16
+    "usual": 77.09
   },
   {
     "category": "smarthome",
@@ -958,7 +958,7 @@
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 164.74
+    "usual": 164.58
   },
   {
     "category": "smarthome",
@@ -982,7 +982,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.54,
+    "usual": 153.51,
     "other_seller": true
   },
   {
@@ -1044,7 +1044,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.29
+    "usual": 72.22
   },
   {
     "category": "smarthome",
@@ -1153,7 +1153,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 241.94
+    "usual": 241.77
   },
   {
     "category": "smarthome",
@@ -1263,7 +1263,7 @@
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 329.51
+    "usual": 329.29
   },
   {
     "category": "networking",
@@ -1338,7 +1338,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.55,
+    "usual": 76.5,
     "other_seller": true
   },
   {
@@ -1377,7 +1377,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.66
+    "usual": 172.56
   },
   {
     "category": "networking",
@@ -1401,7 +1401,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.79,
+    "usual": 76.74,
     "other_seller": true
   },
   {
@@ -1454,7 +1454,7 @@
     "low": 65.44,
     "low_days": 365,
     "price": 65.44,
-    "usual": 109.98
+    "usual": 109.95
   },
   {
     "category": "pcparts",
@@ -1466,7 +1466,7 @@
     "low": 107.84,
     "low_days": 365,
     "price": 117.65,
-    "usual": 196.55
+    "usual": 196.44
   },
   {
     "category": "pcparts",
@@ -1581,7 +1581,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 126.63
+    "usual": 126.53
   },
   {
     "category": "pcparts",
@@ -1606,7 +1606,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 120.26
+    "usual": 120.19
   },
   {
     "category": "pcparts",
@@ -1643,7 +1643,7 @@
     "low": 80.2,
     "low_days": 365,
     "price": 82.68,
-    "usual": 118.41
+    "usual": 118.33
   },
   {
     "category": "pcparts",
@@ -1802,7 +1802,7 @@
     "low": 106.26,
     "low_days": 365,
     "price": 110.09,
-    "usual": 175.59,
+    "usual": 175.45,
     "other_seller": true
   },
   {
@@ -1815,7 +1815,7 @@
     "low": 524.32,
     "low_days": 365,
     "price": 524.32,
-    "usual": 777.44,
+    "usual": 777.11,
     "other_seller": true
   },
   {
@@ -1877,7 +1877,7 @@
     "low": 172.0,
     "low_days": 365,
     "price": 189.0,
-    "usual": 289.97
+    "usual": 289.81
   },
   {
     "category": "music",
@@ -1889,7 +1889,7 @@
     "low": 272.79,
     "low_days": 365,
     "price": 272.79,
-    "usual": 410.69,
+    "usual": 410.51,
     "other_seller": true
   },
   {
@@ -1914,7 +1914,7 @@
     "low": 84.64,
     "low_days": 365,
     "price": 84.64,
-    "usual": 121.93
+    "usual": 121.87
   },
   {
     "category": "music",
@@ -1926,7 +1926,7 @@
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 111.97,
+    "usual": 111.88,
     "other_seller": true
   },
   {
@@ -2059,11 +2059,11 @@
     "url": "https://www.amazon.fr/dp/B0CP18XF4Z",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 154.79,
+    "low_days": 365,
     "price": 154.79,
     "usual": 250.04,
     "other_seller": true,
-    "low": 154.79,
-    "low_days": 365,
     "best": true
   },
   {
@@ -2073,10 +2073,10 @@
     "url": "https://www.amazon.fr/dp/B093H37MGR",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 57.86,
-    "usual": 95.14,
     "low": 57.86,
-    "low_days": 365
+    "low_days": 365,
+    "price": 57.86,
+    "usual": 95.14
   },
   {
     "category": "garden",
@@ -2085,10 +2085,10 @@
     "url": "https://www.amazon.fr/dp/B0CF2CQ8PZ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 119.9,
-    "usual": 189.55,
     "low": 107.89,
-    "low_days": 365
+    "low_days": 365,
+    "price": 119.9,
+    "usual": 189.55
   },
   {
     "category": "garden",
@@ -2097,10 +2097,10 @@
     "url": "https://www.amazon.fr/dp/B00URUWIV2",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 59.0,
-    "usual": 91.7,
     "low": 59.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.0,
+    "usual": 91.7
   },
   {
     "category": "garden",
@@ -2109,10 +2109,10 @@
     "url": "https://www.amazon.fr/dp/B08LVZKXNY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 341.93,
-    "usual": 517.39,
     "low": 326.88,
-    "low_days": 365
+    "low_days": 365,
+    "price": 341.93,
+    "usual": 517.39
   },
   {
     "category": "garden",
@@ -2121,10 +2121,10 @@
     "url": "https://www.amazon.fr/dp/B006NYH6IG",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 71.6,
-    "usual": 104.7,
     "low": 71.58,
-    "low_days": 365
+    "low_days": 365,
+    "price": 71.6,
+    "usual": 104.7
   },
   {
     "category": "garden",
@@ -2133,11 +2133,11 @@
     "url": "https://www.amazon.fr/dp/B087KNXH3L",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 58.98,
+    "low_days": 365,
     "price": 58.98,
     "usual": 84.5,
-    "other_seller": true,
-    "low": 58.98,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -2146,10 +2146,10 @@
     "url": "https://www.amazon.es/dp/B00M1QJSFE",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 63.47,
-    "usual": 114.8,
     "low": 63.47,
-    "low_days": 365
+    "low_days": 365,
+    "price": 63.47,
+    "usual": 114.8
   },
   {
     "category": "garden",
@@ -2158,10 +2158,10 @@
     "url": "https://www.amazon.es/dp/B017D2JANA",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 52.55,
-    "usual": 88.45,
     "low": 52.55,
-    "low_days": 365
+    "low_days": 365,
+    "price": 52.55,
+    "usual": 88.45
   },
   {
     "category": "garden",
@@ -2170,10 +2170,10 @@
     "url": "https://www.amazon.es/dp/B0797J6CJG",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 98.97,
-    "usual": 165.98,
     "low": 98.19,
-    "low_days": 365
+    "low_days": 365,
+    "price": 98.97,
+    "usual": 165.98
   },
   {
     "category": "garden",
@@ -2182,9 +2182,335 @@
     "url": "https://www.amazon.es/dp/B06XVGHDVV",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 75.25,
-    "usual": 113.77,
     "low": 69.94,
+    "low_days": 365,
+    "price": 75.25,
+    "usual": 113.77
+  },
+  {
+    "category": "laptops",
+    "name": "ASUS Zenbook A16 UX3607QA#B0H264DD2N, Notebook con display 16\" OLED, 60Hz",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0H264DD2N",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 786.66,
+    "usual": 1229.24,
+    "low": 786.66,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "sports",
+    "name": "ABUS MTB-Helm MoTrip - robuster Fahrradhelm mit höhenverstellbarem Schirm für",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B09B2YS9YB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 46.09,
+    "usual": 83.45,
+    "other_seller": true,
+    "low": 46.09,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "ABUS Unisex, Fahrradhelm, Orange (Shrimp Orange), S (51-55 cm)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B088PJ2VJK",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.0,
+    "usual": 121.43,
+    "other_seller": true,
+    "low": 69.0,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Shimano XT SM-RT86 Rotor, 6 Bolzen, einfarbig, 180 mm",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BXGF3NDX",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 56.74,
+    "usual": 98.97,
+    "other_seller": true,
+    "low": 56.73,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "POC Ventral Air MIPS – Aerodynamischer Rennradhelm mit MIPS",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0D9YQKW4C",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 108.45,
+    "usual": 186.71,
+    "low": 106.37,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "KETTLER Kraftstation Basic für Zuhause, Multistation 50 kg Gewichtsblock",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GRWMTMVD",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 399.0,
+    "usual": 682.78,
+    "other_seller": true,
+    "low": 399.0,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Giro - Trig MIPS Helme - Erwachsene Unisex - Schutzausrüstung, Fahrradhelm",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B08FP4MP8W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 80.0,
+    "usual": 123.49,
+    "other_seller": true,
+    "low": 70.19,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Head Motion Pro Pickleball Men WHBK",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0G315R64H",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 68.17,
+    "usual": 104.16,
+    "low": 66.6,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "KETTLER Heimtrainer HOI RIDE STONE",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CN5XHGVC",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 299.0,
+    "usual": 454.46,
+    "other_seller": true,
+    "low": 299.0,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Wilson Profile Jr Golfset für junge Spieler, Rechtshand, Größe Klein",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GGJM4L5C",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 126.0,
+    "usual": 187.68,
+    "other_seller": true,
+    "low": 126.0,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Callaway Golf Supersoft Golfbälle (2025, USA)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DHT6SDJR",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 88.12,
+    "usual": 130.45,
+    "other_seller": true,
+    "low": 81.01,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Thule Paramount 26l 26 L Fahrradpacktasche Und Rucksack In Einem",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CSDZ5SJC",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 93.3,
+    "usual": 137.38,
+    "low": 93.3,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Osprey Kestrel Herren Rucksack, 48L, Bonsai Green, L/XL",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BKQHZZSQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 123.9,
+    "usual": 177.17,
+    "other_seller": true,
+    "low": 123.9,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Osprey Kestrel Herren-Trekkingrucksack, 38L Small/Medium, Atlas Blue",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BKQJBMVH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 90.9,
+    "usual": 129.86,
+    "low": 90.9,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "POC VPD Air Flow Elbow, Protezione Unisex-Adult, Uranium Black, M",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BFD7PFR3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 39.95,
+    "usual": 91.56,
+    "low": 39.95,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "sports",
+    "name": "ABUS Casco da bici da strada StormChaser",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08X1TVDTF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 77.49,
+    "usual": 148.2,
+    "low": 75.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "ABUS Casco da Corsa AirBreaker, Pure White, Taglia S",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DBVZRZLR",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 129.99,
+    "usual": 210.17,
+    "low": 129.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Garmin fēnix 7 Solar, Smartwatch con ricarica solare, 47mm, Display 1,3\"",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09M48SLPZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 599.95,
+    "usual": 945.24,
+    "other_seller": true,
+    "low": 599.95,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "SHIMANO XT SM-RT86 - Rotore a 6 bulloni, 180 mm",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BXGF3NDX",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 55.84,
+    "usual": 87.54,
+    "other_seller": true,
+    "low": 55.83,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "POC Ventral Air MIPS – Casco Strada Aerodinamico con MIPS",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D9YSN7T7",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 154.99,
+    "usual": 234.11,
+    "low": 141.99,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Mammut Aenergy - Imbracatura M",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08V17FMJ5",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 55.19,
+    "usual": 82.46,
+    "low": 52.8,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Asics Gel-Dedicate 8 Padel Sneaker",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0G2M7YK6T",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 62.98,
+    "usual": 92.91,
+    "low": 62.4,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "HEAD Tour Padel Taschen L WH",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GHMYLLXZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 56.49,
+    "usual": 82.6,
+    "low": 56.49,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Segway-Ninebot, Monopattino Elettrico, Modello F65I per adulti",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BGM3R8H8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 389.13,
+    "usual": 567.07,
+    "low": 343.35,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Wilson Harmonized X5 - Putter da golf, mano destra, 86,4 cm",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F492FMWY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 60.0,
+    "usual": 86.18,
+    "other_seller": true,
+    "low": 54.34,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Salomon Active Skin 8 Set, tasche sul petto per l'idratazione facile",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0C5LVDQQ3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 70.99,
+    "usual": 101.73,
+    "low": 70.99,
     "low_days": 365
   }
 ]

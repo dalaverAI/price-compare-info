@@ -84,7 +84,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 192.76,
-    "usual": 321.78,
+    "usual": 321.27,
     "best": true
   },
   {
@@ -180,13 +180,11 @@
     "name": "Le Creuset Skillet profond en fonte émaillée Signature avec poignée",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DT1HKRG2",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 150.74,
     "low_days": 365,
-    "price": 150.74,
-    "usual": 223.54,
-    "other_seller": true
+    "ended": "2026-12-27"
   },
   {
     "category": "kitchen",
@@ -248,7 +246,7 @@
     "low": 888.0,
     "low_days": 365,
     "price": 888.0,
-    "usual": 1316.26
+    "usual": 1311.79
   },
   {
     "category": "garden",
@@ -286,7 +284,7 @@
     "low": 1080.26,
     "low_days": 365,
     "price": 1099.39,
-    "usual": 2005.63,
+    "usual": 1999.35,
     "other_seller": true
   },
   {
@@ -398,7 +396,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.55
+    "usual": 86.37
   },
   {
     "category": "smarthome",
@@ -471,7 +469,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.49
+    "usual": 76.33
   },
   {
     "category": "smarthome",
@@ -569,7 +567,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.27
+    "usual": 123.93
   },
   {
     "category": "smarthome",
@@ -617,7 +615,7 @@
     "low": 80.24,
     "low_days": 365,
     "price": 80.24,
-    "usual": 139.86
+    "usual": 139.64
   },
   {
     "category": "smarthome",
@@ -750,7 +748,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.1
+    "usual": 112.84
   },
   {
     "category": "smarthome",
@@ -762,7 +760,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 85.99
+    "usual": 85.8
   },
   {
     "category": "smarthome",
@@ -774,7 +772,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.07
+    "usual": 76.9
   },
   {
     "category": "smarthome",
@@ -930,7 +928,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.61
+    "usual": 138.32
   },
   {
     "category": "smarthome",
@@ -1052,7 +1050,7 @@
     "low": 164.99,
     "low_days": 365,
     "price": 164.99,
-    "usual": 244.5
+    "usual": 244.06
   },
   {
     "category": "smarthome",
@@ -1113,7 +1111,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.46
+    "usual": 138.17
   },
   {
     "category": "smarthome",
@@ -1125,7 +1123,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.18
+    "usual": 72.01
   },
   {
     "category": "smarthome",
@@ -1441,7 +1439,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 162.02
+    "usual": 161.48
   },
   {
     "category": "pcparts",
@@ -1975,7 +1973,7 @@
     "low": 56.95,
     "low_days": 365,
     "price": 58.03,
-    "usual": 83.78
+    "usual": 83.69
   },
   {
     "category": "garden",
@@ -2012,7 +2010,7 @@
     "low": 91.44,
     "low_days": 365,
     "price": 94.71,
-    "usual": 152.36
+    "usual": 152.13
   },
   {
     "category": "garden",
@@ -2063,7 +2061,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 322.92,
-    "usual": 249.85,
+    "usual": 250.16,
     "other_seller": true
   },
   {
@@ -2124,7 +2122,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 104.54
+    "usual": 104.38
   },
   {
     "category": "garden",
@@ -2634,7 +2632,7 @@
     "low": 47.76,
     "low_days": 365,
     "price": 52.47,
-    "usual": 82.87
+    "usual": 82.75
   },
   {
     "category": "whisky",
@@ -2671,7 +2669,7 @@
     "low": 37.42,
     "low_days": 365,
     "price": 37.42,
-    "usual": 57.0
+    "usual": 56.86
   },
   {
     "category": "whisky",
@@ -2708,7 +2706,7 @@
     "low": 43.43,
     "low_days": 365,
     "price": 49.37,
-    "usual": 71.06
+    "usual": 70.98
   },
   {
     "category": "tools",
@@ -3155,10 +3153,10 @@
     "checked": "2026-12-27",
     "low": 170.09,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 305.53,
     "usual": 253.6,
-    "other_seller": true,
-    "ended": "2026-12-27"
+    "other_seller": true
   },
   {
     "category": "cameras",
@@ -3401,7 +3399,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 553.08
+    "usual": 551.76
   },
   {
     "category": "beauty",
@@ -3426,7 +3424,7 @@
     "low": 110.37,
     "low_days": 365,
     "price": 110.37,
-    "usual": 178.51,
+    "usual": 178.22,
     "other_seller": true
   },
   {
@@ -3439,7 +3437,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 50.91
+    "usual": 50.83
   },
   {
     "category": "beauty",
@@ -3463,7 +3461,7 @@
     "low": 92.15,
     "low_days": 365,
     "price": 102.39,
-    "usual": 161.72
+    "usual": 161.65
   },
   {
     "category": "beauty",
@@ -3475,7 +3473,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 73.91,
+    "usual": 73.85,
     "other_seller": true
   },
   {
@@ -3500,7 +3498,7 @@
     "low": 34.9,
     "low_days": 365,
     "price": 34.9,
-    "usual": 53.55
+    "usual": 53.48
   },
   {
     "category": "beauty",
@@ -3524,7 +3522,7 @@
     "low": 70.12,
     "low_days": 365,
     "price": 70.12,
-    "usual": 104.74
+    "usual": 104.54
   },
   {
     "category": "beauty",
@@ -3536,7 +3534,7 @@
     "low": 75.08,
     "low_days": 365,
     "price": 75.08,
-    "usual": 111.78
+    "usual": 111.61
   },
   {
     "category": "beauty",
@@ -3560,7 +3558,7 @@
     "low": 106.95,
     "low_days": 365,
     "price": 106.95,
-    "usual": 158.96
+    "usual": 158.75
   },
   {
     "category": "beauty",
@@ -3596,7 +3594,7 @@
     "low": 223.44,
     "low_days": 365,
     "price": 239.99,
-    "usual": 350.62
+    "usual": 349.62
   },
   {
     "category": "beauty",
@@ -3608,7 +3606,7 @@
     "low": 349.98,
     "low_days": 365,
     "price": 349.98,
-    "usual": 508.72
+    "usual": 508.04
   },
   {
     "category": "beauty",
@@ -3620,7 +3618,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 86.5,
+    "usual": 86.4,
     "other_seller": true
   },
   {
@@ -3645,7 +3643,7 @@
     "low": 34.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 50.03
+    "usual": 50.01
   },
   {
     "category": "beauty",
@@ -3657,7 +3655,7 @@
     "low": 27.09,
     "low_days": 365,
     "price": 36.69,
-    "usual": 52.45
+    "usual": 52.38
   },
   {
     "category": "perfumes",
@@ -3676,12 +3674,13 @@
     "name": "Alien Extraintense Set (30ML EDP + 10ML EDP)",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FHMRB8J3",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 42.18,
     "low_days": 365,
-    "price": 42.18,
-    "usual": 70.36
+    "price": 59.97,
+    "usual": 70.2,
+    "ended": "2026-12-27"
   },
   {
     "category": "perfumes",
@@ -3693,7 +3692,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 90.72,
+    "usual": 90.58,
     "other_seller": true
   },
   {
@@ -3706,7 +3705,7 @@
     "low": 91.62,
     "low_days": 365,
     "price": 91.62,
-    "usual": 138.4,
+    "usual": 138.24,
     "other_seller": true
   },
   {
@@ -3719,7 +3718,7 @@
     "low": 99.57,
     "low_days": 365,
     "price": 99.57,
-    "usual": 149.24
+    "usual": 149.08
   },
   {
     "category": "perfumes",
@@ -3731,7 +3730,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 90.46,
+    "usual": 90.37,
     "other_seller": true
   },
   {
@@ -3744,7 +3743,7 @@
     "low": 95.56,
     "low_days": 365,
     "price": 96.87,
-    "usual": 142.54,
+    "usual": 142.38,
     "other_seller": true
   },
   {
@@ -3757,7 +3756,7 @@
     "low": 47.63,
     "low_days": 365,
     "price": 51.08,
-    "usual": 74.55
+    "usual": 74.49
   },
   {
     "category": "designer",
@@ -4746,10 +4745,10 @@
     "url": "https://www.amazon.it/dp/B0HBQ6QGM2",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 409.99,
-    "usual": 654.2,
     "low": 399.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 409.99,
+    "usual": 654.2
   },
   {
     "category": "laptops",
@@ -4758,10 +4757,10 @@
     "url": "https://www.amazon.de/dp/B0HHRNDMZC",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 459.0,
-    "usual": 680.69,
     "low": 459.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 459.0,
+    "usual": 680.69
   },
   {
     "category": "audio",
@@ -4770,10 +4769,36 @@
     "url": "https://www.amazon.fr/dp/B0DWTD2D4M",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 272.34,
+    "low_days": 365,
     "price": 419.17,
     "usual": 628.18,
+    "other_seller": true
+  },
+  {
+    "category": "kids",
+    "name": "2017 newest LEGO NASA Apollo Saturn V",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B077QYBL84",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 248.12,
+    "usual": 498.04,
     "other_seller": true,
-    "low": 272.34,
+    "low": 248.12,
+    "low_days": 365
+  },
+  {
+    "category": "kids",
+    "name": "Stokke Snoozi™ Berceau Lit Bébé Nouveau-né Portable, Gris Graphite",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CJJZWQZG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 159.95,
+    "usual": 230.97,
+    "other_seller": true,
+    "low": 159.95,
     "low_days": 365
   }
 ]

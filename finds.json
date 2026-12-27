@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2335.46
+    "usual": 2336.16
   },
   {
     "category": "tablets",
@@ -343,7 +343,7 @@
     "low": 31.99,
     "low_days": 365,
     "price": 31.99,
-    "usual": 487.06,
+    "usual": 484.36,
     "best": true
   },
   {
@@ -392,7 +392,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.16
+    "usual": 80.95
   },
   {
     "category": "smarthome",
@@ -598,7 +598,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.71
+    "usual": 81.5
   },
   {
     "category": "smarthome",
@@ -719,7 +719,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.11
+    "usual": 81.9
   },
   {
     "category": "smarthome",
@@ -863,7 +863,7 @@
     "low": 44.55,
     "low_days": 365,
     "price": 44.55,
-    "usual": 80.36
+    "usual": 80.15
   },
   {
     "category": "smarthome",
@@ -911,7 +911,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 108.37
+    "usual": 108.14
   },
   {
     "category": "smarthome",
@@ -983,7 +983,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.47,
+    "usual": 153.4,
     "other_seller": true
   },
   {
@@ -1045,7 +1045,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.14
+    "usual": 72.0
   },
   {
     "category": "smarthome",
@@ -1154,7 +1154,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 241.6
+    "usual": 241.5
   },
   {
     "category": "smarthome",
@@ -1266,7 +1266,7 @@
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 329.06
+    "usual": 328.61
   },
   {
     "category": "networking",
@@ -1380,7 +1380,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.45
+    "usual": 172.24
   },
   {
     "category": "networking",
@@ -1404,7 +1404,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.69,
+    "usual": 76.59,
     "other_seller": true
   },
   {
@@ -1584,7 +1584,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 126.44
+    "usual": 126.25
   },
   {
     "category": "pcparts",
@@ -1609,7 +1609,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 120.13
+    "usual": 119.99
   },
   {
     "category": "pcparts",
@@ -1670,7 +1670,7 @@
     "low": 248.96,
     "low_days": 365,
     "price": 251.94,
-    "usual": 469.6
+    "usual": 468.65
   },
   {
     "category": "pcparts",
@@ -1805,7 +1805,7 @@
     "low": 106.26,
     "low_days": 365,
     "price": 110.09,
-    "usual": 175.32,
+    "usual": 175.05,
     "other_seller": true
   },
   {
@@ -1818,7 +1818,7 @@
     "low": 524.32,
     "low_days": 365,
     "price": 524.32,
-    "usual": 776.78,
+    "usual": 776.11,
     "other_seller": true
   },
   {
@@ -1914,10 +1914,10 @@
     "url": "https://www.amazon.es/dp/B08T9C9Y6W",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 84.64,
+    "low": 76.18,
     "low_days": 365,
-    "price": 84.64,
-    "usual": 121.81
+    "price": 76.18,
+    "usual": 121.67
   },
   {
     "category": "music",
@@ -1929,7 +1929,7 @@
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 111.79,
+    "usual": 111.6,
     "other_seller": true
   },
   {
@@ -2266,7 +2266,7 @@
     "low": 399.0,
     "low_days": 365,
     "price": 399.0,
-    "usual": 682.36,
+    "usual": 681.52,
     "other_seller": true
   },
   {
@@ -2279,7 +2279,7 @@
     "low": 70.19,
     "low_days": 365,
     "price": 80.0,
-    "usual": 123.43,
+    "usual": 123.31,
     "other_seller": true
   },
   {
@@ -2317,7 +2317,7 @@
     "low": 126.0,
     "low_days": 365,
     "price": 126.0,
-    "usual": 187.59,
+    "usual": 187.41,
     "other_seller": true
   },
   {
@@ -2330,7 +2330,7 @@
     "low": 81.01,
     "low_days": 365,
     "price": 88.12,
-    "usual": 130.38,
+    "usual": 130.22,
     "other_seller": true
   },
   {
@@ -2355,7 +2355,7 @@
     "low": 123.9,
     "low_days": 365,
     "price": 123.9,
-    "usual": 177.07,
+    "usual": 176.85,
     "other_seller": true
   },
   {
@@ -2368,7 +2368,7 @@
     "low": 90.9,
     "low_days": 365,
     "price": 90.9,
-    "usual": 129.78
+    "usual": 129.61
   },
   {
     "category": "sports",
@@ -2454,7 +2454,7 @@
     "low": 52.8,
     "low_days": 365,
     "price": 55.19,
-    "usual": 82.39
+    "usual": 82.24
   },
   {
     "category": "sports",
@@ -2478,7 +2478,7 @@
     "low": 56.49,
     "low_days": 365,
     "price": 56.49,
-    "usual": 82.56
+    "usual": 82.48
   },
   {
     "category": "sports",
@@ -2554,7 +2554,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 35.99,
-    "usual": 88.08,
+    "usual": 87.72,
     "best": true
   },
   {
@@ -2567,7 +2567,7 @@
     "low": 38.43,
     "low_days": 365,
     "price": 44.43,
-    "usual": 83.95,
+    "usual": 83.91,
     "other_seller": true
   },
   {
@@ -2768,7 +2768,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 172.43,
+    "usual": 172.09,
     "other_seller": true,
     "best": true
   },
@@ -2782,7 +2782,7 @@
     "low": 37.37,
     "low_days": 365,
     "price": 37.37,
-    "usual": 98.91,
+    "usual": 98.62,
     "best": true
   },
   {
@@ -4080,10 +4080,10 @@
     "url": "https://www.amazon.it/dp/B0B528949F",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 60.73,
-    "usual": 107.95,
     "low": 58.57,
-    "low_days": 365
+    "low_days": 365,
+    "price": 60.73,
+    "usual": 107.95
   },
   {
     "category": "designer",
@@ -4092,10 +4092,10 @@
     "url": "https://www.amazon.de/dp/B0GGH2KVZ1",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 78.96,
-    "usual": 157.15,
     "low": 78.96,
-    "low_days": 365
+    "low_days": 365,
+    "price": 78.96,
+    "usual": 157.15
   },
   {
     "category": "designer",
@@ -4104,10 +4104,10 @@
     "url": "https://www.amazon.de/dp/B0GF95HB4M",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 58.36,
-    "usual": 112.67,
     "low": 58.36,
-    "low_days": 365
+    "low_days": 365,
+    "price": 58.36,
+    "usual": 112.67
   },
   {
     "category": "designer",
@@ -4116,10 +4116,10 @@
     "url": "https://www.amazon.de/dp/B0F24NKCGJ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 156.0,
-    "usual": 278.62,
     "low": 156.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 156.0,
+    "usual": 278.62
   },
   {
     "category": "designer",
@@ -4128,10 +4128,10 @@
     "url": "https://www.amazon.de/dp/B0FDGWKJ2P",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 61.96,
-    "usual": 108.53,
     "low": 56.2,
-    "low_days": 365
+    "low_days": 365,
+    "price": 61.96,
+    "usual": 108.53
   },
   {
     "category": "designer",
@@ -4140,11 +4140,11 @@
     "url": "https://www.amazon.de/dp/B0CGVK3Z91",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 92.0,
+    "low_days": 365,
     "price": 92.0,
     "usual": 155.62,
-    "other_seller": true,
-    "low": 92.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4153,10 +4153,10 @@
     "url": "https://www.amazon.de/dp/B0GL89MCTV",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 72.19,
-    "usual": 121.71,
     "low": 72.19,
-    "low_days": 365
+    "low_days": 365,
+    "price": 72.19,
+    "usual": 121.71
   },
   {
     "category": "designer",
@@ -4165,10 +4165,10 @@
     "url": "https://www.amazon.de/dp/B0D8QH7JFW",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 106.41,
-    "usual": 175.16,
     "low": 106.41,
-    "low_days": 365
+    "low_days": 365,
+    "price": 106.41,
+    "usual": 175.16
   },
   {
     "category": "designer",
@@ -4177,10 +4177,10 @@
     "url": "https://www.amazon.de/dp/B0FCJQJGRN",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 78.95,
-    "usual": 127.87,
     "low": 78.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 78.95,
+    "usual": 127.87
   },
   {
     "category": "designer",
@@ -4189,10 +4189,10 @@
     "url": "https://www.amazon.de/dp/B015QE55KO",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 97.72,
-    "usual": 153.73,
     "low": 90.07,
-    "low_days": 365
+    "low_days": 365,
+    "price": 97.72,
+    "usual": 153.73
   },
   {
     "category": "designer",
@@ -4201,10 +4201,10 @@
     "url": "https://www.amazon.de/dp/B00JGODETK",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 117.67,
-    "usual": 181.93,
     "low": 104.89,
-    "low_days": 365
+    "low_days": 365,
+    "price": 117.67,
+    "usual": 181.93
   },
   {
     "category": "designer",
@@ -4213,10 +4213,10 @@
     "url": "https://www.amazon.de/dp/B0FDGWDLLB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 70.36,
-    "usual": 107.97,
     "low": 70.36,
-    "low_days": 365
+    "low_days": 365,
+    "price": 70.36,
+    "usual": 107.97
   },
   {
     "category": "designer",
@@ -4225,11 +4225,11 @@
     "url": "https://www.amazon.de/dp/B0GTBH1F1B",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 144.99,
+    "low_days": 365,
     "price": 158.94,
     "usual": 240.35,
-    "other_seller": true,
-    "low": 144.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4238,10 +4238,10 @@
     "url": "https://www.amazon.de/dp/B0D8QDZNJP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 90.0,
-    "usual": 136.01,
     "low": 90.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 90.0,
+    "usual": 136.01
   },
   {
     "category": "designer",
@@ -4250,10 +4250,10 @@
     "url": "https://www.amazon.de/dp/B0GWVBWZ2Z",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 74.59,
-    "usual": 111.27,
     "low": 74.59,
-    "low_days": 365
+    "low_days": 365,
+    "price": 74.59,
+    "usual": 111.27
   },
   {
     "category": "designer",
@@ -4262,10 +4262,10 @@
     "url": "https://www.amazon.de/dp/B00EIFKUYY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 80.68,
-    "usual": 120.34,
     "low": 74.46,
-    "low_days": 365
+    "low_days": 365,
+    "price": 80.68,
+    "usual": 120.34
   },
   {
     "category": "designer",
@@ -4274,10 +4274,10 @@
     "url": "https://www.amazon.de/dp/B0DQ1PGPSX",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 87.0,
-    "usual": 127.44,
     "low": 87.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 87.0,
+    "usual": 127.44
   },
   {
     "category": "designer",
@@ -4286,10 +4286,10 @@
     "url": "https://www.amazon.de/dp/B0BQVRM9QP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 157.45,
-    "usual": 227.83,
     "low": 152.72,
-    "low_days": 365
+    "low_days": 365,
+    "price": 157.45,
+    "usual": 227.83
   },
   {
     "category": "designer",
@@ -4298,10 +4298,10 @@
     "url": "https://www.amazon.de/dp/B0CZ4JZ82P",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 103.01,
-    "usual": 148.17,
     "low": 96.66,
-    "low_days": 365
+    "low_days": 365,
+    "price": 103.01,
+    "usual": 148.17
   },
   {
     "category": "designer",
@@ -4310,10 +4310,10 @@
     "url": "https://www.amazon.de/dp/B0CNQ8SYWB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 136.58,
-    "usual": 195.48,
     "low": 136.58,
-    "low_days": 365
+    "low_days": 365,
+    "price": 136.58,
+    "usual": 195.48
   },
   {
     "category": "designer",
@@ -4322,10 +4322,10 @@
     "url": "https://www.amazon.de/dp/B0GVY3285S",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 163.03,
-    "usual": 233.09,
     "low": 159.78,
-    "low_days": 365
+    "low_days": 365,
+    "price": 163.03,
+    "usual": 233.09
   },
   {
     "category": "designer",
@@ -4334,11 +4334,11 @@
     "url": "https://www.amazon.it/dp/B07JNDJQMQ",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 224.0,
+    "low_days": 365,
     "price": 224.0,
     "usual": 443.03,
-    "other_seller": true,
-    "low": 224.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4347,11 +4347,11 @@
     "url": "https://www.amazon.it/dp/B01N0Q9DJG",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 110.0,
+    "low_days": 365,
     "price": 121.68,
     "usual": 235.12,
-    "other_seller": true,
-    "low": 110.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4360,10 +4360,10 @@
     "url": "https://www.amazon.it/dp/B0094KMB4U",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 105.0,
-    "usual": 198.1,
     "low": 105.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 105.0,
+    "usual": 198.1
   },
   {
     "category": "designer",
@@ -4372,10 +4372,10 @@
     "url": "https://www.amazon.it/dp/B0C7KMPGWL",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 80.51,
-    "usual": 149.48,
     "low": 80.51,
-    "low_days": 365
+    "low_days": 365,
+    "price": 80.51,
+    "usual": 149.48
   },
   {
     "category": "designer",
@@ -4384,9 +4384,339 @@
     "url": "https://www.amazon.it/dp/B0FCKGWMXQ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 156.99,
-    "usual": 288.64,
     "low": 156.99,
+    "low_days": 365,
+    "price": 156.99,
+    "usual": 288.64
+  },
+  {
+    "category": "beauty",
+    "name": "Silk'n Appareil d'épilation I Infinity Fast",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0C5DJPV3D",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 199.99,
+    "usual": 319.13,
+    "low": 199.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Rasoir Electrique Homme Series 5 52-B1600S, Bleu",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0F9X65B1D",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 74.99,
+    "usual": 117.84,
+    "low": 74.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B Brosse à Dents Electrique iO 6, 3 Brossettes de Rechange, Grise",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0D5D6GQLB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 129.99,
+    "usual": 197.46,
+    "low": 119.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Brosse Réparatrice Rowenta Hair Therapist Or Rose",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CHYJY8GX",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.99,
+    "usual": 105.18,
+    "other_seller": true,
+    "low": 69.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Silk'n SonicYou Brosse à Dents Électrique 300 Jours Autonomie Blanc Mat",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0B3RKBZSN",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 45.0,
+    "usual": 67.54,
+    "other_seller": true,
+    "low": 45.0,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Silk·épil 5, Épilateur, 5-011",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GLRM5P28",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 41.28,
+    "usual": 61.88,
+    "low": 35.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare Jet dentaire sans fil Power Flosser 3000 et brosse à dents",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0D4WSKT76",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 129.97,
+    "usual": 192.86,
+    "low": 129.97,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B Brossettes de Rechange Gentle Care, Lot de 6, Noires",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0H8Q5LHMQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 33.99,
+    "usual": 50.03,
+    "low": 32.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean 9900 Prestige nouvelle génération",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GZP29Q4V",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 349.95,
+    "usual": 514.75,
+    "low": 349.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean Smart 9400",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CGHZNB9W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 168.99,
+    "usual": 247.2,
+    "low": 168.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Rasoir Electrique Homme Series 9 Pro 9467cc Argent",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B09KHKWVVC",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 276.48,
+    "usual": 404.0,
+    "low": 276.29,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Epilateur Lumiere Pulsee Silk·expert Pro 5 PL5230, Blanc et Or",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0HC63KZBC",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 348.99,
+    "usual": 503.42,
+    "low": 348.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare DiamondClean 9000",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0B71VWHJN",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 188.99,
+    "usual": 272.1,
+    "low": 188.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO LUNA 4 Body Brosse Corps Silicone",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0BGLD2T61",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 114.87,
+    "other_seller": true,
+    "low": 79.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Panasonic ES-LS9A-K803 Rasoir Électrique Humide Et Sec À 6 Lames Pour Hommes",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B09ZFBVG59",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 278.99,
+    "usual": 400.6,
+    "low": 278.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Panasonic ER-GB62-H503 Tondeuse pour Barbe, Cheveux et Corps pour Hommes",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B085F9FLCZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 36.0,
+    "usual": 51.55,
+    "low": 36.0,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO issa 4 - Cepillo sónico 4 en 1 para cuidado bucal completo - Fuchsia",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FCG3X22C",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 47.4,
+    "usual": 89.45,
+    "other_seller": true,
+    "low": 47.02,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Beurer MG 154 Aparato de masaje para la nuca con batería con función de calor",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DP4CQRX8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.99,
+    "usual": 112.43,
+    "low": 59.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Beurer BF 915 Báscula de diagnóstico",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09TLK3N2K",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 40.97,
+    "usual": 72.85,
+    "low": 40.97,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun FaceSpa - Sistema de depiladora y limpieza facial + 1 accesorio 810",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0H1J6MLDZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 39.99,
+    "usual": 68.6,
+    "low": 39.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Serie 5000 Afeitadora Eléctrica Hombre",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B095H9X4K3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.99,
+    "usual": 101.15,
+    "low": 59.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "TB 50 Cepillo eléctrico, 3 programas de limpieza para el cuidado dental",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CMD67T4M",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 37.23,
+    "usual": 62.34,
+    "other_seller": true,
+    "low": 37.23,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B iO Radiant White Cabezales de Recambio Originales, Negro, Pack de 6",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DTQ5SVQM",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 29.99,
+    "usual": 50.2,
+    "low": 29.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare Next-Generation DiamondClean 9900 Prestige Cepillo de dientes",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GZP9577J",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 299.99,
+    "usual": 498.88,
+    "low": 299.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Oral-B iO 2 Cepillos de Dientes Eléctricos Negros, Pack de 2",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0HF4T91J8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.95,
+    "usual": 116.03,
+    "low": 69.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Nº 5 deo vapo 100 ml",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B08R3ZHHVZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.16,
+    "usual": 80.94,
+    "other_seller": true,
+    "low": 44.75,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Sonicare 7100 cepillo dental eléctrico",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DCGHKMNL",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 169.99,
+    "usual": 278.64,
+    "low": 169.9,
     "low_days": 365
   }
 ]

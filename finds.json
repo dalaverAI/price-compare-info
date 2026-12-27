@@ -420,7 +420,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.32
+    "usual": 112.06
   },
   {
     "category": "smarthome",
@@ -531,7 +531,7 @@
     "low": 115.0,
     "low_days": 365,
     "price": 119.0,
-    "usual": 173.83
+    "usual": 173.42
   },
   {
     "category": "smarthome",
@@ -700,7 +700,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.18
+    "usual": 118.87
   },
   {
     "category": "smarthome",
@@ -796,7 +796,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.45
+    "usual": 138.12
   },
   {
     "category": "smarthome",
@@ -844,7 +844,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.11
+    "usual": 118.76
   },
   {
     "category": "smarthome",
@@ -1197,7 +1197,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 277.52,
-    "usual": 299.16,
+    "usual": 298.86,
     "other_seller": true
   },
   {
@@ -1272,7 +1272,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 614.72
+    "usual": 613.58
   },
   {
     "category": "networking",
@@ -1297,7 +1297,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 410.01
+    "usual": 409.1
   },
   {
     "category": "networking",
@@ -1386,7 +1386,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 79.8
+    "usual": 79.67
   },
   {
     "category": "networking",
@@ -1750,7 +1750,7 @@
     "low": 274.86,
     "low_days": 365,
     "price": 275.41,
-    "usual": 495.59,
+    "usual": 494.73,
     "other_seller": true
   },
   {
@@ -2110,7 +2110,7 @@
     "low": 326.88,
     "low_days": 365,
     "price": 341.93,
-    "usual": 515.97
+    "usual": 514.56
   },
   {
     "category": "garden",
@@ -2147,7 +2147,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 114.5
+    "usual": 114.2
   },
   {
     "category": "garden",
@@ -2171,7 +2171,7 @@
     "low": 98.19,
     "low_days": 365,
     "price": 98.97,
-    "usual": 165.77
+    "usual": 165.56
   },
   {
     "category": "garden",
@@ -2195,7 +2195,7 @@
     "low": 786.66,
     "low_days": 365,
     "price": 786.66,
-    "usual": 1227.57
+    "usual": 1225.67
   },
   {
     "category": "sports",
@@ -2207,7 +2207,7 @@
     "low": 46.09,
     "low_days": 365,
     "price": 46.09,
-    "usual": 83.39,
+    "usual": 83.32,
     "other_seller": true
   },
   {
@@ -2234,7 +2234,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 115.03,
-    "usual": 98.72,
+    "usual": 98.65,
     "other_seller": true
   },
   {
@@ -2484,7 +2484,7 @@
     "low": 343.35,
     "low_days": 365,
     "price": 389.13,
-    "usual": 566.22
+    "usual": 565.47
   },
   {
     "category": "sports",
@@ -2732,7 +2732,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 34.98,
-    "usual": 87.84,
+    "usual": 87.58,
     "other_seller": true,
     "best": true
   },
@@ -3793,8 +3793,8 @@
     "checked": "2026-12-27",
     "low": 129.99,
     "low_days": 365,
-    "price": 134.49,
-    "usual": 193.06
+    "price": 131.99,
+    "usual": 192.7
   },
   {
     "category": "sports",
@@ -3806,7 +3806,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 143.18
+    "usual": 142.8
   },
   {
     "category": "sports",
@@ -3830,7 +3830,7 @@
     "low": 76.31,
     "low_days": 365,
     "price": 76.31,
-    "usual": 133.51
+    "usual": 133.14
   },
   {
     "category": "luggage",
@@ -3841,10 +3841,10 @@
     "checked": "2026-12-27",
     "low": 91.62,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 171.39,
     "usual": 150.51,
-    "other_seller": true,
-    "ended": "2026-12-27"
+    "other_seller": true
   },
   {
     "category": "luggage",
@@ -3856,7 +3856,7 @@
     "low": 97.95,
     "low_days": 365,
     "price": 97.95,
-    "usual": 152.86
+    "usual": 152.63
   },
   {
     "category": "luggage",
@@ -3941,7 +3941,7 @@
     "low": 74.95,
     "low_days": 365,
     "price": 74.95,
-    "usual": 111.05
+    "usual": 110.9
   },
   {
     "category": "luggage",
@@ -3953,7 +3953,7 @@
     "low": 72.2,
     "low_days": 365,
     "price": 77.0,
-    "usual": 110.91
+    "usual": 110.78
   },
   {
     "category": "beauty",
@@ -3990,7 +3990,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 485.56,
-    "usual": 840.29
+    "usual": 840.5
   },
   {
     "category": "beauty",
@@ -4027,7 +4027,7 @@
     "low": 63.34,
     "low_days": 365,
     "price": 63.34,
-    "usual": 103.08
+    "usual": 102.85
   },
   {
     "category": "beauty",
@@ -4173,7 +4173,7 @@
     "low": 78.95,
     "low_days": 365,
     "price": 78.95,
-    "usual": 127.87
+    "usual": 127.65
   },
   {
     "category": "designer",
@@ -4234,7 +4234,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 136.01
+    "usual": 135.84
   },
   {
     "category": "designer",
@@ -4368,7 +4368,7 @@
     "low": 80.51,
     "low_days": 365,
     "price": 80.51,
-    "usual": 149.48
+    "usual": 149.22
   },
   {
     "category": "designer",
@@ -4809,11 +4809,11 @@
     "url": "https://www.amazon.it/dp/B07JGZB9HK",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 207.99,
+    "low_days": 365,
     "price": 217.0,
     "usual": 395.45,
-    "other_seller": true,
-    "low": 207.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4822,10 +4822,10 @@
     "url": "https://www.amazon.it/dp/B0GPRW1KV7",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 57.45,
-    "usual": 103.04,
     "low": 57.45,
-    "low_days": 365
+    "low_days": 365,
+    "price": 57.45,
+    "usual": 103.04
   },
   {
     "category": "designer",
@@ -4834,10 +4834,10 @@
     "url": "https://www.amazon.it/dp/B07N339WN1",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 136.52,
-    "usual": 241.82,
     "low": 135.32,
-    "low_days": 365
+    "low_days": 365,
+    "price": 136.52,
+    "usual": 241.82
   },
   {
     "category": "designer",
@@ -4846,10 +4846,10 @@
     "url": "https://www.amazon.it/dp/B08ZDTCMLY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 76.03,
-    "usual": 134.4,
     "low": 76.03,
-    "low_days": 365
+    "low_days": 365,
+    "price": 76.03,
+    "usual": 134.4
   },
   {
     "category": "designer",
@@ -4858,10 +4858,10 @@
     "url": "https://www.amazon.it/dp/B0FCJHGLJN",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 156.99,
-    "usual": 275.1,
     "low": 156.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 156.99,
+    "usual": 275.1
   },
   {
     "category": "designer",
@@ -4870,11 +4870,11 @@
     "url": "https://www.amazon.it/dp/B09SHLTF3R",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 358.8,
+    "low_days": 365,
     "price": 373.65,
     "usual": 645.61,
-    "other_seller": true,
-    "low": 358.8,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -4883,10 +4883,10 @@
     "url": "https://www.amazon.it/dp/B07VDNTQ21",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 116.0,
-    "usual": 196.46,
     "low": 116.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 116.0,
+    "usual": 196.46
   },
   {
     "category": "designer",
@@ -4895,10 +4895,10 @@
     "url": "https://www.amazon.it/dp/B0BVHCZPF1",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 68.77,
-    "usual": 129.13,
     "low": 68.77,
-    "low_days": 365
+    "low_days": 365,
+    "price": 68.77,
+    "usual": 129.13
   },
   {
     "category": "designer",
@@ -4907,9 +4907,256 @@
     "url": "https://www.amazon.it/dp/B08RZ7BJD7",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 65.35,
-    "usual": 107.21,
     "low": 64.86,
+    "low_days": 365,
+    "price": 65.35,
+    "usual": 107.21
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Lumea serie 8000, dispositivo de depilación IPL",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B098P52S8V",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 299.99,
+    "usual": 489.48,
+    "low": 299.95,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO UFO 3, hidratación facial profunda, Spa facial 5 en 1",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0C816DFF9",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 119.5,
+    "usual": 192.72,
+    "other_seller": true,
+    "low": 102.35,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO issa 4 plus - Cepillo sónico con ajuste de presión IA - Black",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FFB9J9PD",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 94.9,
+    "usual": 152.3,
+    "other_seller": true,
+    "low": 94.52,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Beurer FM 90 Masajeador de pies Shiatsu",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07H7QZVSP",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 99.99,
+    "usual": 158.68,
+    "low": 99.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO KIWI Derma Dispositivo de Microdermoabrasión Suavizante",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0D7HSNB9K",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 84.46,
+    "usual": 130.83,
+    "other_seller": true,
+    "low": 84.46,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Panasonic Series 500 ES-RT37-K503 Afeitadora Eléctrica Para Hombre (Wet&Dry",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B085F965LX",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 36.3,
+    "usual": 56.01,
+    "low": 36.3,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Plancha de pelo serie 5000 con Tecnología ThermoShield, Iones",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09NYD73N4",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 32.99,
+    "usual": 50.7,
+    "low": 32.9,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO Clean Balance Set - LUNA 4 + Micro-Foam 2.0 + Bálsamo limpiador",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CLM26B1W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 104.4,
+    "usual": 158.73,
+    "other_seller": true,
+    "low": 104.4,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO Bear Microcurrent Dispositivo facial",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B094Y8JBY4",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 132.9,
+    "usual": 199.68,
+    "other_seller": true,
+    "low": 132.9,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-A1820SI, Azul",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F6YG5P11",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 74.99,
+    "usual": 112.6,
+    "low": 74.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Beurer Heaty almohadilla eléctrica, inalámbrica con pila",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FQBZ56R8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.99,
+    "usual": 104.71,
+    "low": 69.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-N1000SI, Negro",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F9X7H8W6",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.98,
+    "usual": 89.72,
+    "low": 59.98,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Beurer FB 30 Hidromasaje para pies plegable con calentamiento del agua",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B014QY4056",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 39.99,
+    "usual": 59.72,
+    "low": 39.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "FOREO Firm & Clean Set - LUNA 4 plus piel sensible + Sérum 2.0 + Mascarilla",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CLLXG82Y",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 190.8,
+    "usual": 284.93,
+    "other_seller": true,
+    "low": 190.8,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "BaByliss Pro Power Secadora de Pelo 2300 W Motor AC, Negro",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0D6YPK36H",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 49.9,
+    "usual": 73.51,
+    "low": 44.9,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Lumea IPL serie 9000",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0H2F4JCGF",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 399.99,
+    "usual": 589.22,
+    "low": 399.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Philips Recortadora todo en uno de 19 en 1 Serie 9000 + OneBlade",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0FJM42WGY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.99,
+    "usual": 101.76,
+    "low": 69.99,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Braun HD2.35 Secadora de Pelo IONTEC 2200 W con Difusor",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0G16Q26WY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 34.9,
+    "usual": 50.59,
+    "low": 34.9,
+    "low_days": 365
+  },
+  {
+    "category": "perfumes",
+    "name": "Dolce e Gabbana Light Blue Coffret Cadeau Femme Eau de Toilette Spray 50 ml et",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FZTZR1Z8",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 47.88,
+    "usual": 71.06,
+    "low": 47.88,
+    "low_days": 365
+  },
+  {
+    "category": "perfumes",
+    "name": "NOVA ENGEL Eau Fraîche Deo Vapo 100 Ml",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B002XQ1YOA",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 38.52,
+    "usual": 56.64,
+    "other_seller": true,
+    "low": 38.52,
     "low_days": 365
   }
 ]

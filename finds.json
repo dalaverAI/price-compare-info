@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2336.16
+    "usual": 2336.9
   },
   {
     "category": "tablets",
@@ -323,7 +323,7 @@
     "low": 665.84,
     "low_days": 365,
     "price": 666.0,
-    "usual": 1001.44
+    "usual": 1000.63
   },
   {
     "category": "smarthome",
@@ -384,7 +384,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 80.95
+    "usual": 80.71
   },
   {
     "category": "smarthome",
@@ -676,7 +676,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.33
+    "usual": 123.93
   },
   {
     "category": "smarthome",
@@ -688,7 +688,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 174.61
+    "usual": 174.0
   },
   {
     "category": "smarthome",
@@ -712,7 +712,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.9
+    "usual": 81.66
   },
   {
     "category": "smarthome",
@@ -916,7 +916,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.54
+    "usual": 138.2
   },
   {
     "category": "smarthome",
@@ -976,7 +976,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.4,
+    "usual": 153.3,
     "other_seller": true
   },
   {
@@ -1062,7 +1062,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.61
+    "usual": 158.27
   },
   {
     "category": "smarthome",
@@ -1074,7 +1074,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 204.96,
+    "usual": 204.7,
     "other_seller": true
   },
   {
@@ -1374,7 +1374,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.24
+    "usual": 172.0
   },
   {
     "category": "networking",
@@ -1398,7 +1398,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.59,
+    "usual": 76.47,
     "other_seller": true
   },
   {
@@ -1603,7 +1603,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 119.99
+    "usual": 119.83
   },
   {
     "category": "pcparts",
@@ -1799,7 +1799,7 @@
     "low": 106.26,
     "low_days": 365,
     "price": 110.09,
-    "usual": 175.05,
+    "usual": 174.74,
     "other_seller": true
   },
   {
@@ -1812,7 +1812,7 @@
     "low": 524.32,
     "low_days": 365,
     "price": 524.32,
-    "usual": 776.11,
+    "usual": 775.34,
     "other_seller": true
   },
   {
@@ -1911,7 +1911,7 @@
     "low": 76.18,
     "low_days": 365,
     "price": 76.18,
-    "usual": 121.67
+    "usual": 121.5
   },
   {
     "category": "music",
@@ -1923,7 +1923,7 @@
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 111.6,
+    "usual": 111.38,
     "other_seller": true
   },
   {
@@ -2259,7 +2259,7 @@
     "low": 399.0,
     "low_days": 365,
     "price": 399.0,
-    "usual": 681.52,
+    "usual": 680.54,
     "other_seller": true
   },
   {
@@ -2272,7 +2272,7 @@
     "low": 70.19,
     "low_days": 365,
     "price": 80.0,
-    "usual": 123.31,
+    "usual": 123.17,
     "other_seller": true
   },
   {
@@ -2285,7 +2285,7 @@
     "low": 66.6,
     "low_days": 365,
     "price": 68.17,
-    "usual": 103.9
+    "usual": 103.64
   },
   {
     "category": "sports",
@@ -2297,7 +2297,7 @@
     "low": 299.0,
     "low_days": 365,
     "price": 299.0,
-    "usual": 453.75,
+    "usual": 453.03,
     "other_seller": true
   },
   {
@@ -2310,7 +2310,7 @@
     "low": 126.0,
     "low_days": 365,
     "price": 126.0,
-    "usual": 187.41,
+    "usual": 187.2,
     "other_seller": true
   },
   {
@@ -2323,7 +2323,7 @@
     "low": 81.01,
     "low_days": 365,
     "price": 88.12,
-    "usual": 130.22,
+    "usual": 130.04,
     "other_seller": true
   },
   {
@@ -2336,7 +2336,7 @@
     "low": 93.3,
     "low_days": 365,
     "price": 93.3,
-    "usual": 137.18
+    "usual": 136.99
   },
   {
     "category": "sports",
@@ -2348,7 +2348,7 @@
     "low": 123.9,
     "low_days": 365,
     "price": 123.9,
-    "usual": 176.85,
+    "usual": 176.6,
     "other_seller": true
   },
   {
@@ -2361,7 +2361,7 @@
     "low": 90.9,
     "low_days": 365,
     "price": 90.9,
-    "usual": 129.61
+    "usual": 129.42
   },
   {
     "category": "sports",
@@ -2448,7 +2448,7 @@
     "low": 52.8,
     "low_days": 365,
     "price": 55.19,
-    "usual": 82.24
+    "usual": 82.06
   },
   {
     "category": "sports",
@@ -2472,7 +2472,7 @@
     "low": 56.49,
     "low_days": 365,
     "price": 56.49,
-    "usual": 82.48
+    "usual": 82.39
   },
   {
     "category": "sports",
@@ -2545,7 +2545,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 35.99,
-    "usual": 87.72,
+    "usual": 87.3,
     "best": true
   },
   {
@@ -2558,7 +2558,7 @@
     "low": 38.43,
     "low_days": 365,
     "price": 44.43,
-    "usual": 83.91,
+    "usual": 83.86,
     "other_seller": true
   },
   {
@@ -2773,7 +2773,7 @@
     "low": 37.37,
     "low_days": 365,
     "price": 37.37,
-    "usual": 98.62,
+    "usual": 98.28,
     "best": true
   },
   {
@@ -2801,19 +2801,6 @@
     "price": 225.87,
     "usual": 459.37,
     "best": true
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors - Cartera azul marino, Equipaje, No Size",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07FN7TXK3",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 89.0,
-    "low_days": 365,
-    "price": 89.0,
-    "usual": 194.58,
-    "other_seller": true
   },
   {
     "category": "luggage",
@@ -3684,19 +3671,6 @@
   },
   {
     "category": "perfumes",
-    "name": "MICHAEL KORS Michael Kors Pour Homme Set für den professionellen Gebrauch",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FB48J3Q4",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 59.99,
-    "low_days": 365,
-    "price": 59.99,
-    "usual": 90.58,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
     "name": "Eros Flame Edp Vapo 200 Ml",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/979077320X",
@@ -4100,7 +4074,7 @@
     "low": 58.36,
     "low_days": 365,
     "price": 58.36,
-    "usual": 112.67
+    "usual": 112.44
   },
   {
     "category": "designer",
@@ -4121,23 +4095,10 @@
     "url": "https://www.amazon.de/dp/B0FDGWKJ2P",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 56.2,
+    "low": 52.8,
     "low_days": 365,
-    "price": 61.96,
-    "usual": 108.53
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors Jet Set Reise Bifold Geldbörse Coin Zip, Rosa, Einheitsgröße",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0CGVK3Z91",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 92.0,
-    "low_days": 365,
-    "price": 92.0,
-    "usual": 155.55,
-    "other_seller": true
+    "price": 52.8,
+    "usual": 108.35
   },
   {
     "category": "designer",
@@ -4161,19 +4122,7 @@
     "low": 106.41,
     "low_days": 365,
     "price": 106.41,
-    "usual": 175.16
-  },
-  {
-    "category": "designer",
-    "name": "MICHAEL KORS Jet Set Medium Convertible Pebbled Leather Crossbody Bag",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FCJQJGRN",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 78.95,
-    "low_days": 365,
-    "price": 78.95,
-    "usual": 127.65
+    "usual": 174.83
   },
   {
     "category": "designer",
@@ -4213,19 +4162,6 @@
   },
   {
     "category": "designer",
-    "name": "Michael Kors Billie Damen 37MM Goldfarbene Edelstahl-Uhr, MK7603",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GTBH1F1B",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 144.99,
-    "low_days": 365,
-    "price": 158.94,
-    "usual": 240.07,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "Armani Exchange Watch for Women",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0D8QDZNJP",
@@ -4246,19 +4182,7 @@
     "low": 74.59,
     "low_days": 365,
     "price": 74.59,
-    "usual": 111.27
-  },
-  {
-    "category": "designer",
-    "name": "SLIM RUNWAY",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B00EIFKUYY",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 74.46,
-    "low_days": 365,
-    "price": 80.68,
-    "usual": 120.02
+    "usual": 111.1
   },
   {
     "category": "designer",
@@ -4282,7 +4206,7 @@
     "low": 152.72,
     "low_days": 365,
     "price": 157.45,
-    "usual": 227.83
+    "usual": 227.19
   },
   {
     "category": "designer",
@@ -4306,7 +4230,7 @@
     "low": 136.58,
     "low_days": 365,
     "price": 136.58,
-    "usual": 195.48
+    "usual": 195.41
   },
   {
     "category": "designer",
@@ -4335,19 +4259,6 @@
   },
   {
     "category": "designer",
-    "name": "Michael Kors Orologio Portia da donna",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B01N0Q9DJG",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 110.0,
-    "low_days": 365,
-    "price": 121.68,
-    "usual": 235.12,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "Armani Exchange Orologio Cronografo Al Quarzo da Uomo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0094KMB4U",
@@ -4371,18 +4282,6 @@
     "usual": 149.22
   },
   {
-    "category": "designer",
-    "name": "Michael Kors LG SATCHEL Borse a mano",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FCKGWMXQ",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 156.99,
-    "low_days": 365,
-    "price": 226.99,
-    "usual": 288.06
-  },
-  {
     "category": "beauty",
     "name": "Silk'n Appareil d'épilation I Infinity Fast",
     "shop": "Amazon.fr",
@@ -4392,7 +4291,7 @@
     "low": 199.99,
     "low_days": 365,
     "price": 199.99,
-    "usual": 319.13
+    "usual": 318.51
   },
   {
     "category": "beauty",
@@ -4416,7 +4315,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 197.46
+    "usual": 197.29
   },
   {
     "category": "beauty",
@@ -4428,7 +4327,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 105.18,
+    "usual": 104.94,
     "other_seller": true
   },
   {
@@ -4441,7 +4340,7 @@
     "low": 45.0,
     "low_days": 365,
     "price": 45.0,
-    "usual": 67.54,
+    "usual": 67.41,
     "other_seller": true
   },
   {
@@ -4454,7 +4353,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 41.28,
-    "usual": 61.88
+    "usual": 61.77
   },
   {
     "category": "beauty",
@@ -4466,7 +4365,7 @@
     "low": 129.97,
     "low_days": 365,
     "price": 129.97,
-    "usual": 192.86
+    "usual": 192.57
   },
   {
     "category": "beauty",
@@ -4478,7 +4377,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 50.03
+    "usual": 49.98
   },
   {
     "category": "beauty",
@@ -4490,7 +4389,7 @@
     "low": 349.95,
     "low_days": 365,
     "price": 349.95,
-    "usual": 514.75
+    "usual": 513.77
   },
   {
     "category": "beauty",
@@ -4502,7 +4401,7 @@
     "low": 168.99,
     "low_days": 365,
     "price": 168.99,
-    "usual": 247.2
+    "usual": 246.84
   },
   {
     "category": "beauty",
@@ -4526,7 +4425,7 @@
     "low": 348.99,
     "low_days": 365,
     "price": 348.99,
-    "usual": 503.42
+    "usual": 502.9
   },
   {
     "category": "beauty",
@@ -4550,7 +4449,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 114.87,
+    "usual": 114.66,
     "other_seller": true
   },
   {
@@ -4575,7 +4474,7 @@
     "low": 36.0,
     "low_days": 365,
     "price": 36.0,
-    "usual": 51.55
+    "usual": 51.43
   },
   {
     "category": "beauty",
@@ -4587,7 +4486,7 @@
     "low": 47.02,
     "low_days": 365,
     "price": 47.4,
-    "usual": 89.45,
+    "usual": 89.28,
     "other_seller": true
   },
   {
@@ -4612,7 +4511,7 @@
     "low": 40.97,
     "low_days": 365,
     "price": 40.97,
-    "usual": 72.85
+    "usual": 72.72
   },
   {
     "category": "beauty",
@@ -4624,7 +4523,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 68.6
+    "usual": 68.47
   },
   {
     "category": "beauty",
@@ -4636,7 +4535,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 101.15
+    "usual": 101.13
   },
   {
     "category": "beauty",
@@ -4648,7 +4547,7 @@
     "low": 37.23,
     "low_days": 365,
     "price": 37.23,
-    "usual": 62.34,
+    "usual": 62.28,
     "other_seller": true
   },
   {
@@ -4661,7 +4560,7 @@
     "low": 29.99,
     "low_days": 365,
     "price": 29.99,
-    "usual": 50.2
+    "usual": 50.12
   },
   {
     "category": "beauty",
@@ -4673,7 +4572,7 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 498.88
+    "usual": 498.51
   },
   {
     "category": "beauty",
@@ -4685,7 +4584,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 116.03
+    "usual": 115.64
   },
   {
     "category": "beauty",
@@ -4697,7 +4596,7 @@
     "low": 44.75,
     "low_days": 365,
     "price": 49.16,
-    "usual": 80.94,
+    "usual": 80.86,
     "other_seller": true
   },
   {
@@ -4838,30 +4737,6 @@
     "low_days": 365,
     "price": 136.52,
     "usual": 241.82
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors Orologio Runway da uomo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B08ZDTCMLY",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 76.03,
-    "low_days": 365,
-    "price": 76.03,
-    "usual": 134.4
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors Hamilton Moderne Large Leather Tote Bag",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FCJHGLJN",
-    "deal": true,
-    "checked": "2026-12-27",
-    "low": 156.99,
-    "low_days": 365,
-    "price": 156.99,
-    "usual": 275.1
   },
   {
     "category": "designer",
@@ -5161,28 +5036,15 @@
   },
   {
     "category": "designer",
-    "name": "Michael Kors Jet Wallet Set Black Leather 12 x 8 x 2.5 cm",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B08T65VNDS",
-    "deal": true,
-    "checked": "2026-12-27",
-    "price": 79.0,
-    "usual": 126.02,
-    "other_seller": true,
-    "low": 79.0,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
     "name": "Lacoste Orologio Analogico al Quarzo da Donna Collezione VICTORIA con Cinturino",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B00ENWRPUY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 80.88,
-    "usual": 126.64,
     "low": 80.22,
-    "low_days": 365
+    "low_days": 365,
+    "price": 80.88,
+    "usual": 126.64
   },
   {
     "category": "designer",
@@ -5191,11 +5053,11 @@
     "url": "https://www.amazon.it/dp/B071LLZJZL",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 83.59,
+    "low_days": 365,
     "price": 83.59,
     "usual": 127.56,
-    "other_seller": true,
-    "low": 83.59,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -5204,11 +5066,11 @@
     "url": "https://www.amazon.it/dp/B0DWYBQSYT",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 88.25,
+    "low_days": 365,
     "price": 98.17,
     "usual": 149.68,
-    "other_seller": true,
-    "low": 88.25,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -5217,10 +5079,10 @@
     "url": "https://www.amazon.it/dp/B0H8SGQ5TY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 111.74,
-    "usual": 169.73,
     "low": 111.74,
-    "low_days": 365
+    "low_days": 365,
+    "price": 111.74,
+    "usual": 169.73
   },
   {
     "category": "designer",
@@ -5229,22 +5091,10 @@
     "url": "https://www.amazon.it/dp/B0G58VBJCL",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 105.12,
-    "usual": 157.75,
     "low": 105.12,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "MARC JACOBS THE SMALL TOTE Borsa tote",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B09ZDL5PW6",
-    "deal": true,
-    "checked": "2026-12-27",
-    "price": 284.71,
-    "usual": 425.89,
-    "low": 284.71,
-    "low_days": 365
+    "low_days": 365,
+    "price": 105.12,
+    "usual": 157.75
   },
   {
     "category": "designer",
@@ -5253,35 +5103,11 @@
     "url": "https://www.amazon.it/dp/B0BXLGMB5S",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 88.0,
+    "low_days": 365,
     "price": 88.0,
     "usual": 129.49,
-    "other_seller": true,
-    "low": 88.0,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors Orologio Darci per donna",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B00944CXEY",
-    "deal": true,
-    "checked": "2026-12-27",
-    "price": 111.76,
-    "usual": 164.3,
-    "low": 111.76,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "Michael Kors Lexington MK7579",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0GD58GLSH",
-    "deal": true,
-    "checked": "2026-12-27",
-    "price": 130.0,
-    "usual": 191.11,
-    "low": 130.0,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -5290,10 +5116,10 @@
     "url": "https://www.amazon.it/dp/B0DFX1JWB3",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 70.45,
-    "usual": 103.32,
     "low": 67.84,
-    "low_days": 365
+    "low_days": 365,
+    "price": 70.45,
+    "usual": 103.32
   },
   {
     "category": "designer",
@@ -5302,9 +5128,9 @@
     "url": "https://www.amazon.it/dp/B0GTBD6Y5S",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 155.67,
-    "usual": 225.7,
     "low": 155.67,
-    "low_days": 365
+    "low_days": 365,
+    "price": 155.67,
+    "usual": 225.7
   }
 ]

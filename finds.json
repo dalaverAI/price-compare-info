@@ -6,7 +6,7 @@
     "name_de": "Samsung Galaxy Z Fold8, 1 TB, Weiß",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0H2WC8CH3",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 1601.97,
     "low_days": 365,
     "photo": {
@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2334.19
+    "usual": 2334.42
   },
   {
     "category": "tablets",
@@ -31,7 +31,7 @@
     "name_de": "Apple iPad Air 13 Zoll (M4), 512 GB, WLAN",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GQVBQM1F",
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 899.0,
     "low_days": 365,
     "photo": {
@@ -119,11 +119,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B07ZS2YLFZ",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 263.57,
+    "usual": 263.43,
     "other_seller": true,
     "best": true
   },
@@ -146,11 +146,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FHH24GG2",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 324.41,
     "low_days": 365,
     "price": 324.41,
-    "usual": 470.07,
+    "usual": 469.91,
     "other_seller": true
   },
   {
@@ -159,11 +159,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DT1HKRG2",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 153.26,
     "low_days": 365,
     "price": 153.26,
-    "usual": 228.7,
+    "usual": 228.61,
     "other_seller": true
   },
   {
@@ -209,12 +209,13 @@
     "name": "LE CREUSET Sartén de acero inoxidable 3-Ply con antiadherente 28 cm",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0038ONICM",
-    "deal": true,
-    "checked": "2026-12-26",
+    "deal": false,
+    "checked": "2026-12-27",
     "low": 108.5,
     "low_days": 365,
-    "price": 108.5,
-    "usual": 160.4
+    "price": 178.41,
+    "usual": 160.42,
+    "ended": "2026-12-27"
   },
   {
     "category": "kitchen",
@@ -222,11 +223,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DT1HKRG2",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 152.0,
     "low_days": 365,
     "price": 152.0,
-    "usual": 223.82,
+    "usual": 223.74,
     "other_seller": true
   },
   {
@@ -240,8 +241,7 @@
     "low": 114.99,
     "low_days": 365,
     "price": 114.99,
-    "usual": 229.99,
-    "best": true
+    "usual": 229.99
   },
   {
     "category": "music",
@@ -249,11 +249,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0H5WBQBGH",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 888.0,
     "low_days": 365,
     "price": 888.0,
-    "usual": 1325.27
+    "usual": 1323.99
   },
   {
     "category": "garden",
@@ -353,11 +353,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0F95QGG7M",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 170.54
+    "usual": 170.39
   },
   {
     "category": "smarthome",
@@ -365,11 +365,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GSH7T7VW",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 113.84
+    "usual": 113.76
   },
   {
     "category": "smarthome",
@@ -413,11 +413,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DKLDMHYB",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.2
+    "usual": 92.13
   },
   {
     "category": "smarthome",
@@ -511,11 +511,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DMTVGZL3",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.3
+    "usual": 72.26
   },
   {
     "category": "smarthome",
@@ -559,11 +559,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FZPNJQVY",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 157.17
+    "usual": 157.09
   },
   {
     "category": "smarthome",
@@ -571,11 +571,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GSH67WFW",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.97
+    "usual": 124.87
   },
   {
     "category": "smarthome",
@@ -692,11 +692,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0F95PFKY4",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.82
+    "usual": 175.67
   },
   {
     "category": "smarthome",
@@ -704,11 +704,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DX8B9K9S",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.88
+    "usual": 119.79
   },
   {
     "category": "smarthome",
@@ -800,11 +800,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0F9CGS316",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.08
+    "usual": 138.99
   },
   {
     "category": "smarthome",
@@ -812,11 +812,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0FZPMNPCC",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.06
+    "usual": 77.02
   },
   {
     "category": "smarthome",
@@ -824,11 +824,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GSH67WFW",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 125.09
+    "usual": 124.99
   },
   {
     "category": "smarthome",
@@ -860,11 +860,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0C2RSJHS6",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 44.55,
     "low_days": 365,
     "price": 44.55,
-    "usual": 80.74
+    "usual": 80.67
   },
   {
     "category": "smarthome",
@@ -872,11 +872,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GGVW3BX9",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.33
+    "usual": 87.28
   },
   {
     "category": "smarthome",
@@ -884,11 +884,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DKLDMHYB",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 54.46,
     "low_days": 365,
     "price": 54.46,
-    "usual": 90.9
+    "usual": 90.83
   },
   {
     "category": "smarthome",
@@ -896,11 +896,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09K1HJLZK",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 113.62
+    "usual": 113.55
   },
   {
     "category": "smarthome",
@@ -908,11 +908,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B09K1HJLZK",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 108.77
+    "usual": 108.7
   },
   {
     "category": "smarthome",
@@ -920,11 +920,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F9CGS316",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.21
+    "usual": 139.13
   },
   {
     "category": "smarthome",
@@ -944,11 +944,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FZPWYP5Q",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.28
+    "usual": 77.23
   },
   {
     "category": "smarthome",
@@ -956,11 +956,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DTQWYZFF",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 164.99
+    "usual": 164.89
   },
   {
     "category": "smarthome",
@@ -968,11 +968,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DMTVGZL3",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.49
+    "usual": 72.44
   },
   {
     "category": "smarthome",
@@ -980,11 +980,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DHCY6DPH",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.59,
+    "usual": 153.57,
     "other_seller": true
   },
   {
@@ -993,11 +993,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0D1TVH5XF",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 249.39,
+    "usual": 249.3,
     "other_seller": true
   },
   {
@@ -1006,11 +1006,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CX8MQF7R",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 239.55
+    "usual": 239.43
   },
   {
     "category": "smarthome",
@@ -1018,11 +1018,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FZPNJQVY",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.33
+    "usual": 159.25
   },
   {
     "category": "smarthome",
@@ -1030,11 +1030,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DTQF1MQT",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 166.52
+    "usual": 166.42
   },
   {
     "category": "smarthome",
@@ -1042,11 +1042,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DMTVGZL3",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.41
+    "usual": 72.36
   },
   {
     "category": "smarthome",
@@ -1066,11 +1066,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0FZPQF3C6",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.28
+    "usual": 159.19
   },
   {
     "category": "smarthome",
@@ -1091,11 +1091,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FZPWYP5Q",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.28
+    "usual": 77.24
   },
   {
     "category": "smarthome",
@@ -1103,11 +1103,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0F9CGS316",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.09
+    "usual": 139.01
   },
   {
     "category": "smarthome",
@@ -1115,11 +1115,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0F6436L5P",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.05
+    "usual": 138.96
   },
   {
     "category": "smarthome",
@@ -1127,11 +1127,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DMTVGZL3",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.52
+    "usual": 72.47
   },
   {
     "category": "smarthome",
@@ -1139,11 +1139,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DTQF1MQT",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 164.56
+    "usual": 164.48
   },
   {
     "category": "smarthome",
@@ -1151,11 +1151,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CX8MQF7R",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 242.23
+    "usual": 242.12
   },
   {
     "category": "smarthome",
@@ -1163,11 +1163,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FZPQF3C6",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 159.27
+    "usual": 159.19
   },
   {
     "category": "smarthome",
@@ -1175,11 +1175,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0HC1WVJBJ",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.89,
+    "usual": 158.8,
     "other_seller": true
   },
   {
@@ -1188,11 +1188,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CDM9PXYQ",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 95.98,
     "low_days": 365,
     "price": 95.98,
-    "usual": 138.64
+    "usual": 138.58
   },
   {
     "category": "networking",
@@ -1200,11 +1200,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B00PS05DI6",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 181.3,
     "low_days": 365,
     "price": 181.3,
-    "usual": 300.28
+    "usual": 300.12
   },
   {
     "category": "networking",
@@ -1237,11 +1237,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GQZRGKPB",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 168.99,
     "low_days": 365,
     "price": 192.99,
-    "usual": 277.47
+    "usual": 277.35
   },
   {
     "category": "networking",
@@ -1249,11 +1249,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CSP3MCW4",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 96.68,
     "low_days": 365,
     "price": 96.68,
-    "usual": 187.44
+    "usual": 187.35
   },
   {
     "category": "networking",
@@ -1261,11 +1261,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GQZRGKPB",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 329.88
+    "usual": 329.73
   },
   {
     "category": "networking",
@@ -1273,11 +1273,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0D9MGZCQ6",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 616.87
+    "usual": 616.58
   },
   {
     "category": "networking",
@@ -1285,11 +1285,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C9YNBCCC",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 81.5,
+    "usual": 81.46,
     "other_seller": true
   },
   {
@@ -1298,11 +1298,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0H1WPF6SV",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 411.72
+    "usual": 411.49
   },
   {
     "category": "networking",
@@ -1311,11 +1311,11 @@
     "url": "https://www.amazon.fr/dp/B0BQJ6QL7L",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 149.99,
+    "low_days": 365,
     "price": 149.99,
     "usual": 331.9,
-    "other_seller": true,
-    "low": 149.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -1324,11 +1324,11 @@
     "url": "https://www.amazon.fr/dp/B00PS0R6L8",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 56.41,
+    "low_days": 365,
     "price": 56.57,
     "usual": 90.92,
-    "other_seller": true,
-    "low": 56.41,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -1337,11 +1337,11 @@
     "url": "https://www.amazon.fr/dp/B0C9YNBCCC",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 49.83,
+    "low_days": 365,
     "price": 49.83,
     "usual": 76.63,
-    "other_seller": true,
-    "low": 49.83,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -1350,10 +1350,10 @@
     "url": "https://www.amazon.es/dp/B0D426CGKB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 30.51,
-    "usual": 78.62,
     "low": 30.51,
     "low_days": 365,
+    "price": 30.51,
+    "usual": 78.62,
     "best": true
   },
   {
@@ -1363,11 +1363,11 @@
     "url": "https://www.amazon.es/dp/B0C9YNBCCC",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 45.96,
+    "low_days": 365,
     "price": 45.96,
     "usual": 79.81,
-    "other_seller": true,
-    "low": 45.96,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -1376,10 +1376,10 @@
     "url": "https://www.amazon.es/dp/B0CSP3MCW4",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 106.5,
-    "usual": 172.81,
     "low": 106.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 106.5,
+    "usual": 172.81
   },
   {
     "category": "networking",
@@ -1388,10 +1388,10 @@
     "url": "https://www.amazon.es/dp/B0H42441SB",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 49.95,
-    "usual": 80.02,
     "low": 49.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.95,
+    "usual": 80.02
   },
   {
     "category": "networking",
@@ -1400,10 +1400,126 @@
     "url": "https://www.amazon.es/dp/B0CT614TLV",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 47.36,
+    "low_days": 365,
     "price": 47.36,
     "usual": 76.86,
+    "other_seller": true
+  },
+  {
+    "category": "kids",
+    "name": "LEGO NINJAGO Zane's Ice Dragon Creature 71786",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BBYTGCL1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 140.75,
+    "usual": 286.32,
     "other_seller": true,
-    "low": 47.36,
+    "low": 140.75,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "pcparts",
+    "name": "Cooler Master MasterLiquid 360L Core ARGB Prozessor-Flüssigkeitskühlsystem",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0C1C7XY5X",
+    "usual_cap": 95.36,
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 59.99,
+    "usual": 95.36,
+    "other_seller": true,
+    "low": 59.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI Radix AXE6600 WiFi 6E Tri-Band Gaming Router",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BSNX9TBP",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 162.96,
+    "low": 79.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Thermaltake View 390 TG Snow",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0G2XDNSQ1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 65.44,
+    "usual": 110.02,
+    "low": 65.44,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Thermaltake MAGFloe 360 Ultra ARGB Sync AIO 360mm, 3,95\" LCD 480x480",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FCS4NWR6",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 117.65,
+    "usual": 196.67,
+    "low": 107.84,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "PNY 256GB Duo LINK V3 USB 3.2 Gen 2 Type-C & Type-A OTG Flash Drive Extreme",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0FC3GCM8D",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 81.77,
+    "usual": 135.47,
+    "other_seller": true,
+    "low": 79.25,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Keychron K8 HE Rapid Trigger Wireless Custom Mechanische Tastatur mit",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DY1BYPHH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 99.99,
+    "usual": 144.88,
+    "other_seller": true,
+    "low": 99.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "RadiX AXE6600",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BSNX9TBP",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 207.35,
+    "low": 79.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "pcparts",
+    "name": "PNY Attaché 4 - Chiavetta USB 2.0 da 16 GB, confezione da 3",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CM81XTSH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 43.03,
+    "usual": 101.58,
+    "other_seller": true,
+    "low": 33.56,
     "low_days": 365
   }
 ]

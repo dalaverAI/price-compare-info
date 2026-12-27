@@ -81,11 +81,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GXWFNVSH",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 190.54,
     "low_days": 365,
     "price": 192.76,
-    "usual": 322.73,
+    "usual": 322.58,
     "best": true
   },
   {
@@ -94,11 +94,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FRMSP5C7",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 133.01,
     "low_days": 365,
     "price": 133.01,
-    "usual": 193.01,
+    "usual": 192.92,
     "best": true
   },
   {
@@ -111,7 +111,7 @@
     "low": 113.68,
     "low_days": 365,
     "price": 190.12,
-    "usual": 230.54
+    "usual": 230.49
   },
   {
     "category": "kitchen",
@@ -133,11 +133,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DT1HKRG2",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 144.55,
     "low_days": 365,
     "price": 144.55,
-    "usual": 217.99,
+    "usual": 217.91,
     "other_seller": true
   },
   {
@@ -176,7 +176,7 @@
     "low": 338.06,
     "low_days": 365,
     "price": 338.07,
-    "usual": 488.74,
+    "usual": 488.58,
     "other_seller": true
   },
   {
@@ -189,7 +189,7 @@
     "low": 150.74,
     "low_days": 365,
     "price": 150.74,
-    "usual": 224.07,
+    "usual": 223.99,
     "other_seller": true
   },
   {
@@ -198,11 +198,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B019MMTWPU",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 165.0,
     "low_days": 365,
     "price": 171.0,
-    "usual": 253.44
+    "usual": 253.34
   },
   {
     "category": "kitchen",
@@ -213,9 +213,9 @@
     "checked": "2026-12-27",
     "low": 108.5,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 178.41,
-    "usual": 160.42,
-    "ended": "2026-12-27"
+    "usual": 160.42
   },
   {
     "category": "kitchen",
@@ -278,7 +278,7 @@
     "low": 1131.44,
     "low_days": 365,
     "price": 1131.44,
-    "usual": 2056.72,
+    "usual": 2055.61,
     "other_seller": true
   },
   {
@@ -305,7 +305,7 @@
     "low": 1092.49,
     "low_days": 365,
     "price": 1149.99,
-    "usual": 1644.94,
+    "usual": 1644.19,
     "other_seller": true
   },
   {
@@ -318,7 +318,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1056.71,
+    "usual": 1056.12,
     "other_seller": true,
     "best": true
   },
@@ -340,11 +340,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0H351N7QC",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 31.99,
     "low_days": 365,
     "price": 31.99,
-    "usual": 491.55,
+    "usual": 490.65,
     "best": true
   },
   {
@@ -381,7 +381,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.33
+    "usual": 119.24
   },
   {
     "category": "smarthome",
@@ -393,7 +393,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.51
+    "usual": 81.44
   },
   {
     "category": "smarthome",
@@ -405,7 +405,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.87
+    "usual": 86.82
   },
   {
     "category": "smarthome",
@@ -429,7 +429,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.88
+    "usual": 112.8
   },
   {
     "category": "smarthome",
@@ -441,7 +441,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 157.19,
+    "usual": 157.09,
     "other_seller": true
   },
   {
@@ -450,11 +450,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B09KJ12PL9",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.97
+    "usual": 99.91
   },
   {
     "category": "smarthome",
@@ -466,7 +466,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.8
+    "usual": 76.76
   },
   {
     "category": "smarthome",
@@ -478,7 +478,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.79
+    "usual": 76.75
   },
   {
     "category": "smarthome",
@@ -490,7 +490,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.22
+    "usual": 138.14
   },
   {
     "category": "smarthome",
@@ -502,7 +502,7 @@
     "low": 179.0,
     "low_days": 365,
     "price": 179.0,
-    "usual": 270.78,
+    "usual": 270.68,
     "other_seller": true
   },
   {
@@ -583,11 +583,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F95PFKY4",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.79
+    "usual": 175.63
   },
   {
     "category": "smarthome",
@@ -599,7 +599,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.06
+    "usual": 81.99
   },
   {
     "category": "smarthome",
@@ -611,7 +611,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 114.34
+    "usual": 114.25
   },
   {
     "category": "smarthome",
@@ -623,7 +623,7 @@
     "low": 80.24,
     "low_days": 365,
     "price": 80.24,
-    "usual": 140.28
+    "usual": 140.22
   },
   {
     "category": "smarthome",
@@ -631,11 +631,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GGVW3BX9",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.31
+    "usual": 87.26
   },
   {
     "category": "smarthome",
@@ -647,7 +647,7 @@
     "low": 239.99,
     "low_days": 365,
     "price": 239.99,
-    "usual": 418.29,
+    "usual": 418.08,
     "other_seller": true
   },
   {
@@ -660,7 +660,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 169.21
+    "usual": 169.11
   },
   {
     "category": "smarthome",
@@ -668,11 +668,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DKLVWZPF",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 93.6
+    "usual": 93.53
   },
   {
     "category": "smarthome",
@@ -684,7 +684,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 125.07
+    "usual": 124.97
   },
   {
     "category": "smarthome",
@@ -720,7 +720,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.46
+    "usual": 82.39
   },
   {
     "category": "smarthome",
@@ -764,11 +764,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0CW4HD359",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 47.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 86.36
+    "usual": 86.31
   },
   {
     "category": "smarthome",
@@ -780,7 +780,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.37
+    "usual": 77.33
   },
   {
     "category": "smarthome",
@@ -788,11 +788,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0F6436L5P",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.05
+    "usual": 138.96
   },
   {
     "category": "smarthome",
@@ -836,11 +836,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0F95PFKY4",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.83
+    "usual": 175.67
   },
   {
     "category": "smarthome",
@@ -936,7 +936,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.16
+    "usual": 139.07
   },
   {
     "category": "smarthome",
@@ -1058,7 +1058,7 @@
     "low": 164.99,
     "low_days": 365,
     "price": 164.99,
-    "usual": 245.31
+    "usual": 245.19
   },
   {
     "category": "smarthome",
@@ -1225,11 +1225,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DFJ9PKK4",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 87.81
+    "usual": 87.77
   },
   {
     "category": "networking",
@@ -1314,7 +1314,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 149.99,
-    "usual": 331.9,
+    "usual": 331.68,
     "other_seller": true
   },
   {
@@ -1327,7 +1327,7 @@
     "low": 56.41,
     "low_days": 365,
     "price": 56.57,
-    "usual": 90.92,
+    "usual": 90.87,
     "other_seller": true
   },
   {
@@ -1340,7 +1340,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.63,
+    "usual": 76.59,
     "other_seller": true
   },
   {
@@ -1353,7 +1353,7 @@
     "low": 30.51,
     "low_days": 365,
     "price": 30.51,
-    "usual": 78.62,
+    "usual": 78.58,
     "best": true
   },
   {
@@ -1366,7 +1366,7 @@
     "low": 45.96,
     "low_days": 365,
     "price": 45.96,
-    "usual": 79.81,
+    "usual": 79.77,
     "other_seller": true
   },
   {
@@ -1379,7 +1379,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.81
+    "usual": 172.73
   },
   {
     "category": "networking",
@@ -1403,7 +1403,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.86,
+    "usual": 76.83,
     "other_seller": true
   },
   {
@@ -1413,11 +1413,11 @@
     "url": "https://www.amazon.it/dp/B0BBYTGCL1",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 140.75,
+    "low_days": 365,
     "price": 140.75,
     "usual": 286.32,
     "other_seller": true,
-    "low": 140.75,
-    "low_days": 365,
     "best": true
   },
   {
@@ -1428,11 +1428,11 @@
     "usual_cap": 95.36,
     "deal": true,
     "checked": "2026-12-27",
+    "low": 59.99,
+    "low_days": 365,
     "price": 59.99,
     "usual": 95.36,
-    "other_seller": true,
-    "low": 59.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "pcparts",
@@ -1441,10 +1441,10 @@
     "url": "https://www.amazon.de/dp/B0BSNX9TBP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 79.99,
-    "usual": 162.96,
     "low": 79.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 79.99,
+    "usual": 162.96
   },
   {
     "category": "pcparts",
@@ -1453,10 +1453,10 @@
     "url": "https://www.amazon.de/dp/B0G2XDNSQ1",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 65.44,
-    "usual": 110.02,
     "low": 65.44,
-    "low_days": 365
+    "low_days": 365,
+    "price": 65.44,
+    "usual": 110.02
   },
   {
     "category": "pcparts",
@@ -1465,10 +1465,10 @@
     "url": "https://www.amazon.de/dp/B0FCS4NWR6",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 117.65,
-    "usual": 196.67,
     "low": 107.84,
-    "low_days": 365
+    "low_days": 365,
+    "price": 117.65,
+    "usual": 196.67
   },
   {
     "category": "pcparts",
@@ -1477,11 +1477,11 @@
     "url": "https://www.amazon.de/dp/B0FC3GCM8D",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 79.25,
+    "low_days": 365,
     "price": 81.77,
     "usual": 135.47,
-    "other_seller": true,
-    "low": 79.25,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "pcparts",
@@ -1490,11 +1490,11 @@
     "url": "https://www.amazon.de/dp/B0DY1BYPHH",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 99.99,
+    "low_days": 365,
     "price": 99.99,
     "usual": 144.88,
-    "other_seller": true,
-    "low": 99.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "pcparts",
@@ -1503,11 +1503,10 @@
     "url": "https://www.amazon.it/dp/B0BSNX9TBP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 79.99,
-    "usual": 207.35,
     "low": 79.99,
     "low_days": 365,
-    "best": true
+    "price": 79.99,
+    "usual": 207.35
   },
   {
     "category": "pcparts",
@@ -1516,10 +1515,184 @@
     "url": "https://www.amazon.it/dp/B0CM81XTSH",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 33.56,
+    "low_days": 365,
     "price": 43.03,
     "usual": 101.58,
+    "other_seller": true
+  },
+  {
+    "category": "networking",
+    "name": "Samsung Galaxy Z Flip4 Etui à Rabat Officiel en Cuir Violet Serene",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0BNT48TBZ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 45.9,
+    "usual": 67.49,
     "other_seller": true,
-    "low": 33.56,
+    "low": 45.9,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "UGREEN 4K 144Hz Carte Acquisition Vidéo HDMI 2.1 USB 3.2 Gen 2 Passthrough",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DT9NZ65X",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 136.49,
+    "usual": 198.77,
+    "other_seller": true,
+    "low": 125.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI Radix AXE6600 WiFi 6E Routeur Gaming tri-Bande",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0BSNX9TBP",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 218.33,
+    "low": 79.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "pcparts",
+    "name": "Phanteks (PH-NV723TG_DMW01) NV7 Showcase Châssis Pleine Tour",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0BYQSBYYS",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 125.99,
+    "usual": 250.18,
+    "other_seller": true,
+    "low": 125.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Thermaltake TH420 V2 Ultra ARGB Sync Refroidissement liquide AIO 420 mm",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CH5SRLZN",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 73.14,
+    "usual": 126.69,
+    "low": 73.14,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Cooler Master MasterLiquid 360L Core ARGB (2023) Watercooler pour Processeur",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0C1C7XY5X",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 69.99,
+    "usual": 105.29,
+    "other_seller": true,
+    "low": 67.35,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI Roamii BE Lite WiFi 7 Système de réseau maillé bi-Bande, Lot de 2",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DFMSX98S",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 120.3,
+    "low": 77.77,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "GIGABYTE B850M Eagle WIFI6E Carte mère AMD AM5 mATX",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FFQJQYQ6",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 177.17,
+    "usual": 259.63,
+    "low": 177.17,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "GIGABYTE B650 Eagle AX AM5 LGA 1718 Carte mère AMD B650 ATX, DDR5",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B083TZ68H1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 157.04,
+    "usual": 226.57,
+    "other_seller": true,
+    "low": 138.9,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI MAG A650BN PCIE5 II",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B096Y5LJPQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 82.68,
+    "usual": 118.46,
+    "low": 80.2,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI Radix AXE6600 WiFi 6E Router Gaming Tres Bandas",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0BSNX9TBP",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 198.96,
+    "low": 79.99,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI MPG CORELIQUID D360",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CMCTG7MT",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 251.94,
+    "usual": 470.87,
+    "low": 248.96,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI mag A650BN PCIE5 II",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B096Y5LJPQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.58,
+    "usual": 127.72,
+    "low": 78.79,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "MSI Roamii BE Lite WiFi 7 Sistema de Red de Malla, Pack de 2",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DFMSX98S",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.99,
+    "usual": 116.86,
+    "low": 79.99,
     "low_days": 365
   }
 ]

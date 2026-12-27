@@ -60,7 +60,7 @@
     "low": 371.03,
     "low_days": 365,
     "price": 371.03,
-    "usual": 765.32,
+    "usual": 764.96,
     "best": true
   },
   {
@@ -85,7 +85,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 192.76,
-    "usual": 322.58,
+    "usual": 322.37,
     "best": true
   },
   {
@@ -95,10 +95,10 @@
     "url": "https://www.amazon.it/dp/B0FRMSP5C7",
     "deal": true,
     "checked": "2026-12-27",
-    "low": 133.01,
+    "low": 132.73,
     "low_days": 365,
-    "price": 133.01,
-    "usual": 192.92,
+    "price": 132.73,
+    "usual": 192.8,
     "best": true
   },
   {
@@ -111,7 +111,7 @@
     "low": 113.68,
     "low_days": 365,
     "price": 190.12,
-    "usual": 230.49
+    "usual": 230.41
   },
   {
     "category": "kitchen",
@@ -150,7 +150,7 @@
     "low": 324.41,
     "low_days": 365,
     "price": 324.41,
-    "usual": 469.76,
+    "usual": 469.61,
     "other_seller": true
   },
   {
@@ -163,7 +163,7 @@
     "low": 153.26,
     "low_days": 365,
     "price": 153.26,
-    "usual": 228.53,
+    "usual": 228.45,
     "other_seller": true
   },
   {
@@ -189,7 +189,7 @@
     "low": 150.74,
     "low_days": 365,
     "price": 150.74,
-    "usual": 223.99,
+    "usual": 223.87,
     "other_seller": true
   },
   {
@@ -202,7 +202,7 @@
     "low": 165.0,
     "low_days": 365,
     "price": 171.0,
-    "usual": 253.34
+    "usual": 253.21
   },
   {
     "category": "kitchen",
@@ -253,7 +253,7 @@
     "low": 888.0,
     "low_days": 365,
     "price": 888.0,
-    "usual": 1322.72
+    "usual": 1321.42
   },
   {
     "category": "garden",
@@ -265,7 +265,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1051.09,
+    "usual": 1050.49,
     "other_seller": true
   },
   {
@@ -278,7 +278,7 @@
     "low": 1131.44,
     "low_days": 365,
     "price": 1131.44,
-    "usual": 2055.61,
+    "usual": 2053.97,
     "other_seller": true
   },
   {
@@ -343,7 +343,7 @@
     "low": 31.99,
     "low_days": 365,
     "price": 31.99,
-    "usual": 490.65,
+    "usual": 489.31,
     "best": true
   },
   {
@@ -380,7 +380,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 119.24
+    "usual": 119.11
   },
   {
     "category": "smarthome",
@@ -404,7 +404,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.82
+    "usual": 86.75
   },
   {
     "category": "smarthome",
@@ -453,7 +453,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.91
+    "usual": 99.82
   },
   {
     "category": "smarthome",
@@ -465,7 +465,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.76
+    "usual": 76.69
   },
   {
     "category": "smarthome",
@@ -477,7 +477,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.75
+    "usual": 76.68
   },
   {
     "category": "smarthome",
@@ -489,7 +489,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.14
+    "usual": 138.01
   },
   {
     "category": "smarthome",
@@ -501,7 +501,7 @@
     "low": 179.0,
     "low_days": 365,
     "price": 179.0,
-    "usual": 270.68,
+    "usual": 270.52,
     "other_seller": true
   },
   {
@@ -526,7 +526,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 165.23
+    "usual": 165.13
   },
   {
     "category": "smarthome",
@@ -586,7 +586,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.63
+    "usual": 175.41
   },
   {
     "category": "smarthome",
@@ -618,11 +618,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FCRK6FQ3",
     "deal": true,
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "low": 80.24,
     "low_days": 365,
     "price": 80.24,
-    "usual": 140.22
+    "usual": 140.12
   },
   {
     "category": "smarthome",
@@ -634,7 +634,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.26
+    "usual": 87.19
   },
   {
     "category": "smarthome",
@@ -659,7 +659,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 169.11
+    "usual": 168.98
   },
   {
     "category": "smarthome",
@@ -671,7 +671,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 93.53
+    "usual": 93.43
   },
   {
     "category": "smarthome",
@@ -767,7 +767,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 86.31
+    "usual": 86.22
   },
   {
     "category": "smarthome",
@@ -779,7 +779,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.33
+    "usual": 77.26
   },
   {
     "category": "smarthome",
@@ -791,7 +791,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.96
+    "usual": 138.84
   },
   {
     "category": "smarthome",
@@ -863,7 +863,7 @@
     "low": 44.55,
     "low_days": 365,
     "price": 44.55,
-    "usual": 80.61
+    "usual": 80.54
   },
   {
     "category": "smarthome",
@@ -911,7 +911,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 108.63
+    "usual": 108.55
   },
   {
     "category": "smarthome",
@@ -935,7 +935,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 139.07
+    "usual": 138.95
   },
   {
     "category": "smarthome",
@@ -996,7 +996,7 @@
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 249.21,
+    "usual": 249.12,
     "other_seller": true
   },
   {
@@ -1057,7 +1057,7 @@
     "low": 164.99,
     "low_days": 365,
     "price": 164.99,
-    "usual": 245.19
+    "usual": 245.0
   },
   {
     "category": "smarthome",
@@ -1228,7 +1228,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 87.77
+    "usual": 87.73
   },
   {
     "category": "networking",
@@ -1313,7 +1313,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 149.99,
-    "usual": 331.68,
+    "usual": 331.37,
     "other_seller": true
   },
   {
@@ -1326,7 +1326,7 @@
     "low": 56.41,
     "low_days": 365,
     "price": 56.57,
-    "usual": 90.87,
+    "usual": 90.78,
     "other_seller": true
   },
   {
@@ -1352,7 +1352,7 @@
     "low": 30.51,
     "low_days": 365,
     "price": 30.51,
-    "usual": 78.58,
+    "usual": 78.53,
     "best": true
   },
   {
@@ -1365,7 +1365,7 @@
     "low": 45.96,
     "low_days": 365,
     "price": 45.96,
-    "usual": 79.77,
+    "usual": 79.72,
     "other_seller": true
   },
   {
@@ -1492,7 +1492,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 144.81,
+    "usual": 144.74,
     "other_seller": true
   },
   {
@@ -1530,7 +1530,7 @@
     "low": 45.9,
     "low_days": 365,
     "price": 45.9,
-    "usual": 67.49,
+    "usual": 67.42,
     "other_seller": true
   },
   {
@@ -1543,7 +1543,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 136.49,
-    "usual": 198.77,
+    "usual": 198.69,
     "other_seller": true
   },
   {
@@ -1556,7 +1556,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 218.33,
+    "usual": 218.12,
     "best": true
   },
   {
@@ -1594,7 +1594,7 @@
     "low": 67.35,
     "low_days": 365,
     "price": 69.99,
-    "usual": 105.29,
+    "usual": 105.25,
     "other_seller": true
   },
   {
@@ -1631,7 +1631,7 @@
     "low": 138.9,
     "low_days": 365,
     "price": 157.04,
-    "usual": 226.57,
+    "usual": 226.45,
     "other_seller": true
   },
   {
@@ -1692,7 +1692,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 116.86
+    "usual": 116.78
   },
   {
     "category": "music",
@@ -1742,7 +1742,7 @@
     "low": 145.4,
     "low_days": 365,
     "price": 145.4,
-    "usual": 262.6
+    "usual": 262.47
   },
   {
     "category": "music",
@@ -1779,7 +1779,7 @@
     "low": 72.05,
     "low_days": 365,
     "price": 77.29,
-    "usual": 117.5
+    "usual": 117.45
   },
   {
     "category": "music",
@@ -1791,7 +1791,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 225.0
+    "usual": 224.92
   },
   {
     "category": "music",
@@ -1800,11 +1800,11 @@
     "url": "https://www.amazon.fr/dp/B096L9CVRB",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 106.26,
+    "low_days": 365,
     "price": 110.09,
     "usual": 175.59,
-    "other_seller": true,
-    "low": 106.26,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -1813,11 +1813,11 @@
     "url": "https://www.amazon.fr/dp/B00YVV88N0",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 524.32,
+    "low_days": 365,
     "price": 524.32,
     "usual": 777.44,
-    "other_seller": true,
-    "low": 524.32,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -1826,10 +1826,10 @@
     "url": "https://www.amazon.fr/dp/B0C6X9N16L",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 153.5,
-    "usual": 222.82,
     "low": 153.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 153.5,
+    "usual": 222.82
   },
   {
     "category": "music",
@@ -1838,10 +1838,10 @@
     "url": "https://www.amazon.fr/dp/B0CSRWQNTG",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 200.7,
-    "usual": 287.55,
     "low": 200.7,
-    "low_days": 365
+    "low_days": 365,
+    "price": 200.7,
+    "usual": 287.55
   },
   {
     "category": "music",
@@ -1850,10 +1850,10 @@
     "url": "https://www.amazon.es/dp/B07W9J1RXQ",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 214.68,
-    "usual": 394.87,
     "low": 211.62,
     "low_days": 365,
+    "price": 214.68,
+    "usual": 394.87,
     "best": true
   },
   {
@@ -1863,10 +1863,10 @@
     "url": "https://www.amazon.es/dp/B0FQTRJ4GH",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 75.99,
-    "usual": 122.78,
     "low": 75.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 75.99,
+    "usual": 122.78
   },
   {
     "category": "music",
@@ -1875,10 +1875,10 @@
     "url": "https://www.amazon.es/dp/B0BZZSDM86",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 189.0,
-    "usual": 289.97,
     "low": 172.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 189.0,
+    "usual": 289.97
   },
   {
     "category": "music",
@@ -1887,11 +1887,11 @@
     "url": "https://www.amazon.es/dp/B005HNZ5FK",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 272.79,
+    "low_days": 365,
     "price": 272.79,
     "usual": 410.69,
-    "other_seller": true,
-    "low": 272.79,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "music",
@@ -1900,10 +1900,10 @@
     "url": "https://www.amazon.es/dp/B0DM9L58MY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 66.0,
-    "usual": 95.38,
     "low": 66.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 66.0,
+    "usual": 95.38
   },
   {
     "category": "music",
@@ -1912,10 +1912,10 @@
     "url": "https://www.amazon.es/dp/B08T9C9Y6W",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 84.64,
-    "usual": 121.93,
     "low": 84.64,
-    "low_days": 365
+    "low_days": 365,
+    "price": 84.64,
+    "usual": 121.93
   },
   {
     "category": "music",
@@ -1924,10 +1924,133 @@
     "url": "https://www.amazon.es/dp/B00VWILIZ0",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 74.83,
+    "low_days": 365,
     "price": 77.92,
     "usual": 111.97,
+    "other_seller": true
+  },
+  {
+    "category": "garden",
+    "name": "Einhell Automatische Gartenpumpe GE-AW 1144 SMART (Smart Garden, App",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CKFL4HQH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 169.0,
+    "usual": 280.09,
     "other_seller": true,
-    "low": 74.83,
+    "low": 149.99,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks Akku Kettensäge mit Akku und Ladegerät, 12 Zoll (30 cm) Blattlänge",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B09ZTZ6RNB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 112.36,
+    "usual": 170.54,
+    "low": 112.36,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Weber Keramik Grillplatte mit hohem Rand (42 x 25cm)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B07ZRXZKDH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 57.89,
+    "usual": 84.0,
+    "low": 52.1,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Intex ZX300 Deluxe Automatic Pool Cleaner",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B08DJ8JDMB",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 58.03,
+    "usual": 83.89,
+    "low": 56.95,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Intex Aspirapolvere a Mano subacqueo 28620NP, Aspiratore per Piscina a Batteria",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B081NW2LVG",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 63.48,
+    "usual": 104.25,
+    "other_seller": true,
+    "low": 63.48,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks G40ABK2 Souffleur à Batterie Axial de Feuilles Mortes Sans Fil",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B06XVGHDVV",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 80.04,
+    "usual": 129.74,
+    "low": 80.04,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Greenworks 40V Tagliabordi a Batteria per Giardini Medi, Altezza Regolabile",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B06X997WDQ",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 94.71,
+    "usual": 152.61,
+    "low": 91.44,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "WORX WG584E.9 Soffiatore a batteria 40V, senza batteria e caricabatterie",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07TC2Y6FT",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 126.44,
+    "usual": 199.66,
+    "other_seller": true,
+    "low": 114.95,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Fiskars 71,1 cm Hookaroon",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B01LYA0T9B",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 53.17,
+    "usual": 82.62,
+    "low": 53.17,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "BLACK+DECKER Idropulitrice ad Alta Pressione BXPW1400PE con Patio Cleaner e",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07CXTG7JY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 57.25,
+    "usual": 87.35,
+    "low": 57.25,
     "low_days": 365
   }
 ]

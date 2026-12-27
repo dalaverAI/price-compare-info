@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2335.11
+    "usual": 2335.46
   },
   {
     "category": "tablets",
@@ -59,7 +59,7 @@
     "low": 371.03,
     "low_days": 365,
     "price": 371.03,
-    "usual": 764.43,
+    "usual": 764.07,
     "best": true
   },
   {
@@ -97,8 +97,7 @@
     "low": 132.73,
     "low_days": 365,
     "price": 132.73,
-    "usual": 192.67,
-    "best": true
+    "usual": 192.67
   },
   {
     "category": "audio",
@@ -177,7 +176,7 @@
     "low": 338.06,
     "low_days": 365,
     "price": 338.07,
-    "usual": 488.19,
+    "usual": 487.95,
     "other_seller": true
   },
   {
@@ -319,8 +318,7 @@
     "low_days": 365,
     "price": 409.49,
     "usual": 1054.34,
-    "other_seller": true,
-    "best": true
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -344,7 +342,7 @@
     "low": 31.99,
     "low_days": 365,
     "price": 31.99,
-    "usual": 487.97,
+    "usual": 487.06,
     "best": true
   },
   {
@@ -393,7 +391,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.23
+    "usual": 81.16
   },
   {
     "category": "smarthome",
@@ -441,7 +439,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 156.86,
+    "usual": 156.72,
     "other_seller": true
   },
   {
@@ -563,7 +561,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 156.84
+    "usual": 156.72
   },
   {
     "category": "smarthome",
@@ -599,7 +597,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.81
+    "usual": 81.71
   },
   {
     "category": "smarthome",
@@ -611,7 +609,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 114.03
+    "usual": 113.9
   },
   {
     "category": "smarthome",
@@ -684,7 +682,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.73
+    "usual": 124.58
   },
   {
     "category": "smarthome",
@@ -696,7 +694,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.22
+    "usual": 174.99
   },
   {
     "category": "smarthome",
@@ -720,7 +718,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 82.22
+    "usual": 82.11
   },
   {
     "category": "smarthome",
@@ -816,7 +814,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.88
+    "usual": 76.81
   },
   {
     "category": "smarthome",
@@ -840,7 +838,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 175.3
+    "usual": 175.07
   },
   {
     "category": "smarthome",
@@ -864,7 +862,7 @@
     "low": 44.55,
     "low_days": 365,
     "price": 44.55,
-    "usual": 80.43
+    "usual": 80.36
   },
   {
     "category": "smarthome",
@@ -912,7 +910,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 108.44
+    "usual": 108.37
   },
   {
     "category": "smarthome",
@@ -960,7 +958,7 @@
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 164.58
+    "usual": 164.43
   },
   {
     "category": "smarthome",
@@ -984,7 +982,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 104.29,
-    "usual": 153.51,
+    "usual": 153.47,
     "other_seller": true
   },
   {
@@ -1046,7 +1044,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.22
+    "usual": 72.14
   },
   {
     "category": "smarthome",
@@ -1155,7 +1153,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 241.77
+    "usual": 241.6
   },
   {
     "category": "smarthome",
@@ -1265,7 +1263,7 @@
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 329.29
+    "usual": 329.06
   },
   {
     "category": "networking",
@@ -1379,7 +1377,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 172.56
+    "usual": 172.45
   },
   {
     "category": "networking",
@@ -1403,7 +1401,7 @@
     "low": 47.36,
     "low_days": 365,
     "price": 47.36,
-    "usual": 76.74,
+    "usual": 76.69,
     "other_seller": true
   },
   {
@@ -1456,7 +1454,7 @@
     "low": 65.44,
     "low_days": 365,
     "price": 65.44,
-    "usual": 109.95
+    "usual": 109.92
   },
   {
     "category": "pcparts",
@@ -1468,7 +1466,7 @@
     "low": 107.84,
     "low_days": 365,
     "price": 117.65,
-    "usual": 196.44
+    "usual": 196.32
   },
   {
     "category": "pcparts",
@@ -1506,7 +1504,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 206.76
+    "usual": 206.59
   },
   {
     "category": "pcparts",
@@ -1583,7 +1581,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 126.53
+    "usual": 126.44
   },
   {
     "category": "pcparts",
@@ -1595,7 +1593,7 @@
     "low": 67.35,
     "low_days": 365,
     "price": 69.99,
-    "usual": 105.21,
+    "usual": 105.18,
     "other_seller": true
   },
   {
@@ -1608,7 +1606,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 120.19
+    "usual": 120.13
   },
   {
     "category": "pcparts",
@@ -1669,7 +1667,7 @@
     "low": 248.96,
     "low_days": 365,
     "price": 251.94,
-    "usual": 469.92
+    "usual": 469.6
   },
   {
     "category": "pcparts",
@@ -1804,7 +1802,7 @@
     "low": 106.26,
     "low_days": 365,
     "price": 110.09,
-    "usual": 175.45,
+    "usual": 175.32,
     "other_seller": true
   },
   {
@@ -1817,7 +1815,7 @@
     "low": 524.32,
     "low_days": 365,
     "price": 524.32,
-    "usual": 777.11,
+    "usual": 776.78,
     "other_seller": true
   },
   {
@@ -1916,7 +1914,7 @@
     "low": 84.64,
     "low_days": 365,
     "price": 84.64,
-    "usual": 121.87
+    "usual": 121.81
   },
   {
     "category": "music",
@@ -1928,7 +1926,7 @@
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 111.88,
+    "usual": 111.79,
     "other_seller": true
   },
   {
@@ -2262,7 +2260,7 @@
     "low": 399.0,
     "low_days": 365,
     "price": 399.0,
-    "usual": 682.78,
+    "usual": 682.36,
     "other_seller": true
   },
   {
@@ -2275,7 +2273,7 @@
     "low": 70.19,
     "low_days": 365,
     "price": 80.0,
-    "usual": 123.49,
+    "usual": 123.43,
     "other_seller": true
   },
   {
@@ -2300,7 +2298,7 @@
     "low": 299.0,
     "low_days": 365,
     "price": 299.0,
-    "usual": 454.46,
+    "usual": 454.19,
     "other_seller": true
   },
   {
@@ -2313,7 +2311,7 @@
     "low": 126.0,
     "low_days": 365,
     "price": 126.0,
-    "usual": 187.68,
+    "usual": 187.59,
     "other_seller": true
   },
   {
@@ -2326,7 +2324,7 @@
     "low": 81.01,
     "low_days": 365,
     "price": 88.12,
-    "usual": 130.45,
+    "usual": 130.38,
     "other_seller": true
   },
   {
@@ -2339,7 +2337,7 @@
     "low": 93.3,
     "low_days": 365,
     "price": 93.3,
-    "usual": 137.38
+    "usual": 137.3
   },
   {
     "category": "sports",
@@ -2351,7 +2349,7 @@
     "low": 123.9,
     "low_days": 365,
     "price": 123.9,
-    "usual": 177.17,
+    "usual": 177.07,
     "other_seller": true
   },
   {
@@ -2364,7 +2362,7 @@
     "low": 90.9,
     "low_days": 365,
     "price": 90.9,
-    "usual": 129.86
+    "usual": 129.78
   },
   {
     "category": "sports",
@@ -2376,7 +2374,7 @@
     "low": 39.95,
     "low_days": 365,
     "price": 39.95,
-    "usual": 91.56
+    "usual": 91.47
   },
   {
     "category": "sports",
@@ -2388,7 +2386,7 @@
     "low": 75.99,
     "low_days": 365,
     "price": 77.49,
-    "usual": 148.2
+    "usual": 148.08
   },
   {
     "category": "sports",
@@ -2400,7 +2398,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 210.17
+    "usual": 210.02
   },
   {
     "category": "sports",
@@ -2425,7 +2423,7 @@
     "low": 55.83,
     "low_days": 365,
     "price": 55.84,
-    "usual": 87.54,
+    "usual": 87.49,
     "other_seller": true
   },
   {
@@ -2438,7 +2436,7 @@
     "low": 141.99,
     "low_days": 365,
     "price": 154.99,
-    "usual": 234.11
+    "usual": 234.08
   },
   {
     "category": "sports",
@@ -2450,7 +2448,7 @@
     "low": 52.8,
     "low_days": 365,
     "price": 55.19,
-    "usual": 82.46
+    "usual": 82.39
   },
   {
     "category": "sports",
@@ -2462,7 +2460,7 @@
     "low": 62.4,
     "low_days": 365,
     "price": 62.98,
-    "usual": 92.91
+    "usual": 92.87
   },
   {
     "category": "sports",
@@ -2474,7 +2472,7 @@
     "low": 56.49,
     "low_days": 365,
     "price": 56.49,
-    "usual": 82.6
+    "usual": 82.56
   },
   {
     "category": "sports",
@@ -2486,7 +2484,7 @@
     "low": 343.35,
     "low_days": 365,
     "price": 389.13,
-    "usual": 567.07
+    "usual": 566.75
   },
   {
     "category": "sports",
@@ -2498,7 +2496,7 @@
     "low": 54.34,
     "low_days": 365,
     "price": 60.0,
-    "usual": 86.18,
+    "usual": 86.13,
     "other_seller": true
   },
   {
@@ -2511,7 +2509,7 @@
     "low": 70.99,
     "low_days": 365,
     "price": 70.99,
-    "usual": 101.73
+    "usual": 101.69
   },
   {
     "category": "kids",
@@ -2550,7 +2548,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 35.99,
-    "usual": 88.21,
+    "usual": 88.08,
     "best": true
   },
   {
@@ -2563,7 +2561,7 @@
     "low": 38.43,
     "low_days": 365,
     "price": 44.43,
-    "usual": 83.97,
+    "usual": 83.95,
     "other_seller": true
   },
   {
@@ -2720,10 +2718,77 @@
     "url": "https://www.amazon.de/dp/B0D2HTCGCR",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 236.9,
+    "low_days": 365,
     "price": 236.9,
     "usual": 380.93,
     "other_seller": true,
-    "low": 236.9,
+    "best": true
+  },
+  {
+    "category": "home",
+    "name": "Tales of Arise (PlayStation 5)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B093MPXCRW",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 34.98,
+    "usual": 88.02,
+    "other_seller": true,
+    "low": 32.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "perfumes",
+    "name": "HUGO Man Estuche de Regalo Eau de Toilette para Hombre",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0H96VNWF9",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 54.94,
+    "usual": 123.36,
+    "low": 54.94,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "beauty",
+    "name": "Moresoo Butterfly Weft Echthaar Extensions Espresso Braun 60cm 100g",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0HFVG76J7",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 54.99,
+    "usual": 172.43,
+    "other_seller": true,
+    "low": 54.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "garden",
+    "name": "Wolf-Garten 41AF0H-D650 HSE 45 V Tagliasiepi Elettrico, Rosso/Giallo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B077GWQC2W",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 37.37,
+    "usual": 98.91,
+    "low": 37.37,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE NF0A8BKDQLI W ANTORA RAIN JACKET",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D4SGLBY4",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 50.95,
+    "usual": 117.29,
+    "low": 50.95,
     "low_days": 365,
     "best": true
   }

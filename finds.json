@@ -47,8 +47,7 @@
       "note": "Photo shows the earlier M2 model in the same size.",
       "note_de": "Das Foto zeigt das frühere M2-Modell in derselben Größe."
     },
-    "ended": "2026-12-26",
-    "best": true
+    "ended": "2026-12-26"
   },
   {
     "category": "phones",
@@ -97,8 +96,8 @@
     "checked": "2026-12-27",
     "low": 132.73,
     "low_days": 365,
-    "price": 132.73,
-    "usual": 192.54
+    "price": 134.62,
+    "usual": 192.24
   },
   {
     "category": "audio",
@@ -201,7 +200,7 @@
     "low": 165.0,
     "low_days": 365,
     "price": 171.0,
-    "usual": 252.93
+    "usual": 252.61
   },
   {
     "category": "kitchen",
@@ -278,7 +277,7 @@
     "low": 1131.44,
     "low_days": 365,
     "price": 1131.44,
-    "usual": 2050.12,
+    "usual": 2046.82,
     "other_seller": true
   },
   {
@@ -317,7 +316,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1053.43,
+    "usual": 1051.36,
     "other_seller": true
   },
   {
@@ -495,13 +494,14 @@
     "name": "eufy HomeBase Professional S1, intelligente Sicherheitszentrale",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FNWDG18B",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 179.0,
     "low_days": 365,
-    "price": 179.0,
-    "usual": 270.21,
-    "other_seller": true
+    "price": 397.0,
+    "usual": 270.5,
+    "other_seller": true,
+    "ended": "2026-12-27"
   },
   {
     "category": "smarthome",
@@ -633,7 +633,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 87.04
+    "usual": 86.87
   },
   {
     "category": "smarthome",
@@ -790,7 +790,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.54
+    "usual": 138.29
   },
   {
     "category": "smarthome",
@@ -995,7 +995,7 @@
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 248.81,
+    "usual": 248.55,
     "other_seller": true
   },
   {
@@ -1177,7 +1177,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 158.39,
+    "usual": 158.1,
     "other_seller": true
   },
   {
@@ -1229,7 +1229,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 87.63
+    "usual": 87.55
   },
   {
     "category": "networking",
@@ -1253,7 +1253,8 @@
     "low": 96.68,
     "low_days": 365,
     "price": 96.68,
-    "usual": 186.83
+    "usual": 186.83,
+    "best": true
   },
   {
     "category": "networking",
@@ -1348,13 +1349,13 @@
     "name": "Linksys Velop Micro 6 Router WiFi 6 Mesh de Doble Banda",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0D426CGKB",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-27",
     "low": 30.51,
     "low_days": 365,
-    "price": 30.51,
-    "usual": 78.41,
-    "best": true
+    "price": 139.62,
+    "usual": 78.52,
+    "ended": "2026-12-27"
   },
   {
     "category": "networking",
@@ -1632,7 +1633,7 @@
     "low": 138.9,
     "low_days": 365,
     "price": 157.04,
-    "usual": 226.21,
+    "usual": 225.94,
     "other_seller": true
   },
   {
@@ -1657,7 +1658,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 198.13
+    "usual": 197.63
   },
   {
     "category": "pcparts",
@@ -1743,7 +1744,7 @@
     "low": 145.4,
     "low_days": 365,
     "price": 145.4,
-    "usual": 262.03
+    "usual": 261.66
   },
   {
     "category": "music",
@@ -1780,7 +1781,7 @@
     "low": 72.05,
     "low_days": 365,
     "price": 77.29,
-    "usual": 117.3
+    "usual": 117.12
   },
   {
     "category": "music",
@@ -1830,7 +1831,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 222.8
+    "usual": 222.78
   },
   {
     "category": "music",
@@ -1854,7 +1855,7 @@
     "low": 211.62,
     "low_days": 365,
     "price": 214.68,
-    "usual": 394.16,
+    "usual": 393.46,
     "best": true
   },
   {
@@ -1867,7 +1868,7 @@
     "low": 69.36,
     "low_days": 365,
     "price": 69.36,
-    "usual": 122.56
+    "usual": 122.33
   },
   {
     "category": "music",
@@ -1904,7 +1905,7 @@
     "low": 66.0,
     "low_days": 365,
     "price": 66.0,
-    "usual": 95.29
+    "usual": 95.2
   },
   {
     "category": "music",
@@ -1941,7 +1942,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 279.78,
+    "usual": 279.43,
     "other_seller": true
   },
   {
@@ -2027,7 +2028,7 @@
     "low": 114.95,
     "low_days": 365,
     "price": 126.44,
-    "usual": 199.42,
+    "usual": 199.21,
     "other_seller": true
   },
   {
@@ -2426,10 +2427,10 @@
     "checked": "2026-12-27",
     "low": 55.83,
     "low_days": 365,
+    "ended": "2026-12-27",
     "price": 82.55,
     "usual": 87.36,
-    "other_seller": true,
-    "ended": "2026-12-27"
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -2589,7 +2590,7 @@
     "low": 169.48,
     "low_days": 365,
     "price": 169.48,
-    "usual": 280.13
+    "usual": 279.79
   },
   {
     "category": "sports",
@@ -2601,7 +2602,7 @@
     "low": 76.27,
     "low_days": 365,
     "price": 76.27,
-    "usual": 121.09
+    "usual": 120.96
   },
   {
     "category": "sports",
@@ -2649,7 +2650,7 @@
     "low": 32.17,
     "low_days": 365,
     "price": 32.17,
-    "usual": 51.76,
+    "usual": 51.72,
     "best": true
   },
   {
@@ -2662,7 +2663,7 @@
     "low": 148.34,
     "low_days": 365,
     "price": 161.69,
-    "usual": 256.6
+    "usual": 256.31
   },
   {
     "category": "whisky",
@@ -2804,7 +2805,7 @@
     "low": 170.54,
     "low_days": 365,
     "price": 225.87,
-    "usual": 460.89,
+    "usual": 459.37,
     "best": true
   },
   {
@@ -2817,7 +2818,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 89.0,
-    "usual": 195.0,
+    "usual": 194.58,
     "other_seller": true
   },
   {
@@ -2830,7 +2831,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 81.89
+    "usual": 81.73
   },
   {
     "category": "luggage",
@@ -2878,7 +2879,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 117.15
+    "usual": 116.8
   },
   {
     "category": "luggage",
@@ -2890,7 +2891,7 @@
     "low": 63.72,
     "low_days": 365,
     "price": 63.72,
-    "usual": 103.4
+    "usual": 103.29
   },
   {
     "category": "luggage",
@@ -2902,7 +2903,7 @@
     "low": 39.96,
     "low_days": 365,
     "price": 49.95,
-    "usual": 81.01
+    "usual": 80.85
   },
   {
     "category": "luggage",
@@ -2938,7 +2939,7 @@
     "low": 99.95,
     "low_days": 365,
     "price": 102.95,
-    "usual": 150.71
+    "usual": 150.44
   },
   {
     "category": "beauty",
@@ -2950,7 +2951,7 @@
     "low": 24.65,
     "low_days": 365,
     "price": 24.65,
-    "usual": 58.0
+    "usual": 57.99
   },
   {
     "category": "beauty",
@@ -2975,7 +2976,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 253.77
+    "usual": 253.2
   },
   {
     "category": "beauty",
@@ -2987,7 +2988,7 @@
     "low": 159.2,
     "low_days": 365,
     "price": 159.2,
-    "usual": 293.9
+    "usual": 293.23
   },
   {
     "category": "beauty",
@@ -2999,7 +3000,7 @@
     "low": 31.94,
     "low_days": 365,
     "price": 31.94,
-    "usual": 57.32
+    "usual": 57.23
   },
   {
     "category": "beauty",
@@ -3023,7 +3024,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.35
+    "usual": 77.26
   },
   {
     "category": "beauty",
@@ -3048,7 +3049,7 @@
     "low": 44.8,
     "low_days": 365,
     "price": 47.58,
-    "usual": 70.6,
+    "usual": 70.52,
     "other_seller": true
   },
   {
@@ -3073,7 +3074,7 @@
     "low": 37.5,
     "low_days": 365,
     "price": 37.5,
-    "usual": 54.62,
+    "usual": 54.55,
     "other_seller": true
   },
   {
@@ -3086,7 +3087,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 111.74
+    "usual": 111.51
   },
   {
     "category": "beauty",
@@ -3110,7 +3111,7 @@
     "low": 79.96,
     "low_days": 365,
     "price": 79.99,
-    "usual": 133.07
+    "usual": 132.87
   },
   {
     "category": "beauty",
@@ -3146,7 +3147,7 @@
     "low": 100.05,
     "low_days": 365,
     "price": 100.63,
-    "usual": 164.44,
+    "usual": 163.99,
     "other_seller": true
   },
   {
@@ -3172,7 +3173,7 @@
     "low": 229.9,
     "low_days": 365,
     "price": 229.9,
-    "usual": 356.08,
+    "usual": 355.4,
     "best": true
   },
   {
@@ -3185,7 +3186,7 @@
     "low": 130.03,
     "low_days": 365,
     "price": 130.03,
-    "usual": 215.74
+    "usual": 215.5
   },
   {
     "category": "sports",
@@ -3222,7 +3223,7 @@
     "low": 88.99,
     "low_days": 365,
     "price": 88.99,
-    "usual": 127.36
+    "usual": 127.27
   },
   {
     "category": "sports",
@@ -3258,7 +3259,7 @@
     "low": 78.0,
     "low_days": 365,
     "price": 78.0,
-    "usual": 140.65
+    "usual": 140.34
   },
   {
     "category": "sports",
@@ -3295,7 +3296,7 @@
     "low": 219.0,
     "low_days": 365,
     "price": 219.0,
-    "usual": 340.29
+    "usual": 339.64
   },
   {
     "category": "sports",
@@ -3307,7 +3308,7 @@
     "low": 77.49,
     "low_days": 365,
     "price": 80.5,
-    "usual": 124.82
+    "usual": 124.65
   },
   {
     "category": "sports",
@@ -3379,7 +3380,7 @@
     "low": 83.99,
     "low_days": 365,
     "price": 83.99,
-    "usual": 121.42
+    "usual": 121.29
   },
   {
     "category": "audio",
@@ -4721,9 +4722,23 @@
     "url": "https://www.amazon.es/dp/B0DJL3TY5D",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 3238.21,
+    "low_days": 365,
     "price": 3238.21,
     "usual": 5224.02,
-    "low": 3238.21,
+    "best": true
+  },
+  {
+    "category": "tablets",
+    "name": "Samsung Galaxy Tab S8 11'' 128 Go Anthracite 5G",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B09S4VWNR1",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 412.99,
+    "usual": 737.06,
+    "other_seller": true,
+    "low": 412.99,
     "low_days": 365,
     "best": true
   }

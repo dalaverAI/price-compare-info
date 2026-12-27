@@ -72,7 +72,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 214.34
+    "usual": 214.23
   },
   {
     "category": "audio",
@@ -297,7 +297,7 @@
     "low": 1092.49,
     "low_days": 365,
     "price": 1149.99,
-    "usual": 1639.36,
+    "usual": 1636.4,
     "other_seller": true
   },
   {
@@ -348,7 +348,7 @@
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
-    "usual": 169.33
+    "usual": 168.73
   },
   {
     "category": "smarthome",
@@ -543,7 +543,7 @@
     "low": 66.66,
     "low_days": 365,
     "price": 70.52,
-    "usual": 101.48
+    "usual": 101.05
   },
   {
     "category": "smarthome",
@@ -820,7 +820,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 124.3
+    "usual": 123.9
   },
   {
     "category": "smarthome",
@@ -868,7 +868,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 86.93
+    "usual": 86.74
   },
   {
     "category": "smarthome",
@@ -880,7 +880,7 @@
     "low": 54.46,
     "low_days": 365,
     "price": 54.46,
-    "usual": 90.35
+    "usual": 90.07
   },
   {
     "category": "smarthome",
@@ -940,7 +940,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.91
+    "usual": 76.72
   },
   {
     "category": "smarthome",
@@ -964,7 +964,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 72.1
+    "usual": 71.91
   },
   {
     "category": "smarthome",
@@ -1002,7 +1002,7 @@
     "low": 164.0,
     "low_days": 365,
     "price": 164.0,
-    "usual": 238.54
+    "usual": 238.04
   },
   {
     "category": "smarthome",
@@ -1026,7 +1026,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 165.7
+    "usual": 165.3
   },
   {
     "category": "smarthome",
@@ -1099,7 +1099,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 138.42
+    "usual": 138.09
   },
   {
     "category": "smarthome",
@@ -1513,7 +1513,7 @@
     "low": 33.56,
     "low_days": 365,
     "price": 43.03,
-    "usual": 100.95,
+    "usual": 100.6,
     "other_seller": true
   },
   {
@@ -1640,7 +1640,7 @@
     "low": 80.2,
     "low_days": 365,
     "price": 82.68,
-    "usual": 118.13
+    "usual": 117.93
   },
   {
     "category": "pcparts",
@@ -1886,7 +1886,7 @@
     "low": 272.79,
     "low_days": 365,
     "price": 272.79,
-    "usual": 410.0,
+    "usual": 409.51,
     "other_seller": true
   },
   {
@@ -2098,7 +2098,7 @@
     "low": 59.0,
     "low_days": 365,
     "price": 59.0,
-    "usual": 91.51
+    "usual": 91.39
   },
   {
     "category": "garden",
@@ -2220,7 +2220,7 @@
     "low": 69.0,
     "low_days": 365,
     "price": 69.0,
-    "usual": 121.16,
+    "usual": 120.9,
     "other_seller": true
   },
   {
@@ -2385,7 +2385,7 @@
     "low": 75.99,
     "low_days": 365,
     "price": 77.49,
-    "usual": 147.89
+    "usual": 147.59
   },
   {
     "category": "sports",
@@ -2409,7 +2409,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 943.62,
+    "usual": 942.02,
     "other_seller": true
   },
   {
@@ -2718,7 +2718,7 @@
     "low": 236.9,
     "low_days": 365,
     "price": 236.9,
-    "usual": 380.39,
+    "usual": 379.69,
     "other_seller": true,
     "best": true
   },
@@ -4076,7 +4076,7 @@
     "low": 58.57,
     "low_days": 365,
     "price": 60.73,
-    "usual": 107.95
+    "usual": 107.8
   },
   {
     "category": "designer",
@@ -4088,7 +4088,7 @@
     "low": 78.96,
     "low_days": 365,
     "price": 78.96,
-    "usual": 157.15
+    "usual": 156.72
   },
   {
     "category": "designer",
@@ -4112,7 +4112,7 @@
     "low": 156.0,
     "low_days": 365,
     "price": 156.0,
-    "usual": 278.62
+    "usual": 278.21
   },
   {
     "category": "designer",
@@ -4136,7 +4136,7 @@
     "low": 92.0,
     "low_days": 365,
     "price": 92.0,
-    "usual": 155.62,
+    "usual": 155.55,
     "other_seller": true
   },
   {
@@ -4149,7 +4149,7 @@
     "low": 72.19,
     "low_days": 365,
     "price": 72.19,
-    "usual": 121.71
+    "usual": 121.36
   },
   {
     "category": "designer",
@@ -4185,7 +4185,7 @@
     "low": 90.07,
     "low_days": 365,
     "price": 97.72,
-    "usual": 153.73
+    "usual": 153.46
   },
   {
     "category": "designer",
@@ -4197,7 +4197,7 @@
     "low": 104.89,
     "low_days": 365,
     "price": 117.67,
-    "usual": 181.93
+    "usual": 181.33
   },
   {
     "category": "designer",
@@ -4209,7 +4209,7 @@
     "low": 70.36,
     "low_days": 365,
     "price": 70.36,
-    "usual": 107.97
+    "usual": 107.81
   },
   {
     "category": "designer",
@@ -4221,7 +4221,7 @@
     "low": 144.99,
     "low_days": 365,
     "price": 158.94,
-    "usual": 240.35,
+    "usual": 240.07,
     "other_seller": true
   },
   {
@@ -4258,7 +4258,7 @@
     "low": 74.46,
     "low_days": 365,
     "price": 80.68,
-    "usual": 120.34
+    "usual": 120.02
   },
   {
     "category": "designer",
@@ -4270,7 +4270,7 @@
     "low": 87.0,
     "low_days": 365,
     "price": 87.0,
-    "usual": 127.44
+    "usual": 127.24
   },
   {
     "category": "designer",
@@ -4294,7 +4294,7 @@
     "low": 96.66,
     "low_days": 365,
     "price": 103.01,
-    "usual": 148.17
+    "usual": 148.09
   },
   {
     "category": "designer",
@@ -4318,7 +4318,7 @@
     "low": 159.78,
     "low_days": 365,
     "price": 163.03,
-    "usual": 233.09
+    "usual": 232.7
   },
   {
     "category": "designer",
@@ -4330,7 +4330,7 @@
     "low": 224.0,
     "low_days": 365,
     "price": 224.0,
-    "usual": 443.03,
+    "usual": 442.18,
     "other_seller": true
   },
   {
@@ -4356,7 +4356,7 @@
     "low": 105.0,
     "low_days": 365,
     "price": 105.0,
-    "usual": 198.1
+    "usual": 197.62
   },
   {
     "category": "designer",
@@ -4379,8 +4379,8 @@
     "checked": "2026-12-27",
     "low": 156.99,
     "low_days": 365,
-    "price": 156.99,
-    "usual": 288.64
+    "price": 226.99,
+    "usual": 288.06
   },
   {
     "category": "beauty",
@@ -4919,10 +4919,10 @@
     "url": "https://www.amazon.es/dp/B098P52S8V",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 299.99,
-    "usual": 489.48,
     "low": 299.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 299.99,
+    "usual": 489.48
   },
   {
     "category": "beauty",
@@ -4931,11 +4931,11 @@
     "url": "https://www.amazon.es/dp/B0C816DFF9",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 102.35,
+    "low_days": 365,
     "price": 119.5,
     "usual": 192.72,
-    "other_seller": true,
-    "low": 102.35,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4944,11 +4944,11 @@
     "url": "https://www.amazon.es/dp/B0FFB9J9PD",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 94.52,
+    "low_days": 365,
     "price": 94.9,
     "usual": 152.3,
-    "other_seller": true,
-    "low": 94.52,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4957,10 +4957,10 @@
     "url": "https://www.amazon.es/dp/B07H7QZVSP",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 99.99,
-    "usual": 158.68,
     "low": 99.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 99.99,
+    "usual": 158.68
   },
   {
     "category": "beauty",
@@ -4969,11 +4969,11 @@
     "url": "https://www.amazon.es/dp/B0D7HSNB9K",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 84.46,
+    "low_days": 365,
     "price": 84.46,
     "usual": 130.83,
-    "other_seller": true,
-    "low": 84.46,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4982,10 +4982,10 @@
     "url": "https://www.amazon.es/dp/B085F965LX",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 36.3,
-    "usual": 56.01,
     "low": 36.3,
-    "low_days": 365
+    "low_days": 365,
+    "price": 36.3,
+    "usual": 56.01
   },
   {
     "category": "beauty",
@@ -4994,10 +4994,10 @@
     "url": "https://www.amazon.es/dp/B09NYD73N4",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 32.99,
-    "usual": 50.7,
     "low": 32.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 32.99,
+    "usual": 50.7
   },
   {
     "category": "beauty",
@@ -5006,11 +5006,11 @@
     "url": "https://www.amazon.es/dp/B0CLM26B1W",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 104.4,
+    "low_days": 365,
     "price": 104.4,
     "usual": 158.73,
-    "other_seller": true,
-    "low": 104.4,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -5019,11 +5019,11 @@
     "url": "https://www.amazon.es/dp/B094Y8JBY4",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 132.9,
+    "low_days": 365,
     "price": 132.9,
     "usual": 199.68,
-    "other_seller": true,
-    "low": 132.9,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -5032,10 +5032,10 @@
     "url": "https://www.amazon.es/dp/B0F6YG5P11",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 74.99,
-    "usual": 112.6,
     "low": 74.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 74.99,
+    "usual": 112.6
   },
   {
     "category": "beauty",
@@ -5044,10 +5044,10 @@
     "url": "https://www.amazon.es/dp/B0FQBZ56R8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 69.99,
-    "usual": 104.71,
     "low": 69.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.99,
+    "usual": 104.71
   },
   {
     "category": "beauty",
@@ -5056,10 +5056,10 @@
     "url": "https://www.amazon.es/dp/B0F9X7H8W6",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 59.98,
-    "usual": 89.72,
     "low": 59.98,
-    "low_days": 365
+    "low_days": 365,
+    "price": 59.98,
+    "usual": 89.72
   },
   {
     "category": "beauty",
@@ -5068,10 +5068,10 @@
     "url": "https://www.amazon.es/dp/B014QY4056",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 39.99,
-    "usual": 59.72,
     "low": 39.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 39.99,
+    "usual": 59.72
   },
   {
     "category": "beauty",
@@ -5080,11 +5080,11 @@
     "url": "https://www.amazon.es/dp/B0CLLXG82Y",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 190.8,
+    "low_days": 365,
     "price": 190.8,
     "usual": 284.93,
-    "other_seller": true,
-    "low": 190.8,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -5093,10 +5093,10 @@
     "url": "https://www.amazon.es/dp/B0D6YPK36H",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 49.9,
-    "usual": 73.51,
     "low": 44.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 49.9,
+    "usual": 73.51
   },
   {
     "category": "beauty",
@@ -5105,10 +5105,10 @@
     "url": "https://www.amazon.es/dp/B0H2F4JCGF",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 399.99,
-    "usual": 589.22,
     "low": 399.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 399.99,
+    "usual": 589.22
   },
   {
     "category": "beauty",
@@ -5117,10 +5117,10 @@
     "url": "https://www.amazon.es/dp/B0FJM42WGY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 69.99,
-    "usual": 101.76,
     "low": 69.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.99,
+    "usual": 101.76
   },
   {
     "category": "beauty",
@@ -5129,10 +5129,10 @@
     "url": "https://www.amazon.es/dp/B0G16Q26WY",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 34.9,
-    "usual": 50.59,
     "low": 34.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 34.9,
+    "usual": 50.59
   },
   {
     "category": "perfumes",
@@ -5141,10 +5141,10 @@
     "url": "https://www.amazon.fr/dp/B0FZTZR1Z8",
     "deal": true,
     "checked": "2026-12-27",
-    "price": 47.88,
-    "usual": 71.06,
     "low": 47.88,
-    "low_days": 365
+    "low_days": 365,
+    "price": 47.88,
+    "usual": 71.06
   },
   {
     "category": "perfumes",
@@ -5153,10 +5153,158 @@
     "url": "https://www.amazon.fr/dp/B002XQ1YOA",
     "deal": true,
     "checked": "2026-12-27",
+    "low": 38.52,
+    "low_days": 365,
     "price": 38.52,
     "usual": 56.64,
+    "other_seller": true
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors Jet Wallet Set Black Leather 12 x 8 x 2.5 cm",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08T65VNDS",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 79.0,
+    "usual": 126.02,
     "other_seller": true,
-    "low": 38.52,
+    "low": 79.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Lacoste Orologio Analogico al Quarzo da Donna Collezione VICTORIA con Cinturino",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B00ENWRPUY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 80.88,
+    "usual": 126.64,
+    "low": 80.22,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Stetson Madison Coppola Pelle Berretto Vintage Uomo Estate Inverno",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B071LLZJZL",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 83.59,
+    "usual": 127.56,
+    "other_seller": true,
+    "low": 83.59,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "KARL LAGERFELD Borsa a tracolla porta-telefono Maybelle da donna",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DWYBQSYT",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 98.17,
+    "usual": 149.68,
+    "other_seller": true,
+    "low": 88.25,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Orologio Tommy Hilfiger Abby da donna con movimento al quarzo a tre lancette e",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0H8SGQ5TY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 111.74,
+    "usual": 169.73,
+    "low": 111.74,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Tommy Hilfiger Orologio Con Movimento Al Quarzo A Due Lancette di Colore Dorato",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0G58VBJCL",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 105.12,
+    "usual": 157.75,
+    "low": 105.12,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "MARC JACOBS THE SMALL TOTE Borsa tote",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09ZDL5PW6",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 284.71,
+    "usual": 425.89,
+    "low": 284.71,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "DSQUARED2 D2 0089/S, Occhiali 2M2, 52",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BXLGMB5S",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 88.0,
+    "usual": 129.49,
+    "other_seller": true,
+    "low": 88.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors Orologio Darci per donna",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B00944CXEY",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 111.76,
+    "usual": 164.3,
+    "low": 111.76,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Michael Kors Lexington MK7579",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GD58GLSH",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 130.0,
+    "usual": 191.11,
+    "low": 130.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Lacoste Orologio Quarzo Multifunzione Analogico-Digitale da uomo Collezione",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DFX1JWB3",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 70.45,
+    "usual": 103.32,
+    "low": 67.84,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Emporio Armani Donna Orologio 26MM in acciaio inossidabile color argento",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GTBD6Y5S",
+    "deal": true,
+    "checked": "2026-12-27",
+    "price": 155.67,
+    "usual": 225.7,
+    "low": 155.67,
     "low_days": 365
   }
 ]

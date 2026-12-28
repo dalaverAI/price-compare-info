@@ -59,7 +59,7 @@
     "low": 371.03,
     "low_days": 365,
     "price": 371.13,
-    "usual": 759.96,
+    "usual": 758.18,
     "best": true
   },
   {
@@ -172,7 +172,7 @@
     "low": 333.03,
     "low_days": 365,
     "price": 389.05,
-    "usual": 486.02,
+    "usual": 485.53,
     "other_seller": true
   },
   {
@@ -325,7 +325,7 @@
     "low": 665.84,
     "low_days": 365,
     "price": 666.0,
-    "usual": 999.62
+    "usual": 998.62
   },
   {
     "category": "smarthome",
@@ -434,7 +434,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 155.66,
+    "usual": 155.2,
     "other_seller": true
   },
   {
@@ -592,7 +592,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 81.11
+    "usual": 81.09
   },
   {
     "category": "smarthome",
@@ -951,7 +951,7 @@
     "low": 109.0,
     "low_days": 365,
     "price": 109.0,
-    "usual": 163.55
+    "usual": 163.44
   },
   {
     "category": "smarthome",
@@ -1229,12 +1229,11 @@
     "name": "SANDISK Extreme PRO SD UHS-II V90 Karte mit 128 GB (Lesegeschwindigkeiten von",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GQZRGKPB",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 168.99,
     "low_days": 365,
-    "price": 192.99,
-    "usual": 275.32
+    "ended": "2026-12-28"
   },
   {
     "category": "networking",
@@ -1259,7 +1258,7 @@
     "low": 177.33,
     "low_days": 365,
     "price": 193.7,
-    "usual": 327.34
+    "usual": 326.6
   },
   {
     "category": "networking",
@@ -1308,7 +1307,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 190.99,
-    "usual": 328.75,
+    "usual": 327.97,
     "other_seller": true
   },
   {
@@ -1449,7 +1448,7 @@
     "low": 65.44,
     "low_days": 365,
     "price": 65.44,
-    "usual": 109.69
+    "usual": 109.59
   },
   {
     "category": "pcparts",
@@ -1563,7 +1562,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 125.99,
-    "usual": 245.58,
+    "usual": 243.66,
     "other_seller": true
   },
   {
@@ -1576,7 +1575,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 125.73
+    "usual": 125.42
   },
   {
     "category": "pcparts",
@@ -1613,7 +1612,7 @@
     "low": 177.17,
     "low_days": 365,
     "price": 177.17,
-    "usual": 257.47
+    "usual": 256.77
   },
   {
     "category": "pcparts",
@@ -1625,8 +1624,8 @@
     "low": 138.9,
     "low_days": 365,
     "ended": "2026-12-28",
-    "price": 226.11,
-    "usual": 225.37,
+    "price": 316.14,
+    "usual": 225.3,
     "other_seller": true
   },
   {
@@ -1658,11 +1657,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CMCTG7MT",
     "deal": true,
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "low": 248.96,
     "low_days": 365,
     "price": 251.94,
-    "usual": 465.96
+    "usual": 464.38
   },
   {
     "category": "pcparts",
@@ -1785,7 +1784,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 223.78
+    "usual": 223.38
   },
   {
     "category": "music",
@@ -1823,7 +1822,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 222.74
+    "usual": 222.71
   },
   {
     "category": "music",
@@ -2371,7 +2370,7 @@
     "low": 39.95,
     "low_days": 365,
     "price": 39.95,
-    "usual": 90.77
+    "usual": 90.51
   },
   {
     "category": "sports",
@@ -2395,7 +2394,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 208.86
+    "usual": 208.36
   },
   {
     "category": "sports",
@@ -2421,7 +2420,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 82.55,
-    "usual": 87.26,
+    "usual": 87.2,
     "other_seller": true
   },
   {
@@ -2568,7 +2567,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 200.92,
+    "usual": 200.65,
     "other_seller": true
   },
   {
@@ -2656,7 +2655,7 @@
     "low": 148.34,
     "low_days": 365,
     "price": 161.69,
-    "usual": 255.55
+    "usual": 255.12
   },
   {
     "category": "whisky",
@@ -2758,7 +2757,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 171.11,
+    "usual": 170.54,
     "other_seller": true,
     "best": true
   },
@@ -2783,7 +2782,7 @@
     "low": 50.95,
     "low_days": 365,
     "price": 50.95,
-    "usual": 116.51
+    "usual": 116.17
   },
   {
     "category": "ski",
@@ -2894,7 +2893,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 127.82
+    "usual": 127.56
   },
   {
     "category": "luggage",
@@ -2906,7 +2905,7 @@
     "low": 51.24,
     "low_days": 365,
     "price": 51.24,
-    "usual": 81.49
+    "usual": 81.36
   },
   {
     "category": "luggage",
@@ -2942,7 +2941,7 @@
     "low": 41.46,
     "low_days": 365,
     "price": 41.46,
-    "usual": 84.27,
+    "usual": 83.95,
     "other_seller": true
   },
   {
@@ -2955,7 +2954,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 251.9
+    "usual": 251.16
   },
   {
     "category": "beauty",
@@ -2991,7 +2990,7 @@
     "low": 159.99,
     "low_days": 365,
     "price": 159.99,
-    "usual": 261.31
+    "usual": 261.01
   },
   {
     "category": "beauty",
@@ -3028,7 +3027,7 @@
     "low": 44.8,
     "low_days": 365,
     "price": 47.58,
-    "usual": 70.34,
+    "usual": 70.23,
     "other_seller": true
   },
   {
@@ -3041,20 +3040,21 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 189.4
+    "usual": 188.92
   },
   {
     "category": "beauty",
     "name": "Noir Allure Mascara #10 Noir 6g",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DV9RMBB6",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 37.5,
     "low_days": 365,
-    "price": 37.5,
-    "usual": 54.38,
-    "other_seller": true
+    "price": 54.89,
+    "usual": 54.33,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "beauty",
@@ -3078,7 +3078,7 @@
     "low": 74.08,
     "low_days": 365,
     "price": 90.0,
-    "usual": 135.95
+    "usual": 135.71
   },
   {
     "category": "beauty",
@@ -3102,7 +3102,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 65.84
+    "usual": 65.82
   },
   {
     "category": "beauty",
@@ -3114,7 +3114,7 @@
     "low": 61.99,
     "low_days": 365,
     "price": 62.0,
-    "usual": 101.61
+    "usual": 101.41
   },
   {
     "category": "beauty",
@@ -3275,7 +3275,7 @@
     "low": 219.0,
     "low_days": 365,
     "price": 219.0,
-    "usual": 337.91
+    "usual": 336.94
   },
   {
     "category": "sports",
@@ -3740,8 +3740,7 @@
     "low_days": 365,
     "price": 154.94,
     "usual": 347.92,
-    "other_seller": true,
-    "best": true
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -4336,10 +4335,10 @@
     "checked": "2026-12-28",
     "low": 45.0,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 89.0,
     "usual": 67.1,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4363,7 +4362,7 @@
     "low": 129.97,
     "low_days": 365,
     "price": 129.97,
-    "usual": 192.16
+    "usual": 191.76
   },
   {
     "category": "beauty",
@@ -4411,7 +4410,7 @@
     "low": 276.29,
     "low_days": 365,
     "price": 276.48,
-    "usual": 402.86
+    "usual": 402.19
   },
   {
     "category": "beauty",
@@ -4497,7 +4496,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 112.09
+    "usual": 111.92
   },
   {
     "category": "beauty",
@@ -4619,7 +4618,7 @@
     "low": 3238.21,
     "low_days": 365,
     "price": 3238.21,
-    "usual": 5213.69
+    "usual": 5207.24
   },
   {
     "category": "tablets",
@@ -5136,12 +5135,11 @@
     "name": "LG 75MRGB86B9A TV 75 Zoll (190 cm) 4K Mini RGB evo AI TV (α8 Gen3 4K AI",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0HGGLTP4C",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 1099.0,
     "low_days": 365,
-    "price": 1148.0,
-    "usual": 1719.68,
+    "ended": "2026-12-28",
     "best": true
   },
   {
@@ -5862,8 +5860,8 @@
     "checked": "2026-12-28",
     "low": 67.16,
     "low_days": 365,
-    "price": 67.16,
-    "usual": 141.48,
+    "price": 67.2,
+    "usual": 141.01,
     "other_seller": true
   },
   {
@@ -5889,7 +5887,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 160.87,
+    "usual": 160.5,
     "other_seller": true
   },
   {
@@ -5951,7 +5949,7 @@
     "low": 203.81,
     "low_days": 365,
     "price": 209.54,
-    "usual": 330.14
+    "usual": 329.4
   },
   {
     "category": "luggage",
@@ -5963,7 +5961,7 @@
     "low": 33.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 82.07,
+    "usual": 81.96,
     "best": true
   },
   {
@@ -5976,7 +5974,7 @@
     "low": 56.04,
     "low_days": 365,
     "price": 60.76,
-    "usual": 95.39
+    "usual": 95.16
   },
   {
     "category": "beauty",
@@ -6000,7 +5998,7 @@
     "low": 140.87,
     "low_days": 365,
     "price": 140.87,
-    "usual": 219.9
+    "usual": 219.55
   },
   {
     "category": "designer",
@@ -6012,7 +6010,7 @@
     "low": 77.65,
     "low_days": 365,
     "price": 77.65,
-    "usual": 138.41,
+    "usual": 138.11,
     "other_seller": true
   },
   {
@@ -6088,7 +6086,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 104.67
+    "usual": 104.42
   },
   {
     "category": "designer",
@@ -6100,7 +6098,7 @@
     "low": 214.53,
     "low_days": 365,
     "price": 215.1,
-    "usual": 319.98,
+    "usual": 319.51,
     "other_seller": true
   },
   {
@@ -6520,10 +6518,10 @@
     "url": "https://www.amazon.es/dp/B0G5ZSG9LT",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 50.0,
-    "usual": 84.2,
     "low": 50.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 50.0,
+    "usual": 84.2
   },
   {
     "category": "ski",
@@ -6532,10 +6530,10 @@
     "url": "https://www.amazon.es/dp/B0D5C1MXVL",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 77.5,
-    "usual": 129.93,
     "low": 77.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 77.5,
+    "usual": 129.93
   },
   {
     "category": "ski",
@@ -6544,10 +6542,10 @@
     "url": "https://www.amazon.es/dp/B07B6TDXHZ",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 105.49,
-    "usual": 171.88,
     "low": 103.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 105.49,
+    "usual": 171.88
   },
   {
     "category": "ski",
@@ -6556,10 +6554,10 @@
     "url": "https://www.amazon.es/dp/B0D9BMZKW9",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 204.82,
-    "usual": 333.07,
     "low": 204.82,
-    "low_days": 365
+    "low_days": 365,
+    "price": 204.82,
+    "usual": 333.07
   },
   {
     "category": "ski",
@@ -6568,10 +6566,10 @@
     "url": "https://www.amazon.es/dp/B0CYZXMP8F",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 111.82,
-    "usual": 179.53,
     "low": 111.82,
-    "low_days": 365
+    "low_days": 365,
+    "price": 111.82,
+    "usual": 179.53
   },
   {
     "category": "ski",
@@ -6580,10 +6578,10 @@
     "url": "https://www.amazon.es/dp/B0GJT7B884",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 86.5,
-    "usual": 132.71,
     "low": 86.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 86.5,
+    "usual": 132.71
   },
   {
     "category": "ski",
@@ -6592,10 +6590,10 @@
     "url": "https://www.amazon.es/dp/B07C8T15HB",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 108.0,
-    "usual": 164.63,
     "low": 108.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 108.0,
+    "usual": 164.63
   },
   {
     "category": "ski",
@@ -6604,10 +6602,10 @@
     "url": "https://www.amazon.es/dp/B0GXKV12T9",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 62.99,
-    "usual": 95.7,
     "low": 62.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 62.99,
+    "usual": 95.7
   },
   {
     "category": "ski",
@@ -6616,10 +6614,10 @@
     "url": "https://www.amazon.es/dp/B0F7K7QFQN",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 97.22,
-    "usual": 146.97,
     "low": 97.22,
-    "low_days": 365
+    "low_days": 365,
+    "price": 97.22,
+    "usual": 146.97
   },
   {
     "category": "ski",
@@ -6628,9 +6626,73 @@
     "url": "https://www.amazon.es/dp/B09KNB7NWT",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 106.88,
-    "usual": 157.98,
     "low": 106.88,
+    "low_days": 365,
+    "price": 106.88,
+    "usual": 157.98
+  },
+  {
+    "category": "luggage",
+    "name": "Osprey Daylite Reise-Duffel mit Rollen, 115L, Black",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CN1GGZGC",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 126.91,
+    "usual": 209.89,
+    "low": 123.4,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Kipling Darcey Up L 88L Großer Reisekoffer mit Rollen",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GH9KQC5Y",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 81.39,
+    "usual": 127.36,
+    "low": 81.39,
+    "low_days": 365
+  },
+  {
+    "category": "beauty",
+    "name": "Dior Mini-Parfüm, Damenparfüm, Reisegröße, Splash Dabber (klein), 5 ml",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DBRG1NJM",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 35.98,
+    "usual": 65.6,
+    "other_seller": true,
+    "low": 35.98,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "BOSS Occhiali da Sole Hugo 1506/S Black 52/20/145 Uomo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0BVKGDX4F",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 92.0,
+    "usual": 212.68,
+    "other_seller": true,
+    "low": 92.0,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "ski",
+    "name": "Bollé - Combo B-Fun JR Rocket, Skihelme, Leichter & sicherer Helm, Kinder",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0CKLH3JZ1",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 50.9,
+    "usual": 74.76,
+    "other_seller": true,
+    "low": 50.4,
     "low_days": 365
   }
 ]

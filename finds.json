@@ -85,9 +85,8 @@
     "checked": "2026-12-28",
     "low": 190.54,
     "low_days": 365,
-    "price": 192.76,
-    "usual": 320.35,
-    "best": true
+    "price": 214.24,
+    "usual": 319.7
   },
   {
     "category": "home",
@@ -247,7 +246,7 @@
     "low": 888.0,
     "low_days": 365,
     "price": 888.0,
-    "usual": 1300.23
+    "usual": 1294.47
   },
   {
     "category": "garden",
@@ -259,7 +258,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1041.0,
+    "usual": 1038.04,
     "other_seller": true
   },
   {
@@ -375,7 +374,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 118.07
+    "usual": 118.02
   },
   {
     "category": "smarthome",
@@ -564,12 +563,11 @@
     "name": "Blink Videocamera con faretto cablata Arc 2K+ con 2 Mini 2K+ e supporto",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GSH67WFW",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 59.99,
     "low_days": 365,
-    "price": 59.99,
-    "usual": 123.08
+    "ended": "2026-12-28"
   },
   {
     "category": "smarthome",
@@ -616,8 +614,8 @@
     "checked": "2026-12-28",
     "low": 80.24,
     "low_days": 365,
-    "price": 80.24,
-    "usual": 139.09
+    "price": 114.73,
+    "usual": 138.86
   },
   {
     "category": "smarthome",
@@ -737,7 +735,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 91.7
+    "usual": 91.66
   },
   {
     "category": "smarthome",
@@ -761,7 +759,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 85.65
+    "usual": 85.66
   },
   {
     "category": "smarthome",
@@ -1183,10 +1181,10 @@
     "checked": "2026-12-28",
     "low": 95.98,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 148.38,
     "usual": 137.28,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -1212,7 +1210,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 63.09,
+    "usual": 62.85,
     "other_seller": true
   },
   {
@@ -1439,7 +1437,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 160.07
+    "usual": 159.37
   },
   {
     "category": "pcparts",
@@ -1973,7 +1971,7 @@
     "low": 56.95,
     "low_days": 365,
     "price": 58.03,
-    "usual": 83.45
+    "usual": 83.31
   },
   {
     "category": "garden",
@@ -1998,7 +1996,7 @@
     "low": 80.04,
     "low_days": 365,
     "price": 80.04,
-    "usual": 128.75
+    "usual": 128.45
   },
   {
     "category": "garden",
@@ -2059,22 +2057,21 @@
     "checked": "2026-12-28",
     "low": 154.79,
     "low_days": 365,
-    "ended": "2026-12-27",
-    "price": 322.92,
-    "usual": 250.93,
-    "other_seller": true
+    "ended": "2026-12-27"
   },
   {
     "category": "garden",
     "name": "Keter Baule Samoa Coffre d'extérieur 116,4 x 44,7 x 57 cm en résine anthracite",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B093H37MGR",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 57.86,
     "low_days": 365,
-    "price": 57.86,
-    "usual": 94.57
+    "price": 149.06,
+    "usual": 94.54,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "garden",
@@ -2122,7 +2119,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 104.0
+    "usual": 103.8
   },
   {
     "category": "garden",
@@ -2134,7 +2131,7 @@
     "low": 58.98,
     "low_days": 365,
     "price": 58.98,
-    "usual": 84.11,
+    "usual": 84.01,
     "other_seller": true
   },
   {
@@ -2248,7 +2245,7 @@
     "low": 106.37,
     "low_days": 365,
     "price": 108.45,
-    "usual": 185.31
+    "usual": 184.9
   },
   {
     "category": "sports",
@@ -2673,7 +2670,7 @@
     "low": 37.42,
     "low_days": 365,
     "price": 37.42,
-    "usual": 56.52
+    "usual": 56.32
   },
   {
     "category": "whisky",
@@ -3259,7 +3256,7 @@
     "low": 175.95,
     "low_days": 365,
     "price": 191.95,
-    "usual": 308.8
+    "usual": 307.94
   },
   {
     "category": "sports",
@@ -3430,7 +3427,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 50.65
+    "usual": 50.54
   },
   {
     "category": "beauty",
@@ -3442,7 +3439,7 @@
     "low": 159.93,
     "low_days": 365,
     "price": 159.93,
-    "usual": 251.6
+    "usual": 251.04
   },
   {
     "category": "beauty",
@@ -3454,7 +3451,7 @@
     "low": 92.15,
     "low_days": 365,
     "price": 102.39,
-    "usual": 161.47
+    "usual": 161.37
   },
   {
     "category": "beauty",
@@ -3515,7 +3512,7 @@
     "low": 70.12,
     "low_days": 365,
     "price": 70.12,
-    "usual": 104.05
+    "usual": 103.76
   },
   {
     "category": "beauty",
@@ -3539,7 +3536,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.42
+    "usual": 59.38
   },
   {
     "category": "beauty",
@@ -3551,7 +3548,7 @@
     "low": 101.6,
     "low_days": 365,
     "price": 101.6,
-    "usual": 158.21
+    "usual": 157.91
   },
   {
     "category": "beauty",
@@ -3599,7 +3596,7 @@
     "low": 349.98,
     "low_days": 365,
     "price": 349.98,
-    "usual": 506.29
+    "usual": 505.42
   },
   {
     "category": "beauty",
@@ -3611,7 +3608,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 86.15,
+    "usual": 86.0,
     "other_seller": true
   },
   {
@@ -3636,7 +3633,7 @@
     "low": 34.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 49.97
+    "usual": 49.95
   },
   {
     "category": "beauty",
@@ -3648,7 +3645,7 @@
     "low": 27.09,
     "low_days": 365,
     "price": 36.69,
-    "usual": 52.2
+    "usual": 52.1
   },
   {
     "category": "perfumes",
@@ -3685,7 +3682,7 @@
     "low": 91.62,
     "low_days": 365,
     "price": 91.62,
-    "usual": 137.84,
+    "usual": 137.6,
     "other_seller": true
   },
   {
@@ -3736,7 +3733,7 @@
     "low": 47.63,
     "low_days": 365,
     "price": 51.08,
-    "usual": 74.34
+    "usual": 74.25
   },
   {
     "category": "designer",
@@ -3797,7 +3794,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 309.02
+    "usual": 308.53
   },
   {
     "category": "luggage",
@@ -3847,7 +3844,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 136.19
+    "usual": 135.61
   },
   {
     "category": "luggage",
@@ -3859,7 +3856,7 @@
     "low": 64.98,
     "low_days": 365,
     "price": 64.98,
-    "usual": 110.71,
+    "usual": 110.52,
     "other_seller": true
   },
   {
@@ -3884,7 +3881,7 @@
     "low": 78.22,
     "low_days": 365,
     "price": 79.0,
-    "usual": 127.6
+    "usual": 127.33
   },
   {
     "category": "luggage",
@@ -3896,7 +3893,7 @@
     "low": 89.95,
     "low_days": 365,
     "price": 95.94,
-    "usual": 151.4
+    "usual": 150.93
   },
   {
     "category": "luggage",
@@ -3993,7 +3990,7 @@
     "low": 315.03,
     "low_days": 365,
     "price": 315.03,
-    "usual": 536.41,
+    "usual": 535.48,
     "other_seller": true
   },
   {
@@ -4704,7 +4701,7 @@
     "low": 159.95,
     "low_days": 365,
     "price": 159.95,
-    "usual": 230.04,
+    "usual": 229.49,
     "other_seller": true
   },
   {
@@ -4767,7 +4764,7 @@
     "low": 116.0,
     "low_days": 365,
     "price": 116.0,
-    "usual": 195.71
+    "usual": 195.31
   },
   {
     "category": "designer",
@@ -5013,7 +5010,7 @@
     "low": 34.9,
     "low_days": 365,
     "price": 34.9,
-    "usual": 50.44
+    "usual": 50.36
   },
   {
     "category": "perfumes",
@@ -5224,7 +5221,7 @@
     "low": 261.0,
     "low_days": 365,
     "price": 261.0,
-    "usual": 383.23
+    "usual": 382.59
   },
   {
     "category": "kids",
@@ -5310,7 +5307,7 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 77.72
+    "usual": 77.5
   },
   {
     "category": "perfumes",
@@ -5321,10 +5318,10 @@
     "checked": "2026-12-28",
     "low": 69.58,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 127.92,
     "usual": 105.35,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "perfumes",
@@ -5375,8 +5372,8 @@
     "checked": "2026-12-28",
     "low": 65.2,
     "low_days": 365,
-    "price": 67.51,
-    "usual": 138.31
+    "price": 70.44,
+    "usual": 138.27
   },
   {
     "category": "designer",
@@ -5427,7 +5424,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 145.57,
-    "usual": 169.42
+    "usual": 169.24
   },
   {
     "category": "ski",
@@ -5463,7 +5460,7 @@
     "low": 82.9,
     "low_days": 365,
     "price": 82.9,
-    "usual": 126.47,
+    "usual": 126.15,
     "other_seller": true
   },
   {
@@ -5524,8 +5521,8 @@
     "checked": "2026-12-28",
     "low": 49.7,
     "low_days": 365,
-    "price": 49.7,
-    "usual": 75.06
+    "price": 58.5,
+    "usual": 74.95
   },
   {
     "category": "ski",
@@ -5548,8 +5545,8 @@
     "checked": "2026-12-28",
     "low": 102.23,
     "low_days": 365,
-    "price": 102.23,
-    "usual": 146.95
+    "price": 118.9,
+    "usual": 146.68
   },
   {
     "category": "ski",
@@ -5560,8 +5557,8 @@
     "checked": "2026-12-28",
     "low": 125.75,
     "low_days": 365,
-    "price": 125.75,
-    "usual": 180.45
+    "price": 125.76,
+    "usual": 180.31
   },
   {
     "category": "designer",
@@ -6360,7 +6357,8 @@
     "low": 99.0,
     "low_days": 365,
     "price": 99.0,
-    "usual": 157.01
+    "usual": 157.01,
+    "best": true
   },
   {
     "category": "kids",
@@ -6821,10 +6819,10 @@
     "url": "https://www.amazon.es/dp/B0DJQ2YK29",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 1036.4,
-    "usual": 1740.37,
     "low": 1036.4,
-    "low_days": 365
+    "low_days": 365,
+    "price": 1036.4,
+    "usual": 1740.37
   },
   {
     "category": "cameras",
@@ -6833,10 +6831,10 @@
     "url": "https://www.amazon.de/dp/B0DJQ2YK29",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 859.0,
-    "usual": 1361.68,
     "low": 825.9,
-    "low_days": 365
+    "low_days": 365,
+    "price": 859.0,
+    "usual": 1361.68
   },
   {
     "category": "networking",
@@ -6845,10 +6843,24 @@
     "url": "https://www.amazon.fr/dp/B0DPW538R2",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 83.98,
+    "low_days": 365,
     "price": 90.99,
     "usual": 132.05,
+    "other_seller": true
+  },
+  {
+    "category": "music",
+    "name": "Behringer CU1A Modular Synthesizer Module",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0D2PBWC8H",
+    "usual_cap": 74.87,
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 34.0,
+    "usual": 74.87,
     "other_seller": true,
-    "low": 83.98,
+    "low": 34.0,
     "low_days": 365
   }
 ]

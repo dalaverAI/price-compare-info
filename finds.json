@@ -410,7 +410,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 91.16
+    "usual": 91.12
   },
   {
     "category": "smarthome",
@@ -508,7 +508,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 71.64
+    "usual": 71.63
   },
   {
     "category": "smarthome",
@@ -664,7 +664,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 92.84
+    "usual": 92.79
   },
   {
     "category": "smarthome",
@@ -1296,7 +1296,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 407.17
+    "usual": 406.25
   },
   {
     "category": "networking",
@@ -1334,7 +1334,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 76.04,
+    "usual": 75.91,
     "other_seller": true
   },
   {
@@ -1697,7 +1697,7 @@
     "low": 95.27,
     "low_days": 365,
     "price": 95.27,
-    "usual": 140.3
+    "usual": 139.94
   },
   {
     "category": "music",
@@ -1708,8 +1708,8 @@
     "checked": "2026-12-28",
     "low": 104.99,
     "low_days": 365,
-    "price": 110.54,
-    "usual": 159.26
+    "price": 112.17,
+    "usual": 159.04
   },
   {
     "category": "music",
@@ -1872,7 +1872,7 @@
     "low": 172.0,
     "low_days": 365,
     "price": 189.0,
-    "usual": 288.23
+    "usual": 287.76
   },
   {
     "category": "music",
@@ -2033,7 +2033,7 @@
     "low": 53.05,
     "low_days": 365,
     "price": 53.05,
-    "usual": 82.2
+    "usual": 82.08
   },
   {
     "category": "garden",
@@ -2068,10 +2068,10 @@
     "checked": "2026-12-28",
     "low": 57.86,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 149.06,
     "usual": 94.54,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -2156,7 +2156,7 @@
     "low": 47.3,
     "low_days": 365,
     "price": 47.3,
-    "usual": 87.82
+    "usual": 87.67
   },
   {
     "category": "garden",
@@ -2733,7 +2733,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 86.99,
+    "usual": 86.66,
     "other_seller": true,
     "best": true
   },
@@ -3488,7 +3488,7 @@
     "low": 34.9,
     "low_days": 365,
     "price": 34.9,
-    "usual": 53.29
+    "usual": 53.2
   },
   {
     "category": "beauty",
@@ -3524,7 +3524,7 @@
     "low": 75.08,
     "low_days": 365,
     "price": 75.08,
-    "usual": 111.19
+    "usual": 110.97
   },
   {
     "category": "beauty",
@@ -3584,7 +3584,7 @@
     "low": 223.44,
     "low_days": 365,
     "price": 239.99,
-    "usual": 347.03
+    "usual": 345.74
   },
   {
     "category": "beauty",
@@ -3720,7 +3720,7 @@
     "low": 95.56,
     "low_days": 365,
     "price": 96.87,
-    "usual": 141.98,
+    "usual": 141.78,
     "other_seller": true
   },
   {
@@ -3758,7 +3758,7 @@
     "low": 141.99,
     "low_days": 365,
     "price": 170.99,
-    "usual": 276.61
+    "usual": 275.78
   },
   {
     "category": "sports",
@@ -3819,7 +3819,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 171.39,
-    "usual": 151.01,
+    "usual": 151.26,
     "other_seller": true
   },
   {
@@ -3832,7 +3832,7 @@
     "low": 97.95,
     "low_days": 365,
     "price": 97.95,
-    "usual": 152.14
+    "usual": 151.91
   },
   {
     "category": "luggage",
@@ -3905,7 +3905,7 @@
     "low": 47.35,
     "low_days": 365,
     "price": 51.6,
-    "usual": 80.98
+    "usual": 80.88
   },
   {
     "category": "luggage",
@@ -3929,7 +3929,7 @@
     "low": 72.2,
     "low_days": 365,
     "price": 77.0,
-    "usual": 110.49
+    "usual": 110.36
   },
   {
     "category": "beauty",
@@ -3954,7 +3954,7 @@
     "low": 29.9,
     "low_days": 365,
     "price": 31.7,
-    "usual": 60.56
+    "usual": 60.41
   },
   {
     "category": "beauty",
@@ -4003,7 +4003,7 @@
     "low": 63.34,
     "low_days": 365,
     "price": 63.34,
-    "usual": 102.35
+    "usual": 102.11
   },
   {
     "category": "beauty",
@@ -4015,7 +4015,7 @@
     "low": 99.95,
     "low_days": 365,
     "price": 99.95,
-    "usual": 160.45,
+    "usual": 159.86,
     "other_seller": true
   },
   {
@@ -4040,7 +4040,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 89.0,
-    "usual": 172.5
+    "usual": 172.12
   },
   {
     "category": "home",
@@ -4172,7 +4172,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 135.44
+    "usual": 135.25
   },
   {
     "category": "designer",
@@ -4714,7 +4714,7 @@
     "low": 207.99,
     "low_days": 365,
     "price": 217.0,
-    "usual": 395.27,
+    "usual": 395.18,
     "other_seller": true
   },
   {
@@ -4738,8 +4738,8 @@
     "checked": "2026-12-28",
     "low": 135.32,
     "low_days": 365,
-    "price": 136.52,
-    "usual": 240.95
+    "price": 136.77,
+    "usual": 240.5
   },
   {
     "category": "designer",
@@ -4776,7 +4776,7 @@
     "low": 68.77,
     "low_days": 365,
     "price": 68.77,
-    "usual": 128.81
+    "usual": 128.64
   },
   {
     "category": "designer",
@@ -4788,7 +4788,7 @@
     "low": 64.86,
     "low_days": 365,
     "price": 65.35,
-    "usual": 106.71
+    "usual": 106.44
   },
   {
     "category": "beauty",
@@ -4838,7 +4838,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 158.22
+    "usual": 158.0
   },
   {
     "category": "beauty",
@@ -4850,7 +4850,7 @@
     "low": 84.46,
     "low_days": 365,
     "price": 84.46,
-    "usual": 130.4,
+    "usual": 130.19,
     "other_seller": true
   },
   {
@@ -4913,7 +4913,7 @@
     "low": 74.99,
     "low_days": 365,
     "price": 74.99,
-    "usual": 112.15
+    "usual": 111.94
   },
   {
     "category": "beauty",
@@ -4949,7 +4949,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.68
+    "usual": 59.65
   },
   {
     "category": "beauty",
@@ -5346,7 +5346,7 @@
     "low": 45.03,
     "low_days": 365,
     "price": 50.34,
-    "usual": 72.87,
+    "usual": 72.69,
     "other_seller": true
   },
   {
@@ -5385,7 +5385,7 @@
     "low": 49.42,
     "low_days": 365,
     "price": 56.21,
-    "usual": 103.16,
+    "usual": 102.84,
     "other_seller": true
   },
   {
@@ -5398,7 +5398,7 @@
     "low": 71.48,
     "low_days": 365,
     "price": 71.48,
-    "usual": 107.44
+    "usual": 107.25
   },
   {
     "category": "designer",
@@ -5411,7 +5411,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 129.3,
-    "usual": 150.53
+    "usual": 150.41
   },
   {
     "category": "designer",
@@ -5445,10 +5445,10 @@
     "url": "https://www.amazon.de/dp/B0DM2H793P",
     "deal": true,
     "checked": "2026-12-28",
-    "low": 172.15,
+    "low": 165.99,
     "low_days": 365,
-    "price": 175.99,
-    "usual": 288.02
+    "price": 165.99,
+    "usual": 287.58
   },
   {
     "category": "ski",
@@ -5497,8 +5497,8 @@
     "checked": "2026-12-28",
     "low": 78.17,
     "low_days": 365,
-    "price": 89.04,
-    "usual": 142.17
+    "price": 83.24,
+    "usual": 141.82
   },
   {
     "category": "ski",
@@ -5509,8 +5509,8 @@
     "checked": "2026-12-28",
     "low": 90.61,
     "low_days": 365,
-    "price": 90.61,
-    "usual": 141.45
+    "price": 105.5,
+    "usual": 141.18
   },
   {
     "category": "ski",
@@ -5534,7 +5534,7 @@
     "low": 85.6,
     "low_days": 365,
     "price": 85.6,
-    "usual": 123.36
+    "usual": 123.17
   },
   {
     "category": "ski",
@@ -5672,7 +5672,7 @@
     "low": 106.15,
     "low_days": 365,
     "price": 106.15,
-    "usual": 153.46
+    "usual": 153.05
   },
   {
     "category": "designer",
@@ -5697,7 +5697,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 129.95,
-    "usual": 132.9
+    "usual": 132.89
   },
   {
     "category": "kitchen",
@@ -6857,10 +6857,158 @@
     "usual_cap": 74.87,
     "deal": true,
     "checked": "2026-12-28",
+    "low": 34.0,
+    "low_days": 365,
     "price": 34.0,
     "usual": 74.87,
+    "other_seller": true
+  },
+  {
+    "category": "wine",
+    "name": "Delas Hermitage Cru Les Bessards Syrah Rhone Wein (1 x 0.75 l)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B017KOTI92",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 96.24,
+    "usual": 163.11,
+    "low": 96.24,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "wine",
+    "name": "Von Othegraven Altenberg Riesling Trocken 2014-750 ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07DSFJPPQ",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 25.65,
+    "usual": 43.13,
+    "low": 25.65,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "BIBI GRAETZ Vino Rosso Sangiovese 14% alcool, 750 ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07GWZFFDN",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 123.69,
+    "usual": 204.55,
+    "low": 122.51,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Ogier Clos De L'oratoire Des Papes Blanc 2024-750 Ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07FFY5TW6",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 21.95,
+    "usual": 35.49,
+    "low": 21.95,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "M. Chapoutier, Quatuor, 750ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CDLD5Q4S",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 42.36,
+    "usual": 66.31,
+    "low": 41.88,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Guardavalle Bianco Vescovado 2024 BIOLOGICO Santa Venere",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CM2G4VX9",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 20.97,
+    "usual": 32.92,
     "other_seller": true,
-    "low": 34.0,
+    "low": 18.99,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Badia a Coltibuono, Sangioveto di Toscana BIO",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CDLC4NKJ",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 21.22,
+    "usual": 33.12,
+    "low": 21.22,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "MARCHESI ANTINORI Tignanello 2018 Magnum",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09929Q7PL",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 405.98,
+    "usual": 631.62,
+    "other_seller": true,
+    "low": 405.98,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Tenuta Fertuna - Celeo",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FRSWJJ19",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 23.16,
+    "usual": 34.02,
+    "low": 22.16,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Trenel - Pouilly-Vinzelles \"Les Quarts\" AOP 100% Chardonnay - Lt. 0,75",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B08TY3K3XB",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 22.68,
+    "usual": 32.93,
+    "low": 22.68,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Ferrari F.lli Lunelli Spa Trento DOC brut MISSONI Green LIMITED EDITION 75 CL",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D96R9K2S",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 37.97,
+    "usual": 54.74,
+    "other_seller": true,
+    "low": 37.97,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Champagne Moet & Chandon Brut Imperial (1 x 0,75 L)",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B01DT59ON6",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 40.63,
+    "usual": 59.64,
+    "low": 40.63,
     "low_days": 365
   }
 ]

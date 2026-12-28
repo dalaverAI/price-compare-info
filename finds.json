@@ -85,8 +85,8 @@
     "checked": "2026-12-28",
     "low": 190.54,
     "low_days": 365,
-    "price": 249.0,
-    "usual": 320.86
+    "price": 192.76,
+    "usual": 320.35
   },
   {
     "category": "home",
@@ -123,7 +123,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 261.58,
+    "usual": 260.88,
     "other_seller": true,
     "best": true
   },
@@ -257,7 +257,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1043.96,
+    "usual": 1041.0,
     "other_seller": true
   },
   {
@@ -565,7 +565,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 123.58
+    "usual": 123.08
   },
   {
     "category": "smarthome",
@@ -613,7 +613,7 @@
     "low": 80.24,
     "low_days": 365,
     "price": 80.24,
-    "usual": 139.38
+    "usual": 139.09
   },
   {
     "category": "smarthome",
@@ -722,7 +722,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 85.81
+    "usual": 85.72
   },
   {
     "category": "smarthome",
@@ -746,7 +746,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.55
+    "usual": 112.39
   },
   {
     "category": "smarthome",
@@ -770,7 +770,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.71
+    "usual": 76.63
   },
   {
     "category": "smarthome",
@@ -926,7 +926,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 137.99
+    "usual": 137.84
   },
   {
     "category": "smarthome",
@@ -1109,7 +1109,7 @@
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
-    "usual": 137.84
+    "usual": 137.69
   },
   {
     "category": "smarthome",
@@ -1121,7 +1121,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 71.82
+    "usual": 71.74
   },
   {
     "category": "smarthome",
@@ -1972,7 +1972,7 @@
     "low": 56.95,
     "low_days": 365,
     "price": 58.03,
-    "usual": 83.57
+    "usual": 83.45
   },
   {
     "category": "garden",
@@ -1997,7 +1997,7 @@
     "low": 80.04,
     "low_days": 365,
     "price": 80.04,
-    "usual": 129.02
+    "usual": 128.75
   },
   {
     "category": "garden",
@@ -2009,7 +2009,7 @@
     "low": 91.44,
     "low_days": 365,
     "price": 94.71,
-    "usual": 151.91
+    "usual": 151.59
   },
   {
     "category": "garden",
@@ -2060,7 +2060,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 322.92,
-    "usual": 250.48,
+    "usual": 250.93,
     "other_seller": true
   },
   {
@@ -2121,7 +2121,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 104.2
+    "usual": 104.0
   },
   {
     "category": "garden",
@@ -2633,7 +2633,7 @@
     "low": 47.76,
     "low_days": 365,
     "price": 52.47,
-    "usual": 82.61
+    "usual": 82.45
   },
   {
     "category": "whisky",
@@ -2670,7 +2670,7 @@
     "low": 37.42,
     "low_days": 365,
     "price": 37.42,
-    "usual": 56.72
+    "usual": 56.52
   },
   {
     "category": "whisky",
@@ -2707,7 +2707,7 @@
     "low": 43.43,
     "low_days": 365,
     "price": 49.37,
-    "usual": 70.89
+    "usual": 70.78
   },
   {
     "category": "tools",
@@ -3181,7 +3181,7 @@
     "low": 285.84,
     "low_days": 365,
     "price": 285.84,
-    "usual": 446.97
+    "usual": 445.93
   },
   {
     "category": "sports",
@@ -3254,7 +3254,7 @@
     "low": 175.95,
     "low_days": 365,
     "price": 191.95,
-    "usual": 309.67
+    "usual": 308.8
   },
   {
     "category": "sports",
@@ -3425,7 +3425,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 50.75
+    "usual": 50.65
   },
   {
     "category": "beauty",
@@ -3437,7 +3437,7 @@
     "low": 159.93,
     "low_days": 365,
     "price": 159.93,
-    "usual": 252.15
+    "usual": 251.6
   },
   {
     "category": "beauty",
@@ -3449,7 +3449,7 @@
     "low": 92.15,
     "low_days": 365,
     "price": 102.39,
-    "usual": 161.58
+    "usual": 161.47
   },
   {
     "category": "beauty",
@@ -3461,7 +3461,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 73.76,
+    "usual": 73.58,
     "other_seller": true
   },
   {
@@ -3510,7 +3510,7 @@
     "low": 70.12,
     "low_days": 365,
     "price": 70.12,
-    "usual": 104.34
+    "usual": 104.05
   },
   {
     "category": "beauty",
@@ -3606,7 +3606,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 86.28,
+    "usual": 86.15,
     "other_seller": true
   },
   {
@@ -3631,7 +3631,7 @@
     "low": 34.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 50.0
+    "usual": 49.97
   },
   {
     "category": "beauty",
@@ -3643,7 +3643,7 @@
     "low": 27.09,
     "low_days": 365,
     "price": 36.69,
-    "usual": 52.3
+    "usual": 52.2
   },
   {
     "category": "perfumes",
@@ -3668,7 +3668,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 59.97,
-    "usual": 70.09
+    "usual": 69.97
   },
   {
     "category": "perfumes",
@@ -3680,7 +3680,7 @@
     "low": 91.62,
     "low_days": 365,
     "price": 91.62,
-    "usual": 138.05,
+    "usual": 137.84,
     "other_seller": true
   },
   {
@@ -3731,7 +3731,7 @@
     "low": 47.63,
     "low_days": 365,
     "price": 51.08,
-    "usual": 74.42
+    "usual": 74.34
   },
   {
     "category": "designer",
@@ -3793,7 +3793,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 309.47
+    "usual": 309.02
   },
   {
     "category": "luggage",
@@ -3868,7 +3868,7 @@
     "low": 128.94,
     "low_days": 365,
     "price": 128.94,
-    "usual": 216.18
+    "usual": 215.79
   },
   {
     "category": "luggage",
@@ -3880,7 +3880,7 @@
     "low": 78.22,
     "low_days": 365,
     "price": 79.0,
-    "usual": 127.89
+    "usual": 127.6
   },
   {
     "category": "luggage",
@@ -3940,7 +3940,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 121.71,
+    "usual": 120.73,
     "other_seller": true
   },
   {
@@ -4660,7 +4660,7 @@
     "low": 459.0,
     "low_days": 365,
     "price": 459.0,
-    "usual": 679.26
+    "usual": 677.48
   },
   {
     "category": "audio",
@@ -4681,11 +4681,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B077QYBL84",
     "deal": true,
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "low": 248.12,
     "low_days": 365,
     "price": 248.12,
-    "usual": 497.18,
+    "usual": 495.99,
     "other_seller": true
   },
   {
@@ -4698,7 +4698,7 @@
     "low": 159.95,
     "low_days": 365,
     "price": 159.95,
-    "usual": 230.53,
+    "usual": 230.04,
     "other_seller": true
   },
   {
@@ -4724,7 +4724,7 @@
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 102.71
+    "usual": 102.28
   },
   {
     "category": "designer",
@@ -4748,7 +4748,7 @@
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 644.59,
+    "usual": 643.27,
     "other_seller": true
   },
   {
@@ -5218,7 +5218,7 @@
     "low": 261.0,
     "low_days": 365,
     "price": 261.0,
-    "usual": 383.88
+    "usual": 383.23
   },
   {
     "category": "kids",
@@ -5229,8 +5229,8 @@
     "checked": "2026-12-28",
     "low": 26.29,
     "low_days": 365,
-    "price": 26.29,
-    "usual": 50.69,
+    "price": 26.49,
+    "usual": 50.54,
     "other_seller": true
   },
   {
@@ -5255,7 +5255,7 @@
     "low": 145.0,
     "low_days": 365,
     "price": 150.0,
-    "usual": 243.63
+    "usual": 242.62
   },
   {
     "category": "designer",
@@ -5292,7 +5292,7 @@
     "low": 42.69,
     "low_days": 365,
     "price": 44.94,
-    "usual": 73.0
+    "usual": 72.76
   },
   {
     "category": "perfumes",
@@ -5304,7 +5304,7 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 77.93
+    "usual": 77.72
   },
   {
     "category": "perfumes",
@@ -5316,7 +5316,7 @@
     "low": 69.58,
     "low_days": 365,
     "price": 69.9,
-    "usual": 105.61,
+    "usual": 105.45,
     "other_seller": true
   },
   {
@@ -5329,7 +5329,7 @@
     "low": 78.0,
     "low_days": 365,
     "price": 88.68,
-    "usual": 133.68,
+    "usual": 133.48,
     "other_seller": true
   },
   {
@@ -5350,12 +5350,14 @@
     "name": "Versace Eau de toilette Bright Crystal de 50 ml, perfume para mujer",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B01CGNMYPC",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 43.95,
     "low_days": 365,
-    "price": 47.94,
-    "usual": 68.7
+    "price": 70.0,
+    "usual": 68.61,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "designer",
@@ -5367,7 +5369,7 @@
     "low": 65.2,
     "low_days": 365,
     "price": 67.51,
-    "usual": 138.33
+    "usual": 138.31
   },
   {
     "category": "designer",
@@ -6217,11 +6219,11 @@
     "url": "https://www.amazon.fr/dp/B0DNTR1SVX",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 70.4,
+    "low_days": 365,
     "price": 70.4,
     "usual": 371.44,
     "other_seller": true,
-    "low": 70.4,
-    "low_days": 365,
     "best": true
   },
   {
@@ -6231,11 +6233,11 @@
     "url": "https://www.amazon.de/dp/B0C3V4H7GV",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 169.0,
+    "low_days": 365,
     "price": 169.0,
     "usual": 342.42,
     "other_seller": true,
-    "low": 169.0,
-    "low_days": 365,
     "best": true
   },
   {
@@ -6245,11 +6247,11 @@
     "url": "https://www.amazon.es/dp/B09QFN7SYZ",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 84.7,
+    "low_days": 365,
     "price": 84.7,
     "usual": 152.31,
-    "other_seller": true,
-    "low": 84.7,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6258,10 +6260,10 @@
     "url": "https://www.amazon.es/dp/B0GGGRR8Y3",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 67.54,
-    "usual": 108.79,
     "low": 67.54,
-    "low_days": 365
+    "low_days": 365,
+    "price": 67.54,
+    "usual": 108.79
   },
   {
     "category": "designer",
@@ -6270,10 +6272,23 @@
     "url": "https://www.amazon.es/dp/B071LLZJZL",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 81.66,
+    "low_days": 365,
     "price": 81.66,
     "usual": 120.01,
+    "other_seller": true
+  },
+  {
+    "category": "luggage",
+    "name": "THE NORTH FACE W BACK-TO-BERKELEY IV TEXTILE WP Scarponi",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FHBJP18J",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 98.74,
+    "usual": 141.8,
     "other_seller": true,
-    "low": 81.66,
+    "low": 98.74,
     "low_days": 365
   }
 ]

@@ -86,7 +86,8 @@
     "low": 190.54,
     "low_days": 365,
     "price": 192.76,
-    "usual": 320.35
+    "usual": 320.35,
+    "best": true
   },
   {
     "category": "home",
@@ -98,7 +99,7 @@
     "low": 132.73,
     "low_days": 365,
     "price": 134.62,
-    "usual": 191.59
+    "usual": 191.19
   },
   {
     "category": "audio",
@@ -196,7 +197,7 @@
     "low": 165.0,
     "low_days": 365,
     "price": 171.0,
-    "usual": 251.88
+    "usual": 251.42
   },
   {
     "category": "kitchen",
@@ -495,7 +496,7 @@
     "low": 179.0,
     "low_days": 365,
     "price": 199.0,
-    "usual": 270.63,
+    "usual": 270.28,
     "other_seller": true
   },
   {
@@ -520,7 +521,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 163.99
+    "usual": 163.89
   },
   {
     "category": "smarthome",
@@ -604,7 +605,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 112.91
+    "usual": 112.86
   },
   {
     "category": "smarthome",
@@ -855,7 +856,7 @@
     "low": 44.55,
     "low_days": 365,
     "price": 44.55,
-    "usual": 79.62
+    "usual": 79.6
   },
   {
     "category": "smarthome",
@@ -988,7 +989,7 @@
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 247.8,
+    "usual": 247.4,
     "other_seller": true
   },
   {
@@ -1037,7 +1038,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 71.63
+    "usual": 71.62
   },
   {
     "category": "smarthome",
@@ -1222,7 +1223,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 87.33
+    "usual": 87.19
   },
   {
     "category": "networking",
@@ -1320,7 +1321,7 @@
     "low": 56.41,
     "low_days": 365,
     "price": 56.57,
-    "usual": 89.97,
+    "usual": 89.73,
     "other_seller": true
   },
   {
@@ -1459,8 +1460,8 @@
     "checked": "2026-12-28",
     "low": 107.84,
     "low_days": 365,
-    "price": 117.65,
-    "usual": 195.39
+    "price": 119.79,
+    "usual": 195.02
   },
   {
     "category": "pcparts",
@@ -1760,7 +1761,7 @@
     "low": 186.08,
     "low_days": 365,
     "price": 186.08,
-    "usual": 303.32
+    "usual": 302.4
   },
   {
     "category": "music",
@@ -1981,7 +1982,7 @@
     "low": 63.48,
     "low_days": 365,
     "price": 63.48,
-    "usual": 103.62,
+    "usual": 103.42,
     "other_seller": true
   },
   {
@@ -2457,7 +2458,7 @@
     "low": 62.4,
     "low_days": 365,
     "price": 62.98,
-    "usual": 92.53
+    "usual": 92.38
   },
   {
     "category": "sports",
@@ -2618,7 +2619,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 161.73,
-    "usual": 96.75
+    "usual": 96.97
   },
   {
     "category": "whisky",
@@ -2642,7 +2643,7 @@
     "low": 32.17,
     "low_days": 365,
     "price": 32.17,
-    "usual": 51.61,
+    "usual": 51.53,
     "best": true
   },
   {
@@ -2744,7 +2745,7 @@
     "low": 54.94,
     "low_days": 365,
     "price": 54.94,
-    "usual": 122.55,
+    "usual": 122.22,
     "best": true
   },
   {
@@ -2819,7 +2820,7 @@
     "low": 160.9,
     "low_days": 365,
     "price": 160.9,
-    "usual": 253.19
+    "usual": 252.43
   },
   {
     "category": "luggage",
@@ -2832,7 +2833,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 120.0,
-    "usual": 107.23,
+    "usual": 107.22,
     "other_seller": true
   },
   {
@@ -2845,7 +2846,7 @@
     "low": 121.75,
     "low_days": 365,
     "price": 131.5,
-    "usual": 186.88
+    "usual": 186.34
   },
   {
     "category": "luggage",
@@ -2869,7 +2870,7 @@
     "low": 63.72,
     "low_days": 365,
     "price": 63.72,
-    "usual": 102.95
+    "usual": 102.73
   },
   {
     "category": "luggage",
@@ -3051,10 +3052,10 @@
     "checked": "2026-12-28",
     "low": 37.5,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 54.89,
     "usual": 54.33,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3066,7 +3067,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 110.88
+    "usual": 110.54
   },
   {
     "category": "beauty",
@@ -3153,19 +3154,21 @@
     "low": 229.9,
     "low_days": 365,
     "price": 229.9,
-    "usual": 353.58
+    "usual": 352.44
   },
   {
     "category": "sports",
     "name": "ABUS Casque de Vélo de Route AirBreaker, Blanc, Taille S",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0CCJHWS7P",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 130.03,
     "low_days": 365,
-    "price": 130.03,
-    "usual": 214.85
+    "price": 224.95,
+    "usual": 214.48,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "sports",
@@ -3202,7 +3205,7 @@
     "low": 88.99,
     "low_days": 365,
     "price": 88.99,
-    "usual": 127.05
+    "usual": 126.91
   },
   {
     "category": "sports",
@@ -3233,12 +3236,13 @@
     "name": "POC VPD Air Vest - Protector de espalda para mujer (nivel 1)",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DWNBJQ7G",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 78.0,
     "low_days": 365,
-    "price": 78.0,
-    "usual": 139.51
+    "price": 153.91,
+    "usual": 139.29,
+    "ended": "2026-12-28"
   },
   {
     "category": "sports",
@@ -4434,7 +4438,7 @@
     "low": 188.99,
     "low_days": 365,
     "price": 188.99,
-    "usual": 271.28
+    "usual": 270.83
   },
   {
     "category": "beauty",
@@ -4630,7 +4634,7 @@
     "low": 412.99,
     "low_days": 365,
     "price": 412.99,
-    "usual": 715.63,
+    "usual": 704.28,
     "other_seller": true,
     "best": true
   },
@@ -5152,7 +5156,7 @@
     "low": 699.99,
     "low_days": 365,
     "price": 739.7,
-    "usual": 1118.6
+    "usual": 1117.5
   },
   {
     "category": "laptops",
@@ -5163,8 +5167,8 @@
     "checked": "2026-12-28",
     "low": 769.37,
     "low_days": 365,
-    "price": 810.84,
-    "usual": 2582.33,
+    "price": 802.77,
+    "usual": 2567.2,
     "other_seller": true,
     "best": true
   },
@@ -5178,7 +5182,7 @@
     "low": 169.0,
     "low_days": 365,
     "price": 178.0,
-    "usual": 300.4
+    "usual": 300.26
   },
   {
     "category": "home",
@@ -6018,14 +6022,14 @@
     "name": "ASUS ROG Delta - Auriculares Gaming RGB (Hi-Res ESS Quad-DAC",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B07HBPDD5Y",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 115.69,
     "low_days": 365,
-    "price": 126.64,
-    "usual": 212.91,
+    "price": 293.34,
+    "usual": 213.21,
     "other_seller": true,
-    "best": true
+    "ended": "2026-12-28"
   },
   {
     "category": "designer",
@@ -6037,7 +6041,7 @@
     "low": 61.75,
     "low_days": 365,
     "price": 61.75,
-    "usual": 115.21
+    "usual": 114.89
   },
   {
     "category": "designer",
@@ -6049,7 +6053,7 @@
     "low": 156.0,
     "low_days": 365,
     "price": 156.0,
-    "usual": 237.51
+    "usual": 236.9
   },
   {
     "category": "designer",
@@ -6061,7 +6065,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 225.18
+    "usual": 224.66
   },
   {
     "category": "designer",
@@ -6073,7 +6077,7 @@
     "low": 87.98,
     "low_days": 365,
     "price": 95.2,
-    "usual": 142.95,
+    "usual": 142.68,
     "other_seller": true
   },
   {
@@ -6111,7 +6115,7 @@
     "low": 119.0,
     "low_days": 365,
     "price": 119.0,
-    "usual": 176.91
+    "usual": 176.54
   },
   {
     "category": "designer",
@@ -6123,7 +6127,7 @@
     "low": 92.97,
     "low_days": 365,
     "price": 92.97,
-    "usual": 137.21
+    "usual": 137.05
   },
   {
     "category": "designer",
@@ -6135,7 +6139,7 @@
     "low": 110.47,
     "low_days": 365,
     "price": 110.72,
-    "usual": 197.83,
+    "usual": 197.61,
     "other_seller": true
   },
   {
@@ -6148,7 +6152,7 @@
     "low": 145.0,
     "low_days": 365,
     "price": 145.0,
-    "usual": 216.57
+    "usual": 216.34
   },
   {
     "category": "designer",
@@ -6172,7 +6176,7 @@
     "low": 58.7,
     "low_days": 365,
     "price": 73.25,
-    "usual": 125.63
+    "usual": 125.41
   },
   {
     "category": "designer",
@@ -6184,7 +6188,7 @@
     "low": 67.81,
     "low_days": 365,
     "price": 67.81,
-    "usual": 104.39
+    "usual": 104.11
   },
   {
     "category": "designer",
@@ -6638,10 +6642,10 @@
     "url": "https://www.amazon.de/dp/B0CN1GGZGC",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 126.91,
-    "usual": 209.89,
     "low": 123.4,
-    "low_days": 365
+    "low_days": 365,
+    "price": 126.91,
+    "usual": 209.89
   },
   {
     "category": "luggage",
@@ -6650,10 +6654,10 @@
     "url": "https://www.amazon.de/dp/B0GH9KQC5Y",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 81.39,
-    "usual": 127.36,
     "low": 81.39,
-    "low_days": 365
+    "low_days": 365,
+    "price": 81.39,
+    "usual": 127.36
   },
   {
     "category": "beauty",
@@ -6662,11 +6666,11 @@
     "url": "https://www.amazon.de/dp/B0DBRG1NJM",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 35.98,
+    "low_days": 365,
     "price": 35.98,
     "usual": 65.6,
-    "other_seller": true,
-    "low": 35.98,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6675,11 +6679,11 @@
     "url": "https://www.amazon.it/dp/B0BVKGDX4F",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 92.0,
+    "low_days": 365,
     "price": 92.0,
     "usual": 212.68,
     "other_seller": true,
-    "low": 92.0,
-    "low_days": 365,
     "best": true
   },
   {
@@ -6689,10 +6693,83 @@
     "url": "https://www.amazon.de/dp/B0CKLH3JZ1",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 50.4,
+    "low_days": 365,
     "price": 50.9,
     "usual": 74.76,
+    "other_seller": true
+  },
+  {
+    "category": "ski",
+    "name": "POC POCito Retina – máscara de esquí infantil con protección UV total",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CZ2ZD7CS",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 74.49,
+    "usual": 109.57,
+    "low": 72.99,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "POC Fovea – máscara de esquí y snowboard con lente tórica Clarity",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CZ3G9QG2",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 127.99,
+    "usual": 187.18,
+    "low": 113.31,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Atomic Four JR I Casco de esquí para niños, Carcasa en Molde",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GXKYJXDS",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 56.99,
+    "usual": 83.03,
+    "low": 55.99,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "Zyxel GS1200-8HP Commutateur PoE Gigabit Ethernet à 8 Ports avec Budget 60 W",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B01LX9925Z",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 43.47,
+    "usual": 65.48,
+    "low": 43.47,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "D-Link DMS-1024 Switch Non Géré 24 Ports Multi-Gigabit",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B00PS0UPCK",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 297.66,
+    "usual": 429.14,
+    "low": 297.66,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "UGREEN Tarjeta de Captura de Video HDMI 2.1 4K 144Hz en Bucle USB 3.2 Gen 2",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DT9NZ65X",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 149.48,
+    "usual": 221.28,
     "other_seller": true,
-    "low": 50.4,
+    "low": 137.99,
     "low_days": 365
   }
 ]

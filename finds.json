@@ -124,7 +124,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 260.88,
+    "usual": 260.24,
     "other_seller": true,
     "best": true
   },
@@ -1123,7 +1123,7 @@
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
-    "usual": 71.74
+    "usual": 71.73
   },
   {
     "category": "smarthome",
@@ -1179,12 +1179,14 @@
     "name": "Philips Hue Secure Cámara de Vigilancia de Sobremesa con Cable, Blanco",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CDM9PXYQ",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 95.98,
     "low_days": 365,
-    "price": 95.98,
-    "usual": 137.54
+    "price": 148.38,
+    "usual": 137.28,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "networking",
@@ -1246,7 +1248,7 @@
     "low": 96.68,
     "low_days": 365,
     "price": 96.68,
-    "usual": 185.72,
+    "usual": 185.26,
     "best": true
   },
   {
@@ -1348,7 +1350,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 150.58,
-    "usual": 79.13
+    "usual": 79.49
   },
   {
     "category": "networking",
@@ -1473,7 +1475,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 134.66,
+    "usual": 134.43,
     "other_seller": true
   },
   {
@@ -1835,7 +1837,7 @@
     "low": 200.7,
     "low_days": 365,
     "price": 200.7,
-    "usual": 285.8
+    "usual": 285.25
   },
   {
     "category": "music",
@@ -1846,9 +1848,9 @@
     "checked": "2026-12-28",
     "low": 211.62,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 449.99,
-    "usual": 390.74,
-    "ended": "2026-12-28"
+    "usual": 390.74
   },
   {
     "category": "music",
@@ -1947,7 +1949,7 @@
     "low": 101.12,
     "low_days": 365,
     "price": 101.12,
-    "usual": 169.58
+    "usual": 169.23
   },
   {
     "category": "garden",
@@ -1959,7 +1961,7 @@
     "low": 52.1,
     "low_days": 365,
     "price": 57.89,
-    "usual": 83.54
+    "usual": 83.39
   },
   {
     "category": "garden",
@@ -2008,7 +2010,7 @@
     "low": 91.44,
     "low_days": 365,
     "price": 94.71,
-    "usual": 151.59
+    "usual": 151.3
   },
   {
     "category": "garden",
@@ -2507,10 +2509,10 @@
     "checked": "2026-12-28",
     "low": 69.99,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 124.71,
     "usual": 101.67,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "kids",
@@ -2522,7 +2524,7 @@
     "low": 79.95,
     "low_days": 365,
     "price": 79.95,
-    "usual": 116.12,
+    "usual": 115.89,
     "other_seller": true
   },
   {
@@ -2584,7 +2586,7 @@
     "low": 169.48,
     "low_days": 365,
     "price": 169.48,
-    "usual": 278.77
+    "usual": 278.2
   },
   {
     "category": "sports",
@@ -2609,7 +2611,7 @@
     "low": 51.3,
     "low_days": 365,
     "price": 54.0,
-    "usual": 83.86
+    "usual": 83.69
   },
   {
     "category": "sports",
@@ -2634,7 +2636,7 @@
     "low": 47.76,
     "low_days": 365,
     "price": 52.47,
-    "usual": 82.45
+    "usual": 82.29
   },
   {
     "category": "whisky",
@@ -2683,7 +2685,7 @@
     "low": 50.5,
     "low_days": 365,
     "price": 54.3,
-    "usual": 79.46,
+    "usual": 79.29,
     "other_seller": true
   },
   {
@@ -2708,7 +2710,7 @@
     "low": 43.43,
     "low_days": 365,
     "price": 49.37,
-    "usual": 70.78
+    "usual": 70.67
   },
   {
     "category": "tools",
@@ -2811,7 +2813,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 81.33
+    "usual": 81.11
   },
   {
     "category": "luggage",
@@ -3183,7 +3185,7 @@
     "low": 285.84,
     "low_days": 365,
     "price": 285.84,
-    "usual": 445.93
+    "usual": 445.0
   },
   {
     "category": "sports",
@@ -3195,7 +3197,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 930.19,
+    "usual": 928.24,
     "other_seller": true
   },
   {
@@ -3220,7 +3222,7 @@
     "low": 51.99,
     "low_days": 365,
     "price": 51.99,
-    "usual": 98.27
+    "usual": 98.04
   },
   {
     "category": "sports",
@@ -3232,7 +3234,7 @@
     "low": 56.75,
     "low_days": 365,
     "price": 56.75,
-    "usual": 103.01
+    "usual": 102.66
   },
   {
     "category": "sports",
@@ -3306,7 +3308,7 @@
     "low": 75.55,
     "low_days": 365,
     "price": 75.55,
-    "usual": 115.99
+    "usual": 115.57
   },
   {
     "category": "sports",
@@ -3378,7 +3380,7 @@
     "low": 106.0,
     "low_days": 365,
     "price": 106.0,
-    "usual": 151.3
+    "usual": 150.82
   },
   {
     "category": "beauty",
@@ -3390,7 +3392,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 548.72
+    "usual": 546.83
   },
   {
     "category": "beauty",
@@ -3402,7 +3404,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.61,
+    "usual": 112.11,
     "other_seller": true
   },
   {
@@ -3464,7 +3466,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 73.58,
+    "usual": 73.39,
     "other_seller": true
   },
   {
@@ -3622,7 +3624,7 @@
     "low": 109.97,
     "low_days": 365,
     "price": 109.97,
-    "usual": 157.15
+    "usual": 156.82
   },
   {
     "category": "beauty",
@@ -3670,8 +3672,8 @@
     "low": 42.18,
     "low_days": 365,
     "ended": "2026-12-27",
-    "price": 59.97,
-    "usual": 69.97
+    "price": 77.39,
+    "usual": 69.85
   },
   {
     "category": "perfumes",
@@ -3696,7 +3698,7 @@
     "low": 99.57,
     "low_days": 365,
     "price": 99.57,
-    "usual": 148.71
+    "usual": 148.47
   },
   {
     "category": "perfumes",
@@ -3708,7 +3710,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 90.14,
+    "usual": 90.0,
     "other_seller": true
   },
   {
@@ -3870,7 +3872,7 @@
     "low": 128.94,
     "low_days": 365,
     "price": 128.94,
-    "usual": 215.79
+    "usual": 215.41
   },
   {
     "category": "luggage",
@@ -3942,7 +3944,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 120.73,
+    "usual": 119.75,
     "other_seller": true
   },
   {
@@ -4663,7 +4665,7 @@
     "low": 459.0,
     "low_days": 365,
     "price": 459.0,
-    "usual": 677.48
+    "usual": 675.88
   },
   {
     "category": "audio",
@@ -4675,7 +4677,7 @@
     "low": 272.34,
     "low_days": 365,
     "price": 419.17,
-    "usual": 623.29,
+    "usual": 620.42,
     "other_seller": true
   },
   {
@@ -4688,7 +4690,7 @@
     "low": 248.12,
     "low_days": 365,
     "price": 248.12,
-    "usual": 495.99,
+    "usual": 494.92,
     "other_seller": true,
     "best": true
   },
@@ -4728,7 +4730,7 @@
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 102.28
+    "usual": 101.85
   },
   {
     "category": "designer",
@@ -4752,7 +4754,7 @@
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 643.27,
+    "usual": 641.96,
     "other_seller": true
   },
   {
@@ -5208,9 +5210,9 @@
     "checked": "2026-12-28",
     "low": 222.4,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 272.99,
-    "usual": 317.72,
-    "ended": "2026-12-28"
+    "usual": 317.72
   },
   {
     "category": "home",
@@ -5233,8 +5235,8 @@
     "checked": "2026-12-28",
     "low": 26.29,
     "low_days": 365,
-    "price": 26.49,
-    "usual": 50.54,
+    "price": 26.69,
+    "usual": 50.4,
     "other_seller": true
   },
   {
@@ -5247,7 +5249,7 @@
     "low": 67.92,
     "low_days": 365,
     "price": 67.92,
-    "usual": 110.36
+    "usual": 110.17
   },
   {
     "category": "designer",
@@ -5259,7 +5261,7 @@
     "low": 145.0,
     "low_days": 365,
     "price": 150.0,
-    "usual": 242.62
+    "usual": 241.7
   },
   {
     "category": "designer",
@@ -5270,8 +5272,8 @@
     "checked": "2026-12-28",
     "low": 151.4,
     "low_days": 365,
-    "price": 151.4,
-    "usual": 243.84
+    "price": 186.23,
+    "usual": 243.48
   },
   {
     "category": "designer",
@@ -5283,7 +5285,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 130.49,
+    "usual": 130.16,
     "other_seller": true
   },
   {
@@ -5296,7 +5298,7 @@
     "low": 42.69,
     "low_days": 365,
     "price": 44.94,
-    "usual": 72.76
+    "usual": 72.52
   },
   {
     "category": "perfumes",
@@ -5315,13 +5317,14 @@
     "name": "Set de regalo Dolce & Gabbana Light Blue Eau de Toilette 50 ml (Contiene 50 ml",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FT1PXW3M",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 69.58,
     "low_days": 365,
-    "price": 69.9,
-    "usual": 105.45,
-    "other_seller": true
+    "price": 127.92,
+    "usual": 105.35,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "perfumes",
@@ -5333,7 +5336,7 @@
     "low": 78.0,
     "low_days": 365,
     "price": 88.68,
-    "usual": 133.48,
+    "usual": 133.23,
     "other_seller": true
   },
   {
@@ -6228,7 +6231,7 @@
     "low": 70.4,
     "low_days": 365,
     "price": 70.4,
-    "usual": 371.44,
+    "usual": 367.26,
     "other_seller": true,
     "best": true
   },
@@ -6242,7 +6245,7 @@
     "low": 169.0,
     "low_days": 365,
     "price": 169.0,
-    "usual": 342.42,
+    "usual": 341.52,
     "other_seller": true,
     "best": true
   },
@@ -6256,7 +6259,7 @@
     "low": 84.7,
     "low_days": 365,
     "price": 84.7,
-    "usual": 152.31,
+    "usual": 152.08,
     "other_seller": true
   },
   {
@@ -6291,10 +6294,10 @@
     "url": "https://www.amazon.it/dp/B0FHBJP18J",
     "deal": true,
     "checked": "2026-12-28",
-    "low": 98.74,
+    "low": 98.73,
     "low_days": 365,
-    "price": 98.74,
-    "usual": 141.8,
+    "price": 98.73,
+    "usual": 141.58,
     "other_seller": true
   },
   {
@@ -6782,10 +6785,10 @@
     "url": "https://www.amazon.it/dp/B0DQWLLM7Z",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 64.99,
-    "usual": 93.28,
     "low": 64.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 64.99,
+    "usual": 93.28
   },
   {
     "category": "designer",
@@ -6794,10 +6797,10 @@
     "url": "https://www.amazon.de/dp/B0DQPT9N28",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 115.6,
-    "usual": 197.04,
     "low": 115.6,
-    "low_days": 365
+    "low_days": 365,
+    "price": 115.6,
+    "usual": 197.04
   },
   {
     "category": "pcparts",
@@ -6806,9 +6809,46 @@
     "url": "https://www.amazon.de/dp/B0F54891V4",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 86.78,
-    "usual": 144.35,
     "low": 86.78,
+    "low_days": 365,
+    "price": 86.78,
+    "usual": 144.35
+  },
+  {
+    "category": "cameras",
+    "name": "Fujifilm X-M5 Kit de Lentes de cámara Digital sin Espejo XC15-45mm F3.5-5.6 OIS",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DJQ2YK29",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 1036.4,
+    "usual": 1740.37,
+    "low": 1036.4,
+    "low_days": 365
+  },
+  {
+    "category": "cameras",
+    "name": "Fujifilm X-M5 Spiegellose Digitalkamera XC15-45mmF3.5-5.6 OIS PZ Objektiv-Kit",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DJQ2YK29",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 859.0,
+    "usual": 1361.68,
+    "low": 825.9,
+    "low_days": 365
+  },
+  {
+    "category": "networking",
+    "name": "UGREEN 4K 30Hz Carte de Capture Vidéo HDMI USB C 3.2 4K 60Hz Enregistrement",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0DPW538R2",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 90.99,
+    "usual": 132.05,
+    "other_seller": true,
+    "low": 83.98,
     "low_days": 365
   }
 ]

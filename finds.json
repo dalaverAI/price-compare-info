@@ -112,7 +112,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 200.62,
-    "usual": 229.76
+    "usual": 229.58
   },
   {
     "category": "kitchen",
@@ -149,7 +149,7 @@
     "low": 319.49,
     "low_days": 365,
     "price": 374.14,
-    "usual": 467.26,
+    "usual": 466.73,
     "other_seller": true
   },
   {
@@ -272,7 +272,7 @@
     "low": 1131.44,
     "low_days": 365,
     "price": 1131.44,
-    "usual": 2037.53,
+    "usual": 2032.05,
     "other_seller": true
   },
   {
@@ -285,7 +285,7 @@
     "low": 1080.26,
     "low_days": 365,
     "price": 1099.39,
-    "usual": 1984.94,
+    "usual": 1976.81,
     "other_seller": true
   },
   {
@@ -312,7 +312,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1046.33,
+    "usual": 1043.36,
     "other_seller": true,
     "best": true
   },
@@ -363,7 +363,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 112.34
+    "usual": 111.92
   },
   {
     "category": "smarthome",
@@ -448,7 +448,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.3
+    "usual": 99.32
   },
   {
     "category": "smarthome",
@@ -654,7 +654,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 168.15
+    "usual": 168.14
   },
   {
     "category": "smarthome",
@@ -1132,10 +1132,10 @@
     "url": "https://www.amazon.es/dp/B0DTQF1MQT",
     "deal": true,
     "checked": "2026-12-28",
-    "low": 109.99,
+    "low": 109.0,
     "low_days": 365,
-    "price": 109.99,
-    "usual": 163.17
+    "price": 109.0,
+    "usual": 163.06
   },
   {
     "category": "smarthome",
@@ -1171,7 +1171,7 @@
     "low": 109.99,
     "low_days": 365,
     "price": 109.99,
-    "usual": 157.4,
+    "usual": 156.99,
     "other_seller": true
   },
   {
@@ -1360,7 +1360,7 @@
     "low": 44.95,
     "low_days": 365,
     "price": 44.95,
-    "usual": 79.2,
+    "usual": 79.04,
     "other_seller": true
   },
   {
@@ -1486,7 +1486,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 143.62,
+    "usual": 143.25,
     "other_seller": true
   },
   {
@@ -1524,7 +1524,7 @@
     "low": 45.9,
     "low_days": 365,
     "price": 45.9,
-    "usual": 66.67,
+    "usual": 66.42,
     "other_seller": true
   },
   {
@@ -1537,7 +1537,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 136.49,
-    "usual": 197.55,
+    "usual": 197.22,
     "other_seller": true
   },
   {
@@ -1650,7 +1650,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 196.15
+    "usual": 195.4
   },
   {
     "category": "pcparts",
@@ -1773,7 +1773,7 @@
     "low": 72.05,
     "low_days": 365,
     "price": 77.29,
-    "usual": 116.68
+    "usual": 116.42
   },
   {
     "category": "music",
@@ -1842,12 +1842,13 @@
     "name": "Fender Pickguard Strat S/S/S Texas Special Pre-cableado Tortuga",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B07W9J1RXQ",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 211.62,
     "low_days": 365,
-    "price": 233.17,
-    "usual": 391.72
+    "price": 449.99,
+    "usual": 390.74,
+    "ended": "2026-12-28"
   },
   {
     "category": "music",
@@ -1859,7 +1860,7 @@
     "low": 69.36,
     "low_days": 365,
     "price": 69.36,
-    "usual": 121.76
+    "usual": 121.42
   },
   {
     "category": "music",
@@ -1896,7 +1897,7 @@
     "low": 66.0,
     "low_days": 365,
     "price": 66.0,
-    "usual": 94.98
+    "usual": 94.85
   },
   {
     "category": "music",
@@ -1933,7 +1934,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 278.52,
+    "usual": 278.06,
     "other_seller": true
   },
   {
@@ -2018,8 +2019,8 @@
     "checked": "2026-12-28",
     "low": 114.95,
     "low_days": 365,
-    "price": 126.44,
-    "usual": 198.63,
+    "price": 139.08,
+    "usual": 198.3,
     "other_seller": true
   },
   {
@@ -2502,12 +2503,14 @@
     "name": "Salomon Active Skin 8 Set, tasche sul petto per l'idratazione facile",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C5LVDQQ3",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
-    "low": 70.99,
+    "low": 69.99,
     "low_days": 365,
-    "price": 70.99,
-    "usual": 101.72
+    "price": 124.71,
+    "usual": 101.67,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "kids",
@@ -2594,7 +2597,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 117.01,
-    "usual": 120.61
+    "usual": 120.59
   },
   {
     "category": "sports",
@@ -2693,7 +2696,7 @@
     "low": 126.4,
     "low_days": 365,
     "price": 143.48,
-    "usual": 210.44
+    "usual": 210.4
   },
   {
     "category": "whisky",
@@ -2795,7 +2798,7 @@
     "low": 170.54,
     "low_days": 365,
     "price": 225.87,
-    "usual": 455.45,
+    "usual": 453.48,
     "best": true
   },
   {
@@ -2858,7 +2861,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 115.89
+    "usual": 115.44
   },
   {
     "category": "luggage",
@@ -2882,7 +2885,7 @@
     "low": 39.96,
     "low_days": 365,
     "price": 49.95,
-    "usual": 80.46
+    "usual": 80.23
   },
   {
     "category": "luggage",
@@ -2918,7 +2921,7 @@
     "low": 99.95,
     "low_days": 365,
     "price": 102.95,
-    "usual": 149.79
+    "usual": 149.4
   },
   {
     "category": "beauty",
@@ -2930,7 +2933,7 @@
     "low": 24.65,
     "low_days": 365,
     "price": 24.65,
-    "usual": 57.99
+    "usual": 57.98
   },
   {
     "category": "beauty",
@@ -2966,8 +2969,8 @@
     "checked": "2026-12-28",
     "low": 159.2,
     "low_days": 365,
-    "price": 159.2,
-    "usual": 291.57
+    "price": 171.95,
+    "usual": 290.64
   },
   {
     "category": "beauty",
@@ -2979,7 +2982,7 @@
     "low": 31.94,
     "low_days": 365,
     "price": 31.94,
-    "usual": 57.01
+    "usual": 56.9
   },
   {
     "category": "beauty",
@@ -3003,7 +3006,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 77.05
+    "usual": 76.93
   },
   {
     "category": "beauty",
@@ -3091,7 +3094,7 @@
     "low": 79.96,
     "low_days": 365,
     "price": 79.99,
-    "usual": 132.4
+    "usual": 132.12
   },
   {
     "category": "beauty",
@@ -3127,7 +3130,7 @@
     "low": 100.05,
     "low_days": 365,
     "price": 100.63,
-    "usual": 162.9,
+    "usual": 162.26,
     "other_seller": true
   },
   {
@@ -3141,7 +3144,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 305.53,
-    "usual": 254.19,
+    "usual": 254.5,
     "other_seller": true
   },
   {
@@ -3165,10 +3168,10 @@
     "checked": "2026-12-28",
     "low": 130.03,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 224.95,
     "usual": 214.48,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -3240,9 +3243,9 @@
     "checked": "2026-12-28",
     "low": 78.0,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 153.91,
-    "usual": 139.29,
-    "ended": "2026-12-28"
+    "usual": 139.29
   },
   {
     "category": "sports",
@@ -3266,7 +3269,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 186.59,
+    "usual": 186.26,
     "other_seller": true
   },
   {
@@ -3291,7 +3294,7 @@
     "low": 77.49,
     "low_days": 365,
     "price": 80.5,
-    "usual": 124.17
+    "usual": 123.88
   },
   {
     "category": "sports",
@@ -3315,7 +3318,7 @@
     "low": 84.99,
     "low_days": 365,
     "price": 84.99,
-    "usual": 129.35
+    "usual": 129.09
   },
   {
     "category": "sports",
@@ -3327,7 +3330,7 @@
     "low": 300.28,
     "low_days": 365,
     "price": 300.28,
-    "usual": 449.77
+    "usual": 449.0
   },
   {
     "category": "sports",
@@ -3339,7 +3342,7 @@
     "low": 106.87,
     "low_days": 365,
     "price": 106.87,
-    "usual": 159.05
+    "usual": 158.78
   },
   {
     "category": "sports",
@@ -3351,7 +3354,7 @@
     "low": 155.95,
     "low_days": 365,
     "price": 156.0,
-    "usual": 228.48
+    "usual": 228.05
   },
   {
     "category": "sports",
@@ -3363,7 +3366,7 @@
     "low": 83.99,
     "low_days": 365,
     "price": 83.99,
-    "usual": 120.93
+    "usual": 120.72
   },
   {
     "category": "audio",
@@ -3412,7 +3415,7 @@
     "low": 110.37,
     "low_days": 365,
     "price": 110.37,
-    "usual": 177.57,
+    "usual": 177.2,
     "other_seller": true
   },
   {
@@ -3655,7 +3658,7 @@
     "low": 51.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 84.66
+    "usual": 84.55
   },
   {
     "category": "perfumes",
@@ -3743,7 +3746,7 @@
     "low": 154.94,
     "low_days": 365,
     "price": 154.94,
-    "usual": 347.92,
+    "usual": 346.26,
     "other_seller": true
   },
   {
@@ -4648,7 +4651,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 409.99,
-    "usual": 650.73
+    "usual": 648.89
   },
   {
     "category": "laptops",
@@ -5194,19 +5197,20 @@
     "low": 126.3,
     "low_days": 365,
     "price": 126.3,
-    "usual": 226.16
+    "usual": 225.91
   },
   {
     "category": "phones",
     "name": "Smartphone TCL P80 5G Diseño Fino 6,83\" AMOLED OIS 50MP 128GB Azul Medianoche",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0HBW5ZR39",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 222.4,
     "low_days": 365,
-    "price": 222.4,
-    "usual": 318.15
+    "price": 272.99,
+    "usual": 317.72,
+    "ended": "2026-12-28"
   },
   {
     "category": "home",
@@ -6026,10 +6030,10 @@
     "checked": "2026-12-28",
     "low": 115.69,
     "low_days": 365,
+    "ended": "2026-12-28",
     "price": 293.34,
     "usual": 213.21,
-    "other_seller": true,
-    "ended": "2026-12-28"
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6164,7 +6168,7 @@
     "low": 122.1,
     "low_days": 365,
     "price": 122.1,
-    "usual": 234.33
+    "usual": 233.99
   },
   {
     "category": "designer",
@@ -6200,7 +6204,7 @@
     "low": 77.33,
     "low_days": 365,
     "price": 77.65,
-    "usual": 118.6,
+    "usual": 118.29,
     "other_seller": true
   },
   {
@@ -6208,12 +6212,11 @@
     "name": "Blink Outdoor 4 Kamera 1080p HD, 2er-Pack mit Sync Module Core",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DHLV74DS",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 47.99,
     "low_days": 365,
-    "price": 47.99,
-    "usual": 107.93
+    "ended": "2026-12-28"
   },
   {
     "category": "music",
@@ -6266,7 +6269,7 @@
     "low": 67.54,
     "low_days": 365,
     "price": 67.54,
-    "usual": 108.79
+    "usual": 108.57
   },
   {
     "category": "designer",
@@ -6706,10 +6709,10 @@
     "url": "https://www.amazon.es/dp/B0CZ2ZD7CS",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 74.49,
-    "usual": 109.57,
     "low": 72.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 74.49,
+    "usual": 109.57
   },
   {
     "category": "ski",
@@ -6718,10 +6721,10 @@
     "url": "https://www.amazon.es/dp/B0CZ3G9QG2",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 127.99,
-    "usual": 187.18,
     "low": 113.31,
-    "low_days": 365
+    "low_days": 365,
+    "price": 127.99,
+    "usual": 187.18
   },
   {
     "category": "ski",
@@ -6730,10 +6733,10 @@
     "url": "https://www.amazon.es/dp/B0GXKYJXDS",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 56.99,
-    "usual": 83.03,
     "low": 55.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 56.99,
+    "usual": 83.03
   },
   {
     "category": "networking",
@@ -6742,10 +6745,10 @@
     "url": "https://www.amazon.fr/dp/B01LX9925Z",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 43.47,
-    "usual": 65.48,
     "low": 43.47,
-    "low_days": 365
+    "low_days": 365,
+    "price": 43.47,
+    "usual": 65.48
   },
   {
     "category": "networking",
@@ -6754,10 +6757,10 @@
     "url": "https://www.amazon.fr/dp/B00PS0UPCK",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 297.66,
-    "usual": 429.14,
     "low": 297.66,
-    "low_days": 365
+    "low_days": 365,
+    "price": 297.66,
+    "usual": 429.14
   },
   {
     "category": "networking",
@@ -6766,10 +6769,46 @@
     "url": "https://www.amazon.es/dp/B0DT9NZ65X",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 137.99,
+    "low_days": 365,
     "price": 149.48,
     "usual": 221.28,
-    "other_seller": true,
-    "low": 137.99,
+    "other_seller": true
+  },
+  {
+    "category": "beauty",
+    "name": "Braun Serie 7 Regolabarba Uomo, 12 Accessori, Custodia BT7545 Grigio",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DQWLLM7Z",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 64.99,
+    "usual": 93.28,
+    "low": 64.99,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Diesel Closer Herren Uhr, Solarbetriebenes Quarzwerk mit Silikon",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DQPT9N28",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 115.6,
+    "usual": 197.04,
+    "low": 115.6,
+    "low_days": 365
+  },
+  {
+    "category": "pcparts",
+    "name": "Logitech Flip Folio, Tastatur-Case für iPad Pro 13 Zoll (M4) und iPad Air 13",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0F54891V4",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 86.78,
+    "usual": 144.35,
+    "low": 86.78,
     "low_days": 365
   }
 ]

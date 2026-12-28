@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2336.94
+    "usual": 2336.99
   },
   {
     "category": "tablets",
@@ -208,8 +208,9 @@
     "low": 108.5,
     "low_days": 365,
     "ended": "2026-12-27",
-    "price": 178.41,
-    "usual": 161.12
+    "price": 176.99,
+    "usual": 161.31,
+    "other_seller": true
   },
   {
     "category": "kitchen",
@@ -311,7 +312,8 @@
     "low_days": 365,
     "price": 409.49,
     "usual": 1046.33,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "garden",
@@ -335,7 +337,7 @@
     "low": 31.99,
     "low_days": 365,
     "price": 31.99,
-    "usual": 476.73,
+    "usual": 472.72,
     "best": true
   },
   {
@@ -384,7 +386,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 80.62
+    "usual": 80.6
   },
   {
     "category": "smarthome",
@@ -638,7 +640,7 @@
     "low": 239.99,
     "low_days": 365,
     "price": 239.99,
-    "usual": 415.04,
+    "usual": 414.17,
     "other_seller": true
   },
   {
@@ -1371,7 +1373,7 @@
     "low": 106.5,
     "low_days": 365,
     "price": 106.5,
-    "usual": 171.69
+    "usual": 171.35
   },
   {
     "category": "networking",
@@ -1407,10 +1409,9 @@
     "checked": "2026-12-28",
     "low": 140.75,
     "low_days": 365,
-    "price": 140.75,
-    "usual": 284.32,
-    "other_seller": true,
-    "best": true
+    "price": 154.83,
+    "usual": 283.75,
+    "other_seller": true
   },
   {
     "category": "pcparts",
@@ -1498,7 +1499,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 204.67
+    "usual": 203.92
   },
   {
     "category": "pcparts",
@@ -1587,7 +1588,7 @@
     "low": 67.35,
     "low_days": 365,
     "price": 69.99,
-    "usual": 104.85,
+    "usual": 104.72,
     "other_seller": true
   },
   {
@@ -1600,7 +1601,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 119.64
+    "usual": 119.41
   },
   {
     "category": "pcparts",
@@ -1668,12 +1669,11 @@
     "name": "MSI mag A650BN PCIE5 II",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B096Y5LJPQ",
-    "deal": true,
-    "checked": "2026-12-27",
+    "deal": false,
+    "checked": "2026-12-28",
     "low": 78.79,
     "low_days": 365,
-    "price": 78.82,
-    "usual": 126.85
+    "ended": "2026-12-28"
   },
   {
     "category": "pcparts",
@@ -1797,7 +1797,7 @@
     "low": 106.26,
     "low_days": 365,
     "price": 110.09,
-    "usual": 174.3,
+    "usual": 173.91,
     "other_seller": true
   },
   {
@@ -1810,7 +1810,7 @@
     "low": 524.32,
     "low_days": 365,
     "price": 524.32,
-    "usual": 774.25,
+    "usual": 773.26,
     "other_seller": true
   },
   {
@@ -1920,7 +1920,7 @@
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 111.1,
+    "usual": 110.79,
     "other_seller": true
   },
   {
@@ -2283,7 +2283,7 @@
     "low": 66.6,
     "low_days": 365,
     "price": 68.17,
-    "usual": 103.35
+    "usual": 103.03
   },
   {
     "category": "sports",
@@ -2308,7 +2308,7 @@
     "low": 126.0,
     "low_days": 365,
     "price": 126.0,
-    "usual": 186.9,
+    "usual": 186.62,
     "other_seller": true
   },
   {
@@ -2359,7 +2359,7 @@
     "low": 90.9,
     "low_days": 365,
     "price": 90.9,
-    "usual": 129.18
+    "usual": 128.9
   },
   {
     "category": "sports",
@@ -2434,7 +2434,7 @@
     "low": 141.99,
     "low_days": 365,
     "price": 154.99,
-    "usual": 232.77
+    "usual": 232.25
   },
   {
     "category": "sports",
@@ -2446,7 +2446,7 @@
     "low": 52.8,
     "low_days": 365,
     "price": 55.19,
-    "usual": 81.84
+    "usual": 81.59
   },
   {
     "category": "sports",
@@ -2494,7 +2494,7 @@
     "low": 54.34,
     "low_days": 365,
     "price": 60.0,
-    "usual": 85.75,
+    "usual": 85.6,
     "other_seller": true
   },
   {
@@ -2555,7 +2555,7 @@
     "low": 38.43,
     "low_days": 365,
     "price": 44.43,
-    "usual": 83.79,
+    "usual": 83.72,
     "other_seller": true
   },
   {
@@ -2767,13 +2767,11 @@
     "name": "Wolf-Garten 41AF0H-D650 HSE 45 V Tagliasiepi Elettrico, Rosso/Giallo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B077GWQC2W",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 37.37,
     "low_days": 365,
-    "price": 37.37,
-    "usual": 97.86,
-    "best": true
+    "ended": "2026-12-28"
   },
   {
     "category": "luggage",
@@ -3017,7 +3015,7 @@
     "low": 37.69,
     "low_days": 365,
     "price": 37.69,
-    "usual": 57.31,
+    "usual": 57.21,
     "other_seller": true
   },
   {
@@ -4073,7 +4071,7 @@
     "low": 58.36,
     "low_days": 365,
     "price": 58.36,
-    "usual": 112.19
+    "usual": 111.91
   },
   {
     "category": "designer",
@@ -4229,7 +4227,7 @@
     "low": 136.58,
     "low_days": 365,
     "price": 136.58,
-    "usual": 195.33
+    "usual": 195.25
   },
   {
     "category": "designer",
@@ -4302,7 +4300,7 @@
     "low": 74.99,
     "low_days": 365,
     "price": 74.99,
-    "usual": 117.42
+    "usual": 117.2
   },
   {
     "category": "beauty",
@@ -4326,7 +4324,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 104.64,
+    "usual": 104.29,
     "other_seller": true
   },
   {
@@ -4334,13 +4332,14 @@
     "name": "Silk'n SonicYou Brosse à Dents Électrique 300 Jours Autonomie Blanc Mat",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0B3RKBZSN",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-28",
     "low": 45.0,
     "low_days": 365,
-    "price": 45.0,
-    "usual": 67.26,
-    "other_seller": true
+    "price": 89.0,
+    "usual": 67.1,
+    "other_seller": true,
+    "ended": "2026-12-28"
   },
   {
     "category": "beauty",
@@ -4352,7 +4351,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 41.28,
-    "usual": 61.63
+    "usual": 61.48
   },
   {
     "category": "beauty",
@@ -4376,7 +4375,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 49.92
+    "usual": 49.84
   },
   {
     "category": "beauty",
@@ -4461,7 +4460,7 @@
     "low": 278.99,
     "low_days": 365,
     "price": 278.99,
-    "usual": 398.99
+    "usual": 398.14
   },
   {
     "category": "beauty",
@@ -4473,7 +4472,7 @@
     "low": 36.0,
     "low_days": 365,
     "price": 36.0,
-    "usual": 51.27
+    "usual": 51.12
   },
   {
     "category": "beauty",
@@ -4510,7 +4509,7 @@
     "low": 40.97,
     "low_days": 365,
     "price": 40.97,
-    "usual": 72.56
+    "usual": 72.37
   },
   {
     "category": "beauty",
@@ -4534,7 +4533,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 101.11
+    "usual": 101.09
   },
   {
     "category": "beauty",
@@ -4546,7 +4545,7 @@
     "low": 37.23,
     "low_days": 365,
     "price": 37.23,
-    "usual": 62.18,
+    "usual": 62.1,
     "other_seller": true
   },
   {
@@ -4559,7 +4558,7 @@
     "low": 29.99,
     "low_days": 365,
     "price": 29.99,
-    "usual": 50.02
+    "usual": 49.9
   },
   {
     "category": "beauty",
@@ -4571,7 +4570,7 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 498.43
+    "usual": 498.34
   },
   {
     "category": "beauty",
@@ -4684,7 +4683,8 @@
     "low_days": 365,
     "price": 248.12,
     "usual": 495.99,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "kids",
@@ -5777,7 +5777,7 @@
     "low": 360.35,
     "low_days": 365,
     "price": 373.65,
-    "usual": 644.25,
+    "usual": 642.78,
     "other_seller": true
   },
   {
@@ -5839,7 +5839,7 @@
     "low": 78.6,
     "low_days": 365,
     "price": 81.04,
-    "usual": 124.03
+    "usual": 123.76
   },
   {
     "category": "audio",
@@ -5851,7 +5851,7 @@
     "low": 99.0,
     "low_days": 365,
     "price": 99.0,
-    "usual": 150.62
+    "usual": 150.25
   },
   {
     "category": "pcparts",
@@ -5876,7 +5876,7 @@
     "low": 117.49,
     "low_days": 365,
     "price": 135.0,
-    "usual": 232.78,
+    "usual": 232.17,
     "other_seller": true
   },
   {
@@ -5902,7 +5902,7 @@
     "low": 84.9,
     "low_days": 365,
     "price": 84.9,
-    "usual": 122.4
+    "usual": 122.28
   },
   {
     "category": "music",
@@ -5914,7 +5914,7 @@
     "low": 57.7,
     "low_days": 365,
     "price": 58.4,
-    "usual": 86.73
+    "usual": 86.56
   },
   {
     "category": "music",
@@ -5926,7 +5926,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 101.33,
-    "usual": 153.14,
+    "usual": 152.77,
     "other_seller": true
   },
   {
@@ -5939,7 +5939,7 @@
     "low": 150.09,
     "low_days": 365,
     "price": 150.09,
-    "usual": 229.02
+    "usual": 228.46
   },
   {
     "category": "garden",
@@ -5988,7 +5988,7 @@
     "low": 44.34,
     "low_days": 365,
     "price": 44.34,
-    "usual": 66.97
+    "usual": 66.87
   },
   {
     "category": "perfumes",
@@ -6471,11 +6471,11 @@
     "url": "https://www.amazon.it/dp/B0CS3ZZW5R",
     "deal": true,
     "checked": "2026-12-28",
+    "low": 69.95,
+    "low_days": 365,
     "price": 69.95,
     "usual": 105.29,
-    "other_seller": true,
-    "low": 69.95,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6484,10 +6484,10 @@
     "url": "https://www.amazon.de/dp/B0G35VV1V6",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 89.95,
-    "usual": 130.86,
     "low": 82.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 89.95,
+    "usual": 130.86
   },
   {
     "category": "ski",
@@ -6496,10 +6496,10 @@
     "url": "https://www.amazon.it/dp/B0GJT3LRSP",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 116.5,
-    "usual": 172.73,
     "low": 116.5,
-    "low_days": 365
+    "low_days": 365,
+    "price": 116.5,
+    "usual": 172.73
   },
   {
     "category": "smarthome",
@@ -6508,9 +6508,129 @@
     "url": "https://www.amazon.it/dp/B0DHLV74DS",
     "deal": true,
     "checked": "2026-12-28",
-    "price": 47.99,
-    "usual": 108.09,
     "low": 47.99,
+    "low_days": 365,
+    "price": 47.99,
+    "usual": 108.09
+  },
+  {
+    "category": "ski",
+    "name": "Quiksilver Play - Ski-Helm - Männer - M - Weiss.",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0G5ZSG9LT",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 50.0,
+    "usual": 84.2,
+    "low": 50.0,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "HEAD Women's Cinema W - Casco de esquí y Snowboard, Color Blanco, XS/S",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0D5C1MXVL",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 77.5,
+    "usual": 129.93,
+    "low": 77.5,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Oakley LINE MINER Gafas de esquí",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07B6TDXHZ",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 105.49,
+    "usual": 171.88,
+    "low": 103.99,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Nitro Crown Boa Barco de Snowboard, Mujeres, Negro, 27,5",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0D9BMZKW9",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 204.82,
+    "usual": 333.07,
+    "low": 204.82,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "POC Meninx MIPS Casco de esquí y Snowboard con MIPS Evolve",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CYZXMP8F",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 111.82,
+    "usual": 179.53,
+    "low": 111.82,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "POC POCito Obex MIPS casco de esquí y snowboard para niños",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GJT7B884",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 86.5,
+    "usual": 132.71,
+    "low": 86.5,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "POC VPD System Back – protector de espalda Level 1 para esquí y MTB",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07C8T15HB",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 108.0,
+    "usual": 164.63,
+    "low": 108.0,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Atomic Revent JR I Casco de esquí y Snowboard para niños I Graphic/Ocean 48",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GXKV12T9",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 62.99,
+    "usual": 95.7,
+    "low": 62.99,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Giro Snow Method II | Gafas de esquí y snowboard | Stacked White - Ónix/Vivid",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F7K7QFQN",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 97.22,
+    "usual": 146.97,
+    "low": 97.22,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Oakley MOD1 Pro Casco de esquí",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09KNB7NWT",
+    "deal": true,
+    "checked": "2026-12-28",
+    "price": 106.88,
+    "usual": 157.98,
+    "low": 106.88,
     "low_days": 365
   }
 ]

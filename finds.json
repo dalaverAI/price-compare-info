@@ -73,7 +73,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 297.79,
-    "usual": 215.89,
+    "usual": 216.37,
     "other_seller": true
   },
   {
@@ -404,7 +404,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 112.0
+    "usual": 112.41
   },
   {
     "category": "smarthome",
@@ -898,12 +898,13 @@
     "name": "Ring Cámara Plus con luces y enchufe (Spotlight Cam Plus), HD",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09K1HJLZK",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 69.99,
     "low_days": 365,
-    "price": 69.99,
-    "usual": 112.39
+    "price": 149.99,
+    "usual": 112.77,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -981,7 +982,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 71.74
+    "usual": 72.0
   },
   {
     "category": "smarthome",
@@ -1031,9 +1032,9 @@
     "checked": "2026-12-29",
     "low": 109.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 158.32,
-    "ended": "2026-12-29"
+    "usual": 158.32
   },
   {
     "category": "smarthome",
@@ -1046,7 +1047,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 219.99,
-    "usual": 164.71
+    "usual": 165.11
   },
   {
     "category": "smarthome",
@@ -1227,7 +1228,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 277.52,
-    "usual": 297.46,
+    "usual": 297.08,
     "other_seller": true
   },
   {
@@ -1303,7 +1304,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 608.31
+    "usual": 606.89
   },
   {
     "category": "networking",
@@ -1315,7 +1316,7 @@
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 80.36,
+    "usual": 80.15,
     "other_seller": true
   },
   {
@@ -1328,7 +1329,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 405.0
+    "usual": 403.75
   },
   {
     "category": "networking",
@@ -1657,7 +1658,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 115.42
+    "usual": 115.22
   },
   {
     "category": "music",
@@ -1983,7 +1984,7 @@
     "low": 53.05,
     "low_days": 365,
     "price": 53.05,
-    "usual": 81.94
+    "usual": 81.8
   },
   {
     "category": "garden",
@@ -2099,12 +2100,13 @@
     "name": "Greenworks G40HT61K2 Cortasetos a Batería, Cuchillas de Doble Acción 61 cm",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0797J6CJG",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 98.19,
     "low_days": 365,
-    "price": 98.97,
-    "usual": 164.63
+    "price": 190.45,
+    "usual": 160.82,
+    "ended": "2026-12-29"
   },
   {
     "category": "garden",
@@ -2113,10 +2115,10 @@
     "url": "https://www.amazon.es/dp/B06XVGHDVV",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 69.94,
+    "low": 67.72,
     "low_days": 365,
-    "price": 75.25,
-    "usual": 112.68
+    "price": 67.72,
+    "usual": 112.44
   },
   {
     "category": "laptops",
@@ -2127,8 +2129,8 @@
     "checked": "2026-12-29",
     "low": 735.53,
     "low_days": 365,
-    "price": 735.53,
-    "usual": 1216.83
+    "price": 738.65,
+    "usual": 1214.23
   },
   {
     "category": "sports",
@@ -2140,7 +2142,7 @@
     "low": 46.09,
     "low_days": 365,
     "price": 46.09,
-    "usual": 83.02,
+    "usual": 82.94,
     "other_seller": true
   },
   {
@@ -3381,7 +3383,7 @@
     "low": 75.08,
     "low_days": 365,
     "price": 75.64,
-    "usual": 110.71
+    "usual": 110.46
   },
   {
     "category": "beauty",
@@ -3441,7 +3443,7 @@
     "low": 223.44,
     "low_days": 365,
     "price": 239.99,
-    "usual": 344.16
+    "usual": 342.58
   },
   {
     "category": "beauty",
@@ -3641,7 +3643,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 171.39,
-    "usual": 151.56,
+    "usual": 108.29,
     "other_seller": true
   },
   {
@@ -3703,7 +3705,7 @@
     "low": 47.35,
     "low_days": 365,
     "price": 51.6,
-    "usual": 80.76
+    "usual": 80.6
   },
   {
     "category": "luggage",
@@ -3723,11 +3725,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09TRZQBX9",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 72.2,
     "low_days": 365,
     "price": 77.0,
-    "usual": 110.18
+    "usual": 106.55
   },
   {
     "category": "beauty",
@@ -3764,7 +3766,7 @@
     "low": 289.99,
     "low_days": 365,
     "price": 299.95,
-    "usual": 518.32
+    "usual": 460.32
   },
   {
     "category": "beauty",
@@ -3788,7 +3790,7 @@
     "low": 57.01,
     "low_days": 365,
     "price": 57.01,
-    "usual": 101.77
+    "usual": 101.41
   },
   {
     "category": "beauty",
@@ -3825,7 +3827,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 89.0,
-    "usual": 171.66
+    "usual": 171.2
   },
   {
     "category": "home",
@@ -3959,7 +3961,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 134.99
+    "usual": 134.73
   },
   {
     "category": "designer",
@@ -4043,7 +4045,7 @@
     "low": 224.0,
     "low_days": 365,
     "price": 224.0,
-    "usual": 438.5,
+    "usual": 437.34,
     "other_seller": true
   },
   {
@@ -4179,7 +4181,7 @@
     "low": 349.95,
     "low_days": 365,
     "price": 349.95,
-    "usual": 508.78
+    "usual": 507.46
   },
   {
     "category": "beauty",
@@ -4416,8 +4418,7 @@
     "low_days": 365,
     "price": 412.99,
     "usual": 679.0,
-    "other_seller": true,
-    "best": true
+    "other_seller": true
   },
   {
     "category": "laptops",
@@ -4555,7 +4556,7 @@
     "low": 68.77,
     "low_days": 365,
     "price": 68.77,
-    "usual": 128.43
+    "usual": 126.61
   },
   {
     "category": "designer",
@@ -4643,7 +4644,7 @@
     "low": 36.3,
     "low_days": 365,
     "price": 36.3,
-    "usual": 55.76
+    "usual": 51.72
   },
   {
     "category": "beauty",
@@ -4693,7 +4694,7 @@
     "low": 74.99,
     "low_days": 365,
     "price": 74.99,
-    "usual": 111.65
+    "usual": 111.37
   },
   {
     "category": "beauty",
@@ -4742,7 +4743,7 @@
     "low": 190.8,
     "low_days": 365,
     "price": 190.8,
-    "usual": 283.13,
+    "usual": 282.58,
     "other_seller": true
   },
   {
@@ -4803,7 +4804,7 @@
     "low": 47.88,
     "low_days": 365,
     "price": 47.88,
-    "usual": 70.38
+    "usual": 70.21
   },
   {
     "category": "perfumes",
@@ -4816,7 +4817,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 61.0,
-    "usual": 56.22
+    "usual": 54.5
   },
   {
     "category": "designer",
@@ -4916,7 +4917,7 @@
     "low": 155.67,
     "low_days": 365,
     "price": 155.67,
-    "usual": 224.03
+    "usual": 223.5
   },
   {
     "category": "tv",
@@ -5117,7 +5118,7 @@
     "low": 45.03,
     "low_days": 365,
     "price": 50.34,
-    "usual": 72.5,
+    "usual": 72.28,
     "other_seller": true
   },
   {
@@ -5142,7 +5143,7 @@
     "low": 49.42,
     "low_days": 365,
     "price": 56.21,
-    "usual": 102.45,
+    "usual": 102.06,
     "other_seller": true
   },
   {
@@ -5168,7 +5169,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 129.3,
-    "usual": 150.26
+    "usual": 150.11
   },
   {
     "category": "designer",
@@ -5191,8 +5192,8 @@
     "checked": "2026-12-29",
     "low": 71.49,
     "low_days": 365,
-    "price": 74.99,
-    "usual": 138.21
+    "price": 71.49,
+    "usual": 137.85
   },
   {
     "category": "ski",
@@ -5316,7 +5317,7 @@
     "low": 79.23,
     "low_days": 365,
     "price": 82.64,
-    "usual": 136.59,
+    "usual": 109.33,
     "other_seller": true
   },
   {
@@ -5329,7 +5330,7 @@
     "low": 87.58,
     "low_days": 365,
     "price": 92.69,
-    "usual": 143.7,
+    "usual": 120.35,
     "other_seller": true
   },
   {
@@ -5343,7 +5344,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 199.0,
-    "usual": 189.05
+    "usual": 188.99
   },
   {
     "category": "designer",
@@ -5406,7 +5407,7 @@
     "low": 104.54,
     "low_days": 365,
     "price": 104.54,
-    "usual": 152.5
+    "usual": 152.0
   },
   {
     "category": "designer",
@@ -6147,7 +6148,7 @@
     "low": 132.3,
     "low_days": 365,
     "price": 132.3,
-    "usual": 191.53
+    "usual": 191.17
   },
   {
     "category": "designer",
@@ -6171,7 +6172,7 @@
     "low": 45.0,
     "low_days": 365,
     "price": 45.0,
-    "usual": 83.18
+    "usual": 79.82
   },
   {
     "category": "ski",
@@ -6589,7 +6590,7 @@
     "low": 25.65,
     "low_days": 365,
     "price": 25.65,
-    "usual": 42.94
+    "usual": 42.76
   },
   {
     "category": "wine",
@@ -6626,7 +6627,7 @@
     "low": 39.86,
     "low_days": 365,
     "price": 39.86,
-    "usual": 66.02
+    "usual": 65.73
   },
   {
     "category": "wine",
@@ -6663,7 +6664,7 @@
     "low": 405.98,
     "low_days": 365,
     "price": 405.98,
-    "usual": 630.29,
+    "usual": 628.96,
     "other_seller": true
   },
   {
@@ -6700,7 +6701,7 @@
     "low": 37.97,
     "low_days": 365,
     "price": 37.97,
-    "usual": 54.65,
+    "usual": 54.56,
     "other_seller": true
   },
   {
@@ -6712,9 +6713,9 @@
     "checked": "2026-12-29",
     "low": 40.63,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 40.63,
-    "usual": 40.62,
-    "ended": "2026-12-29"
+    "usual": 40.62
   },
   {
     "category": "tv",
@@ -7243,19 +7244,20 @@
     "low": 64.8,
     "low_days": 365,
     "price": 69.51,
-    "usual": 105.36
+    "usual": 103.78
   },
   {
     "category": "designer",
     "name": "Armani Exchange Montre pour Homme en Acier Inoxydable Noir 44 mm AX1971",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GD5PKXRC",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 124.5,
     "low_days": 365,
     "price": 125.0,
-    "usual": 178.67
+    "usual": 128.77,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -7266,8 +7268,8 @@
     "checked": "2026-12-29",
     "low": 76.95,
     "low_days": 365,
-    "price": 76.95,
-    "usual": 160.08
+    "price": 110.95,
+    "usual": 142.26
   },
   {
     "category": "designer",
@@ -7292,7 +7294,7 @@
     "low": 126.64,
     "low_days": 365,
     "price": 126.64,
-    "usual": 190.4,
+    "usual": 189.93,
     "other_seller": true
   },
   {
@@ -7305,7 +7307,7 @@
     "low": 70.36,
     "low_days": 365,
     "price": 87.95,
-    "usual": 127.43
+    "usual": 127.23
   },
   {
     "category": "pcparts",
@@ -7733,10 +7735,10 @@
     "url": "https://www.amazon.fr/dp/B008EHZV5K",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 111.57,
-    "usual": 179.97,
     "low": 108.72,
-    "low_days": 365
+    "low_days": 365,
+    "price": 111.57,
+    "usual": 179.97
   },
   {
     "category": "luggage",
@@ -7745,10 +7747,10 @@
     "url": "https://www.amazon.es/dp/B0CWVKQ1LN",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 57.0,
-    "usual": 89.66,
     "low": 57.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 57.0,
+    "usual": 89.66
   },
   {
     "category": "designer",
@@ -7757,9 +7759,82 @@
     "url": "https://www.amazon.es/dp/B0GGBH7BPC",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 47.93,
-    "usual": 105.74,
     "low": 47.93,
+    "low_days": 365,
+    "price": 47.93,
+    "usual": 105.74
+  },
+  {
+    "category": "tablets",
+    "name": "Samsung Galaxy S10 FE+ AI-Tablet, Android Tablet, 128 GB Speicher, 8 GB RAM, 33",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0DZJ3TBSV",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 385.0,
+    "usual": 680.5,
+    "low": 385.0,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "ski",
+    "name": "Nitro Snowboards Herren Venture TLS",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0D92FFFBQ",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 162.84,
+    "usual": 275.11,
+    "low": 162.84,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "K2 BCA Touring-Skiskin BCA HYBRID Skin, Black, 23E2013",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0BCKQYDBZ",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 72.33,
+    "usual": 120.03,
+    "low": 68.46,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Nitro Herren EL Mejor TLS+ All Mountain Freeride Freestyle Highend Premium",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0D9BFBN7Q",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 223.72,
+    "usual": 361.65,
+    "low": 223.72,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "POC Skull Dura Jr casco da sci junior FIS da gara con Race Lock",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GJTB67Z5",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 118.91,
+    "usual": 179.64,
+    "low": 118.91,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Fischer XC POWER WS Scarponi da sci di fondo per uomo e donna Mis. 37 Nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0B3C62BFD",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 63.18,
+    "usual": 95.23,
+    "low": 63.18,
     "low_days": 365
   }
 ]

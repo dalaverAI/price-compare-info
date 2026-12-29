@@ -65,6 +65,11 @@ def short(title):
 def describe(product):
     stats = product["stats"]
     price, usual = stats["current"][NEW], stats["avg90"][NEW]
+    # While Amazon is out of stock, another seller's far higher price counts as "new": never call more than
+    # Amazon's own usual price the usual price
+    shop = (stats.get("avg365") or [-1])[AMAZON]
+    if shop > 0 and usual > 0:
+        usual = min(usual, shop)
     low = ((stats.get("minInInterval") or [None, None])[NEW] or [0, 0])[1]
     return {
         "title": product.get("title") or "", "type": product.get("type") or "", "family": product.get("parentAsin") or product["asin"],

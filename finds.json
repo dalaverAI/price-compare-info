@@ -301,8 +301,8 @@
     "checked": "2026-12-29",
     "low": 665.84,
     "low_days": 365,
-    "price": 666.0,
-    "usual": 997.71
+    "price": 703.7,
+    "usual": 996.77
   },
   {
     "category": "smarthome",
@@ -569,12 +569,13 @@
     "name": "Amazon Echo Spot, Blu",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C2RSJHS6",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 44.99,
     "low_days": 365,
-    "price": 44.99,
-    "usual": 81.06
+    "price": 119.99,
+    "usual": 81.18,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -943,12 +944,13 @@
     "name": "Amazon Echo Show 8 (ultimo modello), Schermo HD da 8,7\", Bianco ghiaccio",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DTQWYZFF",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 109.0,
     "low_days": 365,
-    "price": 109.0,
-    "usual": 163.34
+    "price": 219.9,
+    "usual": 163.56,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -1227,7 +1229,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 87.06
+    "usual": 86.92
   },
   {
     "category": "networking",
@@ -1314,7 +1316,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 190.99,
-    "usual": 327.19,
+    "usual": 326.24,
     "other_seller": true
   },
   {
@@ -1440,10 +1442,10 @@
     "url": "https://www.amazon.de/dp/B0G2XDNSQ1",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 65.44,
+    "low": 58.9,
     "low_days": 365,
-    "price": 65.44,
-    "usual": 109.5
+    "price": 58.9,
+    "usual": 109.37
   },
   {
     "category": "pcparts",
@@ -1554,11 +1556,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0CH5SRLZN",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 125.14
+    "usual": 124.8
   },
   {
     "category": "pcparts",
@@ -1731,7 +1733,7 @@
     "low": 153.5,
     "low_days": 365,
     "price": 153.5,
-    "usual": 223.01
+    "usual": 222.56
   },
   {
     "category": "music",
@@ -1905,7 +1907,7 @@
     "low": 63.48,
     "low_days": 365,
     "price": 63.48,
-    "usual": 103.21,
+    "usual": 102.98,
     "other_seller": true
   },
   {
@@ -2291,7 +2293,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 207.92
+    "usual": 207.38
   },
   {
     "category": "sports",
@@ -2317,7 +2319,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 82.55,
-    "usual": 87.15,
+    "usual": 87.08,
     "other_seller": true
   },
   {
@@ -2426,7 +2428,7 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CP18XF4Z",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 144.99,
     "low_days": 365,
     "ended": "2026-12-27"
@@ -2454,7 +2456,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 200.38,
+    "usual": 200.05,
     "other_seller": true
   },
   {
@@ -2501,13 +2503,12 @@
     "name": "uvex Finale Light 2.0, Casco City Seguro Unisex, Incluye luz LED",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B08FC3BXW8",
-    "deal": false,
+    "deal": true,
     "checked": "2026-12-29",
     "low": 45.68,
     "low_days": 365,
-    "ended": "2026-12-28",
-    "price": 161.73,
-    "usual": 97.16
+    "price": 52.3,
+    "usual": 97.38
   },
   {
     "category": "whisky",
@@ -2544,7 +2545,7 @@
     "low": 148.34,
     "low_days": 365,
     "price": 161.69,
-    "usual": 254.69
+    "usual": 254.17
   },
   {
     "category": "whisky",
@@ -2671,7 +2672,7 @@
     "low": 50.95,
     "low_days": 365,
     "price": 50.95,
-    "usual": 115.84
+    "usual": 115.44
   },
   {
     "category": "ski",
@@ -2770,7 +2771,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 127.3
+    "usual": 126.98
   },
   {
     "category": "luggage",
@@ -2782,7 +2783,7 @@
     "low": 46.12,
     "low_days": 365,
     "price": 46.12,
-    "usual": 81.24
+    "usual": 81.07
   },
   {
     "category": "luggage",
@@ -2905,7 +2906,7 @@
     "low": 44.8,
     "low_days": 365,
     "price": 47.58,
-    "usual": 70.12,
+    "usual": 69.98,
     "other_seller": true
   },
   {
@@ -2918,7 +2919,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 188.44
+    "usual": 187.95
   },
   {
     "category": "beauty",
@@ -2980,7 +2981,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 65.8
+    "usual": 65.78
   },
   {
     "category": "beauty",
@@ -3031,7 +3032,7 @@
     "low": 229.9,
     "low_days": 365,
     "price": 229.9,
-    "usual": 351.41
+    "usual": 350.27
   },
   {
     "category": "sports",
@@ -4194,7 +4195,7 @@
     "low": 188.99,
     "low_days": 365,
     "price": 188.99,
-    "usual": 270.42
+    "usual": 269.96
   },
   {
     "category": "beauty",
@@ -4256,7 +4257,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 59.99,
-    "usual": 111.75
+    "usual": 111.55
   },
   {
     "category": "beauty",
@@ -5571,7 +5572,7 @@
     "low": 67.16,
     "low_days": 365,
     "price": 81.78,
-    "usual": 140.6,
+    "usual": 140.16,
     "other_seller": true
   },
   {
@@ -5597,7 +5598,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 160.17,
+    "usual": 159.76,
     "other_seller": true
   },
   {
@@ -5646,7 +5647,7 @@
     "low": 203.81,
     "low_days": 365,
     "price": 211.89,
-    "usual": 328.73
+    "usual": 327.92
   },
   {
     "category": "luggage",
@@ -5658,7 +5659,7 @@
     "low": 33.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 81.86,
+    "usual": 81.74,
     "best": true
   },
   {
@@ -5671,7 +5672,7 @@
     "low": 56.04,
     "low_days": 365,
     "price": 70.0,
-    "usual": 94.96
+    "usual": 94.75
   },
   {
     "category": "beauty",
@@ -5682,9 +5683,9 @@
     "checked": "2026-12-29",
     "low": 44.34,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 63.74,
-    "usual": 66.67,
-    "ended": "2026-12-29"
+    "usual": 66.67
   },
   {
     "category": "perfumes",
@@ -5708,7 +5709,7 @@
     "low": 77.65,
     "low_days": 365,
     "price": 77.65,
-    "usual": 137.83,
+    "usual": 137.49,
     "other_seller": true
   },
   {
@@ -5780,24 +5781,25 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DDX3HT3D",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 104.13
+    "usual": 103.77
   },
   {
     "category": "designer",
     "name": "Citizen Reloj Casual NJ0150-56Z, Plata, Talla única, Pulsera",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DJ95N7HF",
-    "deal": true,
-    "checked": "2026-12-28",
+    "deal": false,
+    "checked": "2026-12-29",
     "low": 214.53,
     "low_days": 365,
-    "price": 215.1,
-    "usual": 319.04,
-    "other_seller": true
+    "price": 312.44,
+    "usual": 318.6,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -5871,7 +5873,7 @@
     "low": 58.7,
     "low_days": 365,
     "price": 73.25,
-    "usual": 125.19
+    "usual": 124.94
   },
   {
     "category": "designer",
@@ -6223,9 +6225,9 @@
     "checked": "2026-12-29",
     "low": 77.5,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 133.99,
-    "usual": 129.53,
-    "ended": "2026-12-29"
+    "usual": 129.53
   },
   {
     "category": "ski",
@@ -6321,10 +6323,10 @@
     "url": "https://www.amazon.de/dp/B0GH9KQC5Y",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 81.39,
+    "low": 73.25,
     "low_days": 365,
-    "price": 81.39,
-    "usual": 126.79
+    "price": 73.25,
+    "usual": 126.2
   },
   {
     "category": "beauty",
@@ -6336,8 +6338,8 @@
     "low": 35.98,
     "low_days": 365,
     "ended": "2026-12-29",
-    "price": 117.99,
-    "usual": 65.54,
+    "price": 68.0,
+    "usual": 65.82,
     "other_seller": true
   },
   {
@@ -6364,7 +6366,7 @@
     "low": 50.4,
     "low_days": 365,
     "price": 50.9,
-    "usual": 74.59,
+    "usual": 74.38,
     "other_seller": true
   },
   {
@@ -6401,7 +6403,7 @@
     "low": 55.99,
     "low_days": 365,
     "price": 56.99,
-    "usual": 82.87
+    "usual": 82.68
   },
   {
     "category": "networking",
@@ -6825,10 +6827,10 @@
     "checked": "2026-12-29",
     "low": 65.18,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 107.94,
     "usual": 99.65,
-    "other_seller": true,
-    "ended": "2026-12-29"
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -6865,7 +6867,7 @@
     "low": 60.87,
     "low_days": 365,
     "price": 61.48,
-    "usual": 96.99
+    "usual": 96.78
   },
   {
     "category": "sports",
@@ -6877,7 +6879,7 @@
     "low": 93.99,
     "low_days": 365,
     "price": 93.99,
-    "usual": 146.24
+    "usual": 145.99
   },
   {
     "category": "sports",
@@ -6901,7 +6903,7 @@
     "low": 71.91,
     "low_days": 365,
     "price": 71.91,
-    "usual": 108.89
+    "usual": 108.69
   },
   {
     "category": "sports",
@@ -6913,7 +6915,7 @@
     "low": 126.99,
     "low_days": 365,
     "price": 137.68,
-    "usual": 205.56,
+    "usual": 205.15,
     "other_seller": true
   },
   {
@@ -6938,7 +6940,7 @@
     "low": 134.43,
     "low_days": 365,
     "price": 134.65,
-    "usual": 231.08
+    "usual": 230.52
   },
   {
     "category": "designer",
@@ -6950,7 +6952,7 @@
     "low": 86.5,
     "low_days": 365,
     "price": 86.5,
-    "usual": 125.35
+    "usual": 125.08
   },
   {
     "category": "designer",
@@ -7340,11 +7342,11 @@
     "url": "https://www.amazon.fr/dp/B09QFMXC5K",
     "deal": true,
     "checked": "2026-12-29",
+    "low": 70.8,
+    "low_days": 365,
     "price": 72.02,
     "usual": 107.87,
-    "other_seller": true,
-    "low": 70.8,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "kids",
@@ -7353,11 +7355,11 @@
     "url": "https://www.amazon.es/dp/B09QFMXC5K",
     "deal": true,
     "checked": "2026-12-29",
+    "low": 65.01,
+    "low_days": 365,
     "price": 71.91,
     "usual": 110.2,
-    "other_seller": true,
-    "low": 65.01,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "ski",
@@ -7366,10 +7368,10 @@
     "url": "https://www.amazon.fr/dp/B0C575Y3P4",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 110.99,
-    "usual": 169.83,
     "low": 110.95,
-    "low_days": 365
+    "low_days": 365,
+    "price": 110.99,
+    "usual": 169.83
   },
   {
     "category": "ski",
@@ -7378,10 +7380,10 @@
     "url": "https://www.amazon.es/dp/B0FPGFRHYC",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 316.66,
-    "usual": 454.19,
     "low": 162.2,
-    "low_days": 365
+    "low_days": 365,
+    "price": 316.66,
+    "usual": 454.19
   },
   {
     "category": "whisky",
@@ -7390,9 +7392,143 @@
     "url": "https://www.amazon.es/dp/B002EPBL2K",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 74.15,
-    "usual": 125.73,
     "low": 74.15,
+    "low_days": 365,
+    "price": 74.15,
+    "usual": 125.73
+  },
+  {
+    "category": "tools",
+    "name": "Makita DHP 458 RF1J - Trapano avvitatore a percussione a batteria da 18 V + 1",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07L9FGMXL",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 247.08,
+    "usual": 355.18,
+    "other_seller": true,
+    "low": 247.08,
+    "low_days": 365
+  },
+  {
+    "category": "tv",
+    "name": "Acer Proiettore PD1810ic, 1000 Lumen",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0GZHBH65F",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 375.89,
+    "usual": 540.17,
+    "low": 375.89,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "HEAD Extreme Pro 2026 Racchette da padel 403g Unisex nero",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0H82BHJ41",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 155.9,
+    "usual": 227.64,
+    "other_seller": true,
+    "low": 155.9,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Thule Chasm 70l 70 L Reisetasche",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GH4P6TDR",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 84.97,
+    "usual": 126.98,
+    "low": 84.97,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck MELLOW LEATHER CROSSOVER",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FXMZX8T7",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 41.49,
+    "usual": 92.71,
+    "low": 41.49,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck MELLOW LEATHER BACKPACK",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FXN2RJLK",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 102.03,
+    "usual": 174.96,
+    "low": 102.03,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "MD20 BACKPACK",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D1YBW637",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 67.93,
+    "usual": 104.3,
+    "low": 67.93,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck, MELLOW LEATHER BACKPACK Donna, Taglia Unica",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FXN27TWC",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 109.36,
+    "usual": 163.88,
+    "low": 109.36,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "MD20 BACKPACK",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D1YF7DY5",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 77.69,
+    "usual": 114.59,
+    "low": 77.69,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "MD20 CROSSOVER",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D1YD5PTB",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 67.38,
+    "usual": 98.75,
+    "low": 66.69,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "HUNTER SLIDE",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0D1YDRM4W",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 56.17,
+    "usual": 81.44,
+    "low": 51.19,
     "low_days": 365
   }
 ]

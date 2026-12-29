@@ -86,7 +86,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 214.24,
-    "usual": 319.07
+    "usual": 318.44
   },
   {
     "category": "home",
@@ -124,7 +124,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 259.54,
+    "usual": 258.76,
     "other_seller": true,
     "best": true
   },
@@ -348,12 +348,13 @@
     "name": "Ring Außenkamera Plus 2K (neueste Gen.), Power-over-Ethernet",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DX8B9K9S",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 64.99,
     "low_days": 365,
-    "price": 64.99,
-    "usual": 117.98
+    "price": 169.99,
+    "usual": 118.4,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -376,9 +377,9 @@
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 86.49,
-    "ended": "2026-12-29"
+    "usual": 86.49
   },
   {
     "category": "smarthome",
@@ -439,9 +440,9 @@
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.44,
-    "ended": "2026-12-29"
+    "usual": 76.44
   },
   {
     "category": "smarthome",
@@ -567,9 +568,9 @@
     "checked": "2026-12-29",
     "low": 86.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 174.08,
-    "ended": "2026-12-29"
+    "usual": 174.08
   },
   {
     "category": "smarthome",
@@ -721,9 +722,9 @@
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 85.98,
-    "ended": "2026-12-29"
+    "usual": 85.98
   },
   {
     "category": "smarthome",
@@ -734,9 +735,9 @@
     "checked": "2026-12-29",
     "low": 54.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 91.91,
-    "ended": "2026-12-29"
+    "usual": 91.91
   },
   {
     "category": "smarthome",
@@ -756,12 +757,13 @@
     "name": "Amazon Fire TV Stick 4K Max (nouvelle génération)",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0CW4HD359",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 47.99,
     "low_days": 365,
-    "price": 53.99,
-    "usual": 85.66
+    "price": 114.99,
+    "usual": 79.71,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -774,7 +776,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.63
+    "usual": 76.89
   },
   {
     "category": "smarthome",
@@ -938,9 +940,9 @@
     "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 138.19,
-    "ended": "2026-12-29"
+    "usual": 138.19
   },
   {
     "category": "smarthome",
@@ -1128,12 +1130,13 @@
     "name": "Ring Videotimbre 2K Plus con batería (última gen.)",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0F6436L5P",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
-    "price": 89.99,
-    "usual": 137.69
+    "price": 179.99,
+    "usual": 138.05,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -1144,9 +1147,9 @@
     "checked": "2026-12-29",
     "low": 47.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 71.91,
-    "ended": "2026-12-29"
+    "usual": 71.91
   },
   {
     "category": "smarthome",
@@ -1209,7 +1212,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 148.38,
-    "usual": 137.23,
+    "usual": 137.17,
     "other_seller": true
   },
   {
@@ -1236,7 +1239,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 62.6,
+    "usual": 62.3,
     "other_seller": true
   },
   {
@@ -1362,7 +1365,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 75.76,
+    "usual": 75.62,
     "other_seller": true
   },
   {
@@ -1803,7 +1806,7 @@
     "low": 200.7,
     "low_days": 365,
     "price": 200.7,
-    "usual": 284.7
+    "usual": 284.1
   },
   {
     "category": "music",
@@ -1917,7 +1920,7 @@
     "low": 56.95,
     "low_days": 365,
     "price": 58.03,
-    "usual": 83.18
+    "usual": 83.05
   },
   {
     "category": "garden",
@@ -2051,7 +2054,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 103.61
+    "usual": 103.39
   },
   {
     "category": "garden",
@@ -2441,7 +2444,7 @@
     "low": 79.95,
     "low_days": 365,
     "price": 79.95,
-    "usual": 115.66,
+    "usual": 115.41,
     "other_seller": true
   },
   {
@@ -2486,12 +2489,13 @@
     "name": "Taylormade Sac de Golf FlexTech Crossover avec Support",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GH233457",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 169.48,
     "low_days": 365,
-    "price": 169.48,
-    "usual": 277.83
+    "price": 300.0,
+    "usual": 277.26,
+    "ended": "2026-12-29"
   },
   {
     "category": "sports",
@@ -2542,7 +2546,7 @@
     "low": 47.76,
     "low_days": 365,
     "price": 52.47,
-    "usual": 82.11
+    "usual": 77.98
   },
   {
     "category": "whisky",
@@ -2575,11 +2579,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B06WLGVV1F",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 37.42,
     "low_days": 365,
     "price": 37.42,
-    "usual": 56.14
+    "usual": 55.92
   },
   {
     "category": "whisky",
@@ -2617,7 +2621,7 @@
     "low": 43.43,
     "low_days": 365,
     "price": 49.37,
-    "usual": 70.55
+    "usual": 69.48
   },
   {
     "category": "tools",
@@ -3131,7 +3135,7 @@
     "low": 56.75,
     "low_days": 365,
     "price": 64.2,
-    "usual": 102.32
+    "usual": 101.98
   },
   {
     "category": "sports",
@@ -3164,12 +3168,13 @@
     "name": "Deuter Trans Alpine Pro 26 SL mochila de ciclismo para mujer",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0D5R5RPWM",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
-    "low": 75.55,
+    "low": 68.0,
     "low_days": 365,
-    "price": 75.55,
-    "usual": 115.15
+    "price": 177.9,
+    "usual": 114.91,
+    "ended": "2026-12-29"
   },
   {
     "category": "sports",
@@ -3229,7 +3234,7 @@
     "low": 106.0,
     "low_days": 365,
     "price": 114.4,
-    "usual": 150.4
+    "usual": 149.99
   },
   {
     "category": "beauty",
@@ -3241,7 +3246,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 544.92
+    "usual": 543.1
   },
   {
     "category": "beauty",
@@ -3278,7 +3283,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 50.43
+    "usual": 50.32
   },
   {
     "category": "beauty",
@@ -3290,7 +3295,7 @@
     "low": 159.93,
     "low_days": 365,
     "price": 159.93,
-    "usual": 250.54
+    "usual": 247.3
   },
   {
     "category": "beauty",
@@ -3314,7 +3319,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 73.19,
+    "usual": 72.97,
     "other_seller": true
   },
   {
@@ -3387,7 +3392,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.33
+    "usual": 59.28
   },
   {
     "category": "beauty",
@@ -3459,7 +3464,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 85.87,
+    "usual": 85.72,
     "other_seller": true
   },
   {
@@ -3517,12 +3522,13 @@
     "name": "Chanel BLEU edp spray twist & spray 3 refills, 20 ml",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B08R3W7BF4",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 99.57,
     "low_days": 365,
     "price": 99.57,
-    "usual": 148.24
+    "usual": 113.2,
+    "ended": "2026-12-29"
   },
   {
     "category": "perfumes",
@@ -3560,7 +3566,7 @@
     "low": 47.63,
     "low_days": 365,
     "price": 51.08,
-    "usual": 74.15
+    "usual": 74.06
   },
   {
     "category": "designer",
@@ -3647,7 +3653,7 @@
     "low": 97.95,
     "low_days": 365,
     "price": 97.95,
-    "usual": 151.63
+    "usual": 150.81
   },
   {
     "category": "luggage",
@@ -3659,7 +3665,7 @@
     "low": 64.98,
     "low_days": 365,
     "price": 64.98,
-    "usual": 110.32,
+    "usual": 110.08,
     "other_seller": true
   },
   {
@@ -3672,7 +3678,7 @@
     "low": 78.22,
     "low_days": 365,
     "price": 79.0,
-    "usual": 127.04
+    "usual": 126.69
   },
   {
     "category": "luggage",
@@ -3684,7 +3690,7 @@
     "low": 89.95,
     "low_days": 365,
     "price": 95.94,
-    "usual": 150.41
+    "usual": 149.89
   },
   {
     "category": "luggage",
@@ -3769,7 +3775,7 @@
     "low": 315.03,
     "low_days": 365,
     "price": 315.03,
-    "usual": 534.44
+    "usual": 533.42
   },
   {
     "category": "beauty",
@@ -4473,7 +4479,7 @@
     "low": 159.95,
     "low_days": 365,
     "price": 159.95,
-    "usual": 228.99,
+    "usual": 228.39,
     "other_seller": true
   },
   {
@@ -4623,7 +4629,7 @@
     "low": 84.46,
     "low_days": 365,
     "price": 84.46,
-    "usual": 129.93,
+    "usual": 129.67,
     "other_seller": true
   },
   {
@@ -4983,7 +4989,7 @@
     "low": 261.0,
     "low_days": 365,
     "price": 261.0,
-    "usual": 382.01
+    "usual": 381.3
   },
   {
     "category": "kids",
@@ -4994,10 +5000,10 @@
     "checked": "2026-12-29",
     "low": 26.29,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 61.59,
     "usual": 50.1,
-    "other_seller": true,
-    "ended": "2026-12-29"
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -5016,12 +5022,13 @@
     "name": "Diesel Orologio Cronografo Quarzo Uomo con Cinturino in Acciaio Inossidabile",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B00B8EAYJ4",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 145.0,
     "low_days": 365,
-    "price": 150.0,
-    "usual": 240.69
+    "price": 197.69,
+    "usual": 219.44,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -5045,7 +5052,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 129.84,
+    "usual": 129.48,
     "other_seller": true
   },
   {
@@ -5143,11 +5150,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GWVD2G9D",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 71.48,
     "low_days": 365,
-    "price": 71.48,
-    "usual": 107.03
+    "price": 80.7,
+    "usual": 106.86
   },
   {
     "category": "designer",
@@ -5197,7 +5204,7 @@
     "low": 82.9,
     "low_days": 365,
     "price": 82.9,
-    "usual": 125.84,
+    "usual": 125.45,
     "other_seller": true
   },
   {
@@ -5247,8 +5254,8 @@
     "low": 49.7,
     "low_days": 365,
     "ended": "2026-12-29",
-    "price": 75.77,
-    "usual": 74.86
+    "price": 75.81,
+    "usual": 74.84
   },
   {
     "category": "ski",
@@ -5946,7 +5953,7 @@
     "low": 70.4,
     "low_days": 365,
     "price": 70.4,
-    "usual": 363.08,
+    "usual": 358.48,
     "other_seller": true,
     "best": true
   },
@@ -6514,9 +6521,9 @@
     "checked": "2026-12-29",
     "low": 1036.4,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 1890.81,
-    "usual": 1726.78,
-    "ended": "2026-12-29"
+    "usual": 1726.78
   },
   {
     "category": "cameras",
@@ -6527,10 +6534,10 @@
     "checked": "2026-12-29",
     "low": 825.9,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 1433.0,
     "usual": 1356.37,
-    "other_seller": true,
-    "ended": "2026-12-29"
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -6665,11 +6672,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FRSWJJ19",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 22.16,
     "low_days": 365,
     "price": 23.16,
-    "usual": 33.92
+    "usual": 33.82
   },
   {
     "category": "wine",
@@ -7136,7 +7143,7 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 540.54
+    "usual": 539.0
   },
   {
     "category": "perfumes",
@@ -7161,7 +7168,7 @@
     "low": 42.51,
     "low_days": 365,
     "price": 44.04,
-    "usual": 67.0,
+    "usual": 66.65,
     "other_seller": true
   },
   {
@@ -7169,13 +7176,11 @@
     "name": "Govee RGBIC TV Light Bars, Retroilluminazione WiFi con doppie perle LED",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C5ZW36QJ",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 39.99,
     "low_days": 365,
-    "price": 39.99,
-    "usual": 77.75,
-    "other_seller": true
+    "ended": "2026-12-29"
   },
   {
     "category": "networking",
@@ -7187,7 +7192,7 @@
     "low": 52.48,
     "low_days": 365,
     "price": 58.11,
-    "usual": 98.08
+    "usual": 97.62
   },
   {
     "category": "networking",
@@ -7641,10 +7646,10 @@
     "url": "https://www.amazon.es/dp/B0752GDN4T",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 51.84,
-    "usual": 89.51,
     "low": 51.84,
-    "low_days": 365
+    "low_days": 365,
+    "price": 51.84,
+    "usual": 89.51
   },
   {
     "category": "sports",
@@ -7653,9 +7658,71 @@
     "url": "https://www.amazon.es/dp/B0F2DVBVV3",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 77.43,
-    "usual": 112.6,
     "low": 75.99,
+    "low_days": 365,
+    "price": 77.43,
+    "usual": 112.6
+  },
+  {
+    "category": "kids",
+    "name": "KidKraft Casa delle Bambole in Legno Ruota Panoramica con Accessori e Mobili",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B096YBLFRD",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 89.64,
+    "usual": 128.83,
+    "low": 89.64,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Stetson Hatteras Schirmmütze Ballonmütze Tweed meliert Mehrfarbig Damen und",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B005ZSFJJE",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 77.99,
+    "usual": 128.0,
+    "other_seller": true,
+    "low": 77.99,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Love Moschino BORSA A MANO",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0F9XGP14Q",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 87.39,
+    "usual": 149.48,
+    "low": 87.39,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Polo Ralph Lauren Berretto da Uomo Pc0483, Nero, Taglia Unica",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07SL6S3RZ",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 76.07,
+    "usual": 129.18,
+    "other_seller": true,
+    "low": 75.74,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Hugo Boss Orologio analogico da donna con cinturino in acciaio inox con",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0G348VR8C",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 164.63,
+    "usual": 236.08,
+    "low": 164.63,
     "low_days": 365
   }
 ]

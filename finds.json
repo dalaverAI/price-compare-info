@@ -6,7 +6,7 @@
     "name_de": "Samsung Galaxy Z Fold8, 1 TB, Weiß",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0H2WC8CH3",
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 1601.97,
     "low_days": 365,
     "photo": {
@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2337.03
+    "usual": 2337.07
   },
   {
     "category": "tablets",
@@ -211,7 +211,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 176.99,
-    "usual": 161.47,
+    "usual": 161.71,
     "other_seller": true
   },
   {
@@ -313,8 +313,8 @@
     "checked": "2026-12-29",
     "low": 31.99,
     "low_days": 365,
-    "price": 31.99,
-    "usual": 468.68,
+    "price": 39.99,
+    "usual": 464.23,
     "best": true
   },
   {
@@ -326,9 +326,9 @@
     "checked": "2026-12-29",
     "low": 86.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 168.33,
-    "ended": "2026-12-29"
+    "usual": 168.33
   },
   {
     "category": "smarthome",
@@ -364,7 +364,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 80.58
+    "usual": 80.55
   },
   {
     "category": "smarthome",
@@ -512,9 +512,9 @@
     "checked": "2026-12-29",
     "low": 115.0,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 173.21,
-    "ended": "2026-12-29"
+    "usual": 173.21
   },
   {
     "category": "smarthome",
@@ -523,22 +523,23 @@
     "url": "https://www.amazon.de/dp/B0CBNF2M6F",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 66.66,
+    "low": 63.47,
     "low_days": 365,
-    "price": 70.52,
-    "usual": 99.59
+    "price": 63.47,
+    "usual": 99.08
   },
   {
     "category": "smarthome",
     "name": "Ring Flutlichtkamera 2K (neueste Gen.), festverdrahtet",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FZPNJQVY",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 109.99,
     "low_days": 365,
-    "price": 109.99,
-    "usual": 156.09
+    "price": 199.99,
+    "usual": 156.24,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -655,10 +656,12 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GSH67WFW",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 59.99,
     "low_days": 365,
-    "ended": "2026-12-28"
+    "ended": "2026-12-28",
+    "price": 149.99,
+    "usual": 122.75
   },
   {
     "category": "smarthome",
@@ -669,9 +672,9 @@
     "checked": "2026-12-29",
     "low": 86.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 173.6,
-    "ended": "2026-12-29"
+    "usual": 173.6
   },
   {
     "category": "smarthome",
@@ -682,9 +685,9 @@
     "checked": "2026-12-29",
     "low": 64.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 159.99,
-    "usual": 118.46,
-    "ended": "2026-12-29"
+    "usual": 118.46
   },
   {
     "category": "smarthome",
@@ -832,9 +835,9 @@
     "checked": "2026-12-29",
     "low": 64.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 118.29,
-    "ended": "2026-12-29"
+    "usual": 118.29
   },
   {
     "category": "smarthome",
@@ -853,12 +856,13 @@
     "name": "Ring Mirilla digital 2K (Peephole Camera, última gen.), puerta 32,5-60 mm",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GGVW3BX9",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
-    "price": 49.99,
-    "usual": 86.5
+    "price": 99.99,
+    "usual": 86.6,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -869,8 +873,8 @@
     "checked": "2026-12-29",
     "low": 54.46,
     "low_days": 365,
-    "price": 54.46,
-    "usual": 89.7
+    "price": 54.99,
+    "usual": 89.65
   },
   {
     "category": "smarthome",
@@ -901,12 +905,13 @@
     "name": "Ring Videocitofono 2K Plus cablato (ultimo modello) con alimentatore",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F9CGS316",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
-    "price": 89.99,
-    "usual": 137.86
+    "price": 179.99,
+    "usual": 138.03,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -929,9 +934,9 @@
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.57,
-    "ended": "2026-12-29"
+    "usual": 76.57
   },
   {
     "category": "smarthome",
@@ -993,9 +998,9 @@
     "checked": "2026-12-29",
     "low": 164.0,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 237.69,
-    "ended": "2026-12-29"
+    "usual": 237.69
   },
   {
     "category": "smarthome",
@@ -1055,9 +1060,9 @@
     "checked": "2026-12-29",
     "low": 109.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 157.94,
-    "ended": "2026-12-29"
+    "usual": 157.94
   },
   {
     "category": "smarthome",
@@ -1370,10 +1375,10 @@
     "url": "https://www.amazon.es/dp/B0CSP3MCW4",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 106.5,
+    "low": 95.85,
     "low_days": 365,
-    "price": 106.5,
-    "usual": 171.05
+    "price": 95.85,
+    "usual": 170.7
   },
   {
     "category": "networking",
@@ -1397,8 +1402,8 @@
     "low": 47.36,
     "low_days": 365,
     "ended": "2026-12-29",
-    "price": 82.42,
-    "usual": 76.01,
+    "price": 82.41,
+    "usual": 76.0,
     "other_seller": true
   },
   {
@@ -1844,11 +1849,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B00VWILIZ0",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 74.83,
     "low_days": 365,
     "price": 77.92,
-    "usual": 110.51,
+    "usual": 110.19,
     "other_seller": true
   },
   {
@@ -2171,7 +2176,7 @@
     "low": 70.19,
     "low_days": 365,
     "price": 80.0,
-    "usual": 122.64,
+    "usual": 122.42,
     "other_seller": true
   },
   {
@@ -2196,7 +2201,7 @@
     "low": 299.0,
     "low_days": 365,
     "price": 299.0,
-    "usual": 450.66,
+    "usual": 449.68,
     "other_seller": true
   },
   {
@@ -2221,7 +2226,7 @@
     "low": 81.01,
     "low_days": 365,
     "price": 88.12,
-    "usual": 129.37,
+    "usual": 129.1,
     "other_seller": true
   },
   {
@@ -2234,7 +2239,7 @@
     "low": 92.8,
     "low_days": 365,
     "price": 92.8,
-    "usual": 136.32
+    "usual": 136.05
   },
   {
     "category": "sports",
@@ -2245,8 +2250,9 @@
     "checked": "2026-12-29",
     "low": 123.9,
     "low_days": 365,
-    "price": 124.9,
-    "usual": 175.64
+    "price": 123.9,
+    "usual": 175.25,
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -2432,7 +2438,7 @@
     "low": 38.43,
     "low_days": 365,
     "price": 44.43,
-    "usual": 83.66,
+    "usual": 83.59,
     "other_seller": true
   },
   {
@@ -2883,7 +2889,7 @@
     "low": 37.69,
     "low_days": 365,
     "price": 37.69,
-    "usual": 57.1,
+    "usual": 56.99,
     "other_seller": true
   },
   {
@@ -3856,7 +3862,7 @@
     "low": 72.19,
     "low_days": 365,
     "price": 72.19,
-    "usual": 120.17
+    "usual": 119.69
   },
   {
     "category": "designer",
@@ -3903,9 +3909,9 @@
     "checked": "2026-12-29",
     "low": 70.36,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 107.9,
-    "usual": 107.19,
-    "ended": "2026-12-29"
+    "usual": 107.19
   },
   {
     "category": "designer",
@@ -3928,8 +3934,8 @@
     "checked": "2026-12-29",
     "low": 74.59,
     "low_days": 365,
-    "price": 74.59,
-    "usual": 110.51
+    "price": 79.2,
+    "usual": 110.28
   },
   {
     "category": "designer",
@@ -3953,7 +3959,7 @@
     "low": 152.72,
     "low_days": 365,
     "price": 157.45,
-    "usual": 225.07
+    "usual": 224.2
   },
   {
     "category": "designer",
@@ -3989,7 +3995,7 @@
     "low": 159.78,
     "low_days": 365,
     "price": 163.03,
-    "usual": 231.4
+    "usual": 230.95
   },
   {
     "category": "designer",
@@ -4062,7 +4068,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 196.61
+    "usual": 196.33
   },
   {
     "category": "beauty",
@@ -4101,7 +4107,7 @@
     "low": 35.99,
     "low_days": 365,
     "price": 41.28,
-    "usual": 61.34
+    "usual": 61.18
   },
   {
     "category": "beauty",
@@ -4173,7 +4179,7 @@
     "low": 348.98,
     "low_days": 365,
     "price": 348.98,
-    "usual": 500.96
+    "usual": 500.18
   },
   {
     "category": "beauty",
@@ -4210,7 +4216,7 @@
     "low": 278.99,
     "low_days": 365,
     "price": 278.99,
-    "usual": 397.29
+    "usual": 396.35
   },
   {
     "category": "beauty",
@@ -4234,7 +4240,7 @@
     "low": 47.02,
     "low_days": 365,
     "price": 47.4,
-    "usual": 88.64,
+    "usual": 88.38,
     "other_seller": true
   },
   {
@@ -4278,13 +4284,14 @@
     "name": "TB 50 Cepillo eléctrico, 3 programas de limpieza para el cuidado dental",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CMD67T4M",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 37.23,
     "low_days": 365,
-    "price": 41.79,
-    "usual": 62.03,
-    "other_seller": true
+    "price": 71.22,
+    "usual": 61.95,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "beauty",
@@ -4296,8 +4303,9 @@
     "low": 29.99,
     "low_days": 365,
     "ended": "2026-12-29",
-    "price": 54.99,
-    "usual": 49.81
+    "price": 52.0,
+    "usual": 49.8,
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -4322,7 +4330,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 101.0,
-    "usual": 114.21
+    "usual": 113.85
   },
   {
     "category": "beauty",
@@ -4334,7 +4342,7 @@
     "low": 44.75,
     "low_days": 365,
     "price": 49.16,
-    "usual": 80.53,
+    "usual": 80.37,
     "other_seller": true
   },
   {
@@ -4355,11 +4363,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DJL3TY5D",
     "deal": true,
-    "checked": "2026-12-28",
-    "low": 3238.21,
+    "checked": "2026-12-29",
+    "low": 2914.39,
     "low_days": 365,
-    "price": 3238.21,
-    "usual": 5202.08
+    "price": 2914.39,
+    "usual": 5195.08
   },
   {
     "category": "tablets",
@@ -5448,7 +5456,7 @@
     "checked": "2026-12-29",
     "low": 163.19,
     "low_days": 365,
-    "price": 167.41,
+    "price": 166.91,
     "usual": 254.76
   },
   {
@@ -5469,11 +5477,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09SHLTF3R",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 360.35,
     "low_days": 365,
     "price": 373.65,
-    "usual": 641.46,
+    "usual": 640.0,
     "other_seller": true
   },
   {
@@ -5486,7 +5494,7 @@
     "low": 145.38,
     "low_days": 365,
     "price": 155.57,
-    "usual": 259.63
+    "usual": 259.21
   },
   {
     "category": "designer",
@@ -5498,7 +5506,7 @@
     "low": 214.82,
     "low_days": 365,
     "price": 217.98,
-    "usual": 359.94
+    "usual": 359.06
   },
   {
     "category": "designer",
@@ -5510,7 +5518,7 @@
     "low": 87.69,
     "low_days": 365,
     "price": 96.26,
-    "usual": 150.69
+    "usual": 150.06
   },
   {
     "category": "designer",
@@ -5523,7 +5531,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.3,
-    "usual": 141.64,
+    "usual": 141.7,
     "other_seller": true
   },
   {
@@ -5532,11 +5540,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B07G65557X",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 78.6,
     "low_days": 365,
     "price": 81.04,
-    "usual": 123.51
+    "usual": 123.24
   },
   {
     "category": "audio",
@@ -5573,7 +5581,7 @@
     "low": 117.49,
     "low_days": 365,
     "price": 135.0,
-    "usual": 231.63,
+    "usual": 230.88,
     "other_seller": true
   },
   {
@@ -5599,7 +5607,7 @@
     "low": 84.9,
     "low_days": 365,
     "price": 84.9,
-    "usual": 122.16
+    "usual": 122.02
   },
   {
     "category": "music",
@@ -5680,11 +5688,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B000GIL12C",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 140.87,
     "low_days": 365,
     "price": 140.87,
-    "usual": 219.28
+    "usual": 218.92
   },
   {
     "category": "designer",
@@ -6149,7 +6157,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 105.13,
+    "usual": 104.93,
     "other_seller": true
   },
   {
@@ -6174,7 +6182,7 @@
     "low": 116.5,
     "low_days": 365,
     "price": 116.5,
-    "usual": 172.34
+    "usual": 171.86
   },
   {
     "category": "smarthome",
@@ -6194,12 +6202,13 @@
     "name": "Quiksilver Play - Ski-Helm - Männer - M - Weiss.",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0G5ZSG9LT",
-    "deal": true,
-    "checked": "2026-12-28",
+    "deal": false,
+    "checked": "2026-12-29",
     "low": 50.0,
     "low_days": 365,
-    "price": 50.0,
-    "usual": 84.2
+    "price": 78.38,
+    "usual": 84.23,
+    "ended": "2026-12-29"
   },
   {
     "category": "ski",
@@ -6233,10 +6242,10 @@
     "url": "https://www.amazon.es/dp/B0CYZXMP8F",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 111.82,
+    "low": 100.64,
     "low_days": 365,
-    "price": 111.82,
-    "usual": 178.91
+    "price": 100.64,
+    "usual": 178.22
   },
   {
     "category": "ski",
@@ -6260,7 +6269,7 @@
     "low": 108.0,
     "low_days": 365,
     "price": 108.0,
-    "usual": 164.36
+    "usual": 164.0
   },
   {
     "category": "ski",
@@ -6697,10 +6706,10 @@
     "url": "https://www.amazon.fr/dp/B0BV2Q3BNB",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 55.72,
+    "low": 50.65,
     "low_days": 365,
-    "price": 55.72,
-    "usual": 81.05
+    "price": 50.65,
+    "usual": 80.87
   },
   {
     "category": "pcparts",
@@ -6712,7 +6721,7 @@
     "low": 94.57,
     "low_days": 365,
     "price": 104.89,
-    "usual": 150.17
+    "usual": 149.86
   },
   {
     "category": "music",
@@ -6738,7 +6747,7 @@
     "low": 99.83,
     "low_days": 365,
     "price": 99.83,
-    "usual": 154.06
+    "usual": 153.72
   },
   {
     "category": "luggage",
@@ -6750,7 +6759,7 @@
     "low": 60.87,
     "low_days": 365,
     "price": 60.87,
-    "usual": 96.16
+    "usual": 95.86
   },
   {
     "category": "luggage",
@@ -6786,8 +6795,8 @@
     "checked": "2026-12-29",
     "low": 356.13,
     "low_days": 365,
-    "price": 356.58,
-    "usual": 560.08
+    "price": 359.88,
+    "usual": 559.38
   },
   {
     "category": "beauty",
@@ -6798,8 +6807,8 @@
     "checked": "2026-12-29",
     "low": 99.99,
     "low_days": 365,
-    "price": 111.81,
-    "usual": 159.89,
+    "price": 111.92,
+    "usual": 159.57,
     "other_seller": true
   },
   {
@@ -7292,5 +7301,30 @@
     "low_days": 365,
     "price": 209.07,
     "usual": 304.14
+  },
+  {
+    "category": "kids",
+    "name": "LEGO 21190 Minecraft Das verlassene Dorf Set mit Spielzeug-Haus",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B09QFMXC5K",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 67.8,
+    "usual": 97.3,
+    "other_seller": true,
+    "low": 65.8,
+    "low_days": 365
+  },
+  {
+    "category": "garden",
+    "name": "Keter Emily Lounge Set, Mobili da Giardino Superficie Liscia con Divano 2 Posti",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B085B2S3MD",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 117.95,
+    "usual": 171.9,
+    "low": 103.49,
+    "low_days": 365
   }
 ]

@@ -159,7 +159,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DT1HKRG2",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 153.26,
     "low_days": 365,
     "ended": "2026-12-27"
@@ -396,7 +396,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GGVW3BX9",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
@@ -457,7 +457,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0G2D26DYL",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
@@ -481,7 +481,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0F9CGS316",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
@@ -577,7 +577,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F95PFKY4",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 86.99,
     "low_days": 365,
     "price": 86.99,
@@ -721,7 +721,7 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GGVW3BX9",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
@@ -924,7 +924,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F6436L5P",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
     "price": 89.99,
@@ -1119,7 +1119,7 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DMTVGZL3",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 47.99,
     "low_days": 365,
     "price": 47.99,
@@ -1245,11 +1245,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CSP3MCW4",
     "deal": true,
-    "checked": "2026-12-28",
-    "low": 96.68,
+    "checked": "2026-12-29",
+    "low": 87.01,
     "low_days": 365,
-    "price": 96.68,
-    "usual": 185.26,
+    "price": 87.01,
+    "usual": 184.82,
     "best": true
   },
   {
@@ -1346,12 +1346,12 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0D426CGKB",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 30.51,
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 150.58,
-    "usual": 79.49
+    "usual": 79.83
   },
   {
     "category": "networking",
@@ -1486,11 +1486,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DY1BYPHH",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 143.25,
+    "usual": 142.88,
     "other_seller": true
   },
   {
@@ -1525,11 +1525,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0BNT48TBZ",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 45.9,
     "low_days": 365,
     "price": 45.9,
-    "usual": 66.42,
+    "usual": 66.17,
     "other_seller": true
   },
   {
@@ -1848,12 +1848,12 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B07W9J1RXQ",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 211.62,
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 449.99,
-    "usual": 390.74
+    "usual": 390.75
   },
   {
     "category": "music",
@@ -1935,11 +1935,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CKFL4HQH",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 278.06,
+    "usual": 277.55,
     "other_seller": true
   },
   {
@@ -1960,11 +1960,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B07ZRXZKDH",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 52.1,
     "low_days": 365,
     "price": 57.89,
-    "usual": 83.39
+    "usual": 83.26
   },
   {
     "category": "garden",
@@ -2009,11 +2009,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B06X997WDQ",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 91.44,
     "low_days": 365,
-    "price": 94.71,
-    "usual": 151.3
+    "price": 96.22,
+    "usual": 151.01
   },
   {
     "category": "garden",
@@ -2606,12 +2606,14 @@
     "name": "Head Tour Sac pour Raquettes, Noir/Flamme, Taille M, Amazon Exclusive",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DJT3T9PM",
-    "deal": true,
-    "checked": "2026-12-28",
+    "deal": false,
+    "checked": "2026-12-29",
     "low": 51.3,
     "low_days": 365,
-    "price": 54.0,
-    "usual": 83.69
+    "price": 86.99,
+    "usual": 83.61,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "sports",
@@ -2809,11 +2811,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GHZ338HB",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 81.11
+    "usual": 80.91
   },
   {
     "category": "luggage",
@@ -2968,23 +2970,24 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GZPQ7YHG",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 159.2,
     "low_days": 365,
     "price": 171.95,
-    "usual": 290.64
+    "usual": 289.72
   },
   {
     "category": "beauty",
     "name": "Estée Lauder Revitalizing Supreme+ Night Power Bounce Cream, 30 ml",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FK5SJXSB",
-    "deal": true,
-    "checked": "2026-12-28",
+    "deal": false,
+    "checked": "2026-12-29",
     "low": 31.94,
     "low_days": 365,
-    "price": 31.94,
-    "usual": 56.9
+    "price": 48.46,
+    "usual": 56.84,
+    "ended": "2026-12-29"
   },
   {
     "category": "beauty",
@@ -3004,11 +3007,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CHMMT791",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.93
+    "usual": 76.8
   },
   {
     "category": "beauty",
@@ -3141,12 +3144,12 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DNCZ4SN7",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 170.09,
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 305.53,
-    "usual": 254.5,
+    "usual": 254.84,
     "other_seller": true
   },
   {
@@ -3179,11 +3182,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B071N9SXBK",
     "deal": true,
-    "checked": "2026-12-28",
-    "low": 285.84,
+    "checked": "2026-12-29",
+    "low": 268.65,
     "low_days": 365,
-    "price": 285.84,
-    "usual": 445.0
+    "price": 268.65,
+    "usual": 444.07
   },
   {
     "category": "sports",
@@ -3191,11 +3194,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B09M48SLPZ",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 928.24,
+    "usual": 926.49,
     "other_seller": true
   },
   {
@@ -3216,11 +3219,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09BDMR7CW",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 51.99,
     "low_days": 365,
     "price": 51.99,
-    "usual": 98.04
+    "usual": 97.83
   },
   {
     "category": "sports",
@@ -3338,11 +3341,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0CCJKD3BC",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 106.87,
     "low_days": 365,
     "price": 106.87,
-    "usual": 158.78
+    "usual": 158.49
   },
   {
     "category": "sports",
@@ -3398,11 +3401,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CHYJY8GX",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 112.11,
+    "usual": 111.66,
     "other_seller": true
   },
   {
@@ -3473,7 +3476,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GNMZCWXB",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 29.99,
     "low_days": 365,
     "price": 32.99,
@@ -3618,11 +3621,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0HC6GMHSS",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 109.97,
     "low_days": 365,
     "price": 109.97,
-    "usual": 156.82
+    "usual": 156.53
   },
   {
     "category": "beauty",
@@ -3666,12 +3669,12 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FHMRB8J3",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 42.18,
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 77.39,
-    "usual": 69.85
+    "usual": 69.82
   },
   {
     "category": "perfumes",
@@ -3866,11 +3869,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FX3H862N",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 128.94,
     "low_days": 365,
     "price": 128.94,
-    "usual": 215.41
+    "usual": 215.03
   },
   {
     "category": "luggage",
@@ -4650,11 +4653,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0HBQ6QGM2",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 399.99,
     "low_days": 365,
     "price": 409.99,
-    "usual": 648.89
+    "usual": 646.84
   },
   {
     "category": "laptops",
@@ -4674,11 +4677,11 @@
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DWTD2D4M",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 272.34,
     "low_days": 365,
     "price": 419.17,
-    "usual": 620.42,
+    "usual": 617.82,
     "other_seller": true
   },
   {
@@ -4687,11 +4690,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B077QYBL84",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 248.12,
     "low_days": 365,
     "price": 248.12,
-    "usual": 494.92,
+    "usual": 493.86,
     "other_seller": true,
     "best": true
   },
@@ -4727,11 +4730,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GPRW1KV7",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 101.85
+    "usual": 101.43
   },
   {
     "category": "designer",
@@ -4751,11 +4754,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B09SHLTF3R",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 641.96,
+    "usual": 640.63,
     "other_seller": true
   },
   {
@@ -5209,12 +5212,12 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0HBW5ZR39",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 222.4,
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 272.99,
-    "usual": 317.72
+    "usual": 317.36
   },
   {
     "category": "home",
@@ -5234,11 +5237,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B01N5OYMKY",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 26.29,
     "low_days": 365,
-    "price": 26.69,
-    "usual": 50.4,
+    "price": 26.89,
+    "usual": 50.27,
     "other_seller": true
   },
   {
@@ -5247,11 +5250,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FVYCZ2JV",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 67.92,
     "low_days": 365,
     "price": 67.92,
-    "usual": 110.17
+    "usual": 109.99
   },
   {
     "category": "designer",
@@ -5271,11 +5274,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0G349C2L2",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 151.4,
     "low_days": 365,
     "price": 186.23,
-    "usual": 243.48
+    "usual": 243.26
   },
   {
     "category": "designer",
@@ -5296,11 +5299,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0BNNSSZSN",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 42.69,
     "low_days": 365,
     "price": 44.94,
-    "usual": 72.52
+    "usual": 72.28
   },
   {
     "category": "perfumes",
@@ -5320,12 +5323,12 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FT1PXW3M",
     "deal": false,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 69.58,
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 127.92,
-    "usual": 105.35,
+    "usual": 105.44,
     "other_seller": true
   },
   {
@@ -5334,11 +5337,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09MS1GF8K",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 78.0,
     "low_days": 365,
-    "price": 88.68,
-    "usual": 133.23,
+    "price": 112.55,
+    "usual": 132.98,
     "other_seller": true
   },
   {
@@ -6245,14 +6248,14 @@
     "name": "Insta360 GO 3 (32 GB) - Kleine & leichte Action-Kamera, tragbar & vielseitig",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0C3V4H7GV",
-    "deal": true,
-    "checked": "2026-12-28",
+    "deal": false,
+    "checked": "2026-12-29",
     "low": 169.0,
     "low_days": 365,
-    "price": 169.0,
-    "usual": 341.52,
+    "price": 460.38,
+    "usual": 341.67,
     "other_seller": true,
-    "best": true
+    "ended": "2026-12-29"
   },
   {
     "category": "kids",
@@ -6260,11 +6263,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09QFN7SYZ",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 84.7,
     "low_days": 365,
     "price": 84.7,
-    "usual": 152.08,
+    "usual": 151.86,
     "other_seller": true
   },
   {
@@ -6285,7 +6288,7 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B071LLZJZL",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 81.66,
     "low_days": 365,
     "price": 81.66,
@@ -6298,11 +6301,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FHBJP18J",
     "deal": true,
-    "checked": "2026-12-28",
-    "low": 98.73,
+    "checked": "2026-12-29",
+    "low": 98.72,
     "low_days": 365,
-    "price": 98.73,
-    "usual": 141.58,
+    "price": 98.72,
+    "usual": 141.36,
     "other_seller": true
   },
   {
@@ -6799,10 +6802,10 @@
     "checked": "2026-12-29",
     "low": 64.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 90.38,
     "usual": 93.15,
-    "other_seller": true,
-    "ended": "2026-12-29"
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6810,11 +6813,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DQPT9N28",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 115.6,
     "low_days": 365,
     "price": 115.6,
-    "usual": 197.04
+    "usual": 196.45
   },
   {
     "category": "pcparts",
@@ -6838,7 +6841,8 @@
     "low": 1036.4,
     "low_days": 365,
     "price": 1036.4,
-    "usual": 1740.37
+    "usual": 1740.37,
+    "best": true
   },
   {
     "category": "cameras",
@@ -7331,10 +7335,10 @@
     "url": "https://www.amazon.fr/dp/B0BBHMQ4NZ",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 84.8,
-    "usual": 122.26,
     "low": 84.8,
-    "low_days": 365
+    "low_days": 365,
+    "price": 84.8,
+    "usual": 122.26
   },
   {
     "category": "luggage",
@@ -7343,10 +7347,10 @@
     "url": "https://www.amazon.es/dp/B0CZSBFQ3S",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 268.95,
-    "usual": 390.37,
     "low": 249.45,
-    "low_days": 365
+    "low_days": 365,
+    "price": 268.95,
+    "usual": 390.37
   },
   {
     "category": "luggage",
@@ -7355,9 +7359,105 @@
     "url": "https://www.amazon.es/dp/B0GVNXP3MN",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 53.9,
-    "usual": 82.27,
     "low": 53.9,
+    "low_days": 365,
+    "price": 53.9,
+    "usual": 82.27
+  },
+  {
+    "category": "ski",
+    "name": "POC Fovea Clarity POW JJ Skibrille mit ZEISS-Glas, Protect Our Winters",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GK2PNZ8N",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 95.99,
+    "usual": 163.55,
+    "low": 95.99,
+    "low_days": 365
+  },
+  {
+    "category": "ski",
+    "name": "Oakley MOD1 PRO Casco da sci",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B09KNB6FP3",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 100.53,
+    "usual": 145.57,
+    "low": 100.53,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Delas Cornas Chante-Perdrix Wein trocken (1 x 0.75 l)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B06Y129R66",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 32.17,
+    "usual": 50.85,
+    "low": 32.17,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "M. Chapoutier, Cornas Les Arenes, 750ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0C353TGZV",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 27.31,
+    "usual": 43.44,
+    "low": 26.05,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Bibi Graetz Colore Bianco",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DGT16NY8",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 119.82,
+    "usual": 186.67,
+    "low": 119.82,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Rupert&Rothschild Baron Edmond 2014-750 ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07DSD94TT",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 31.08,
+    "usual": 47.99,
+    "low": 27.59,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Le Casematte Faro Magnum in Cassa di Legno",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07DPYMCQH",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 48.65,
+    "usual": 71.89,
+    "low": 48.65,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "Rupert&Rothschild Baroness Nadine 2016-750 ml",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B07DRSQP16",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 21.56,
+    "usual": 31.07,
+    "low": 21.56,
     "low_days": 365
   }
 ]

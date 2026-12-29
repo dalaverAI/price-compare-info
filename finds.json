@@ -328,7 +328,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 168.33
+    "usual": 169.16
   },
   {
     "category": "smarthome",
@@ -519,7 +519,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 173.21
+    "usual": 163.17
   },
   {
     "category": "smarthome",
@@ -544,7 +544,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 156.24
+    "usual": 156.66
   },
   {
     "category": "smarthome",
@@ -685,7 +685,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 173.6
+    "usual": 174.43
   },
   {
     "category": "smarthome",
@@ -698,7 +698,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 159.99,
-    "usual": 118.46
+    "usual": 118.89
   },
   {
     "category": "smarthome",
@@ -854,7 +854,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 118.29
+    "usual": 118.78
   },
   {
     "category": "smarthome",
@@ -956,7 +956,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.57
+    "usual": 76.83
   },
   {
     "category": "smarthome",
@@ -1086,7 +1086,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 157.94
+    "usual": 158.39
   },
   {
     "category": "smarthome",
@@ -1098,7 +1098,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 203.52,
+    "usual": 203.17,
     "other_seller": true
   },
   {
@@ -1406,7 +1406,7 @@
     "low": 95.85,
     "low_days": 365,
     "price": 95.85,
-    "usual": 170.7
+    "usual": 170.32
   },
   {
     "category": "networking",
@@ -1533,7 +1533,7 @@
     "low": 33.56,
     "low_days": 365,
     "price": 43.03,
-    "usual": 99.02,
+    "usual": 98.57,
     "other_seller": true,
     "best": true
   },
@@ -1611,7 +1611,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 119.01
+    "usual": 118.77
   },
   {
     "category": "pcparts",
@@ -1720,8 +1720,8 @@
     "checked": "2026-12-29",
     "low": 274.86,
     "low_days": 365,
-    "price": 275.41,
-    "usual": 490.62,
+    "price": 275.39,
+    "usual": 489.43,
     "other_seller": true
   },
   {
@@ -2019,9 +2019,9 @@
     "checked": "2026-12-29",
     "low": 107.89,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 119.9,
-    "usual": 118.65,
-    "ended": "2026-12-29"
+    "usual": 118.65
   },
   {
     "category": "garden",
@@ -2196,7 +2196,7 @@
     "low": 399.0,
     "low_days": 365,
     "price": 399.0,
-    "usual": 675.41,
+    "usual": 673.89,
     "other_seller": true
   },
   {
@@ -2229,13 +2229,11 @@
     "name": "KETTLER Heimtrainer HOI RIDE STONE",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CN5XHGVC",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 299.0,
     "low_days": 365,
-    "price": 299.0,
-    "usual": 449.68,
-    "other_seller": true
+    "ended": "2026-12-29"
   },
   {
     "category": "sports",
@@ -2260,7 +2258,7 @@
     "low": 81.01,
     "low_days": 365,
     "price": 88.12,
-    "usual": 129.1,
+    "usual": 128.86,
     "other_seller": true
   },
   {
@@ -2334,7 +2332,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 934.58,
+    "usual": 932.38,
     "other_seller": true
   },
   {
@@ -2397,7 +2395,7 @@
     "low": 56.49,
     "low_days": 365,
     "price": 57.49,
-    "usual": 81.91
+    "usual": 81.77
   },
   {
     "category": "sports",
@@ -3594,8 +3592,8 @@
     "checked": "2026-12-29",
     "low": 129.99,
     "low_days": 365,
-    "price": 134.49,
-    "usual": 191.01
+    "price": 129.99,
+    "usual": 190.52
   },
   {
     "category": "sports",
@@ -3840,7 +3838,7 @@
     "low": 58.57,
     "low_days": 365,
     "price": 60.73,
-    "usual": 107.15
+    "usual": 106.95
   },
   {
     "category": "designer",
@@ -3852,7 +3850,7 @@
     "low": 71.71,
     "low_days": 365,
     "price": 71.71,
-    "usual": 154.73
+    "usual": 154.1
   },
   {
     "category": "designer",
@@ -3925,7 +3923,7 @@
     "low": 90.07,
     "low_days": 365,
     "price": 101.21,
-    "usual": 152.49
+    "usual": 152.22
   },
   {
     "category": "designer",
@@ -3950,7 +3948,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 107.9,
-    "usual": 107.19
+    "usual": 107.32
   },
   {
     "category": "designer",
@@ -4010,7 +4008,7 @@
     "low": 96.66,
     "low_days": 365,
     "price": 103.01,
-    "usual": 147.71
+    "usual": 147.6
   },
   {
     "category": "designer",
@@ -4059,7 +4057,7 @@
     "low": 105.0,
     "low_days": 365,
     "price": 105.0,
-    "usual": 195.4
+    "usual": 186.08
   },
   {
     "category": "designer",
@@ -4078,12 +4076,13 @@
     "name": "Silk'n Appareil d'épilation I Infinity Fast",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0C5DJPV3D",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 199.99,
     "low_days": 365,
     "price": 199.99,
-    "usual": 315.27
+    "usual": 199.98,
+    "ended": "2026-12-29"
   },
   {
     "category": "beauty",
@@ -4170,7 +4169,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 49.71
+    "usual": 47.91
   },
   {
     "category": "beauty",
@@ -4194,7 +4193,7 @@
     "low": 168.99,
     "low_days": 365,
     "price": 168.99,
-    "usual": 244.96
+    "usual": 244.42
   },
   {
     "category": "beauty",
@@ -4242,7 +4241,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 113.7,
+    "usual": 113.45,
     "other_seller": true
   },
   {
@@ -4329,7 +4328,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 71.22,
-    "usual": 61.95,
+    "usual": 60.11,
     "other_seller": true
   },
   {
@@ -4369,7 +4368,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 101.0,
-    "usual": 113.85
+    "usual": 113.53
   },
   {
     "category": "beauty",
@@ -4656,9 +4655,9 @@
     "checked": "2026-12-29",
     "low": 32.9,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 49.9,
-    "usual": 47.24,
-    "ended": "2026-12-29"
+    "usual": 47.24
   },
   {
     "category": "beauty",
@@ -4683,7 +4682,7 @@
     "low": 132.9,
     "low_days": 365,
     "price": 132.9,
-    "usual": 199.39,
+    "usual": 199.3,
     "other_seller": true
   },
   {
@@ -4708,7 +4707,7 @@
     "low": 65.99,
     "low_days": 365,
     "price": 65.99,
-    "usual": 103.95,
+    "usual": 91.39,
     "other_seller": true
   },
   {
@@ -4770,7 +4769,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 399.99,
-    "usual": 588.87
+    "usual": 588.77
   },
   {
     "category": "beauty",
@@ -4843,7 +4842,7 @@
     "low": 83.59,
     "low_days": 365,
     "price": 83.59,
-    "usual": 127.55,
+    "usual": 127.3,
     "other_seller": true
   },
   {
@@ -4856,7 +4855,7 @@
     "low": 88.25,
     "low_days": 365,
     "price": 98.16,
-    "usual": 148.63,
+    "usual": 117.79,
     "other_seller": true
   },
   {
@@ -4869,7 +4868,7 @@
     "low": 111.74,
     "low_days": 365,
     "price": 137.43,
-    "usual": 168.76
+    "usual": 168.55
   },
   {
     "category": "designer",
@@ -4894,7 +4893,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.3,
-    "usual": 128.79,
+    "usual": 128.92,
     "other_seller": true
   },
   {
@@ -5366,13 +5365,14 @@
     "name": "Citizen Montre décontractée NJ0150-56Z, Argenté., Taille Unique, Bracelet",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DJ95N7HF",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 213.32,
     "low_days": 365,
-    "price": 213.69,
-    "usual": 314.73,
-    "other_seller": true
+    "price": 310.23,
+    "usual": 314.02,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -5458,7 +5458,7 @@
     "low": 147.1,
     "low_days": 365,
     "price": 147.1,
-    "usual": 211.94
+    "usual": 211.52
   },
   {
     "category": "networking",
@@ -5470,7 +5470,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 92.55,
+    "usual": 92.4,
     "other_seller": true
   },
   {
@@ -5480,10 +5480,10 @@
     "url": "https://www.amazon.de/dp/B0GMR9MS14",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 54.88,
+    "low": 49.39,
     "low_days": 365,
-    "price": 54.88,
-    "usual": 78.05
+    "price": 49.39,
+    "usual": 77.89
   },
   {
     "category": "designer",
@@ -5533,7 +5533,7 @@
     "low": 145.38,
     "low_days": 365,
     "price": 155.57,
-    "usual": 259.21
+    "usual": 253.31
   },
   {
     "category": "designer",
@@ -5582,8 +5582,8 @@
     "checked": "2026-12-29",
     "low": 78.6,
     "low_days": 365,
-    "price": 81.04,
-    "usual": 123.24
+    "price": 85.82,
+    "usual": 122.98
   },
   {
     "category": "audio",
@@ -5620,7 +5620,7 @@
     "low": 117.49,
     "low_days": 365,
     "price": 135.0,
-    "usual": 230.88,
+    "usual": 230.2,
     "other_seller": true
   },
   {
@@ -6087,7 +6087,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 187.38,
-    "usual": 157.28,
+    "usual": 157.38,
     "other_seller": true
   },
   {
@@ -6100,7 +6100,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 108.4,
+    "usual": 108.19,
     "other_seller": true
   },
   {
@@ -6133,12 +6133,13 @@
     "name": "Armani Exchange Reloj para Hombre",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GD64TG1Z",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 100.0,
     "low_days": 365,
-    "price": 121.23,
-    "usual": 175.59
+    "price": 153.0,
+    "usual": 161.91,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -6162,7 +6163,7 @@
     "low": 314.84,
     "low_days": 365,
     "price": 314.84,
-    "usual": 447.19
+    "usual": 445.69
   },
   {
     "category": "ski",
@@ -6211,7 +6212,7 @@
     "low": 82.95,
     "low_days": 365,
     "price": 89.95,
-    "usual": 130.29
+    "usual": 129.96
   },
   {
     "category": "ski",
@@ -6727,7 +6728,7 @@
     "low": 860.44,
     "low_days": 365,
     "price": 860.44,
-    "usual": 1376.57,
+    "usual": 1374.41,
     "best": true
   },
   {
@@ -7844,10 +7845,10 @@
     "url": "https://www.amazon.fr/dp/B09QT1FHPM",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 116.97,
-    "usual": 177.08,
     "low": 116.97,
-    "low_days": 365
+    "low_days": 365,
+    "price": 116.97,
+    "usual": 177.08
   },
   {
     "category": "designer",
@@ -7856,10 +7857,10 @@
     "url": "https://www.amazon.es/dp/B09QT1FHPM",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 117.18,
-    "usual": 176.01,
     "low": 117.18,
-    "low_days": 365
+    "low_days": 365,
+    "price": 117.18,
+    "usual": 176.01
   },
   {
     "category": "whisky",
@@ -7868,9 +7869,46 @@
     "url": "https://www.amazon.es/dp/B0929SFLJ5",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 133.39,
-    "usual": 193.48,
     "low": 133.39,
+    "low_days": 365,
+    "price": 133.39,
+    "usual": 193.48
+  },
+  {
+    "category": "whisky",
+    "name": "Arran Signature \"Duero Discovery\" 70cl gift box",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FF54HQVV",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 65.72,
+    "usual": 101.26,
+    "low": 61.02,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "La Rioja Alta Vi?a Ardanza Reserva DOCa 2015 (1 x 0.75 l)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B09J4QQ337",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 31.89,
+    "usual": 58.28,
+    "other_seller": true,
+    "low": 31.89,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "I MAGREDI – Refosco dal Peduncolo Rosso Friuli Grave DOC (750mlx6)",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B09SGC7LZS",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 31.54,
+    "usual": 45.61,
+    "low": 31.54,
     "low_days": 365
   }
 ]

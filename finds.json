@@ -234,9 +234,9 @@
     "checked": "2026-12-29",
     "low": 114.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 229.99,
-    "ended": "2026-12-29"
+    "usual": 229.99
   },
   {
     "category": "garden",
@@ -248,9 +248,8 @@
     "low": 409.49,
     "low_days": 365,
     "price": 409.49,
-    "usual": 1035.36,
-    "other_seller": true,
-    "best": true
+    "usual": 980.67,
+    "other_seller": true
   },
   {
     "category": "music",
@@ -290,7 +289,8 @@
     "low_days": 365,
     "price": 409.49,
     "usual": 1026.9,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "garden",
@@ -372,12 +372,13 @@
     "name": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GGVW3BX9",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
-    "price": 49.99,
-    "usual": 86.26
+    "price": 99.99,
+    "usual": 86.49,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -434,12 +435,13 @@
     "name": "Ring Akku-Videotürklingel 2K (Battery Video Doorbell 2K, neueste Gen.)",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0G2D26DYL",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
-    "price": 49.99,
-    "usual": 76.23
+    "price": 99.99,
+    "usual": 76.44,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -463,9 +465,9 @@
     "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 137.52,
-    "ended": "2026-12-29"
+    "usual": 137.52
   },
   {
     "category": "smarthome",
@@ -552,19 +554,22 @@
     "checked": "2026-12-29",
     "low": 59.99,
     "low_days": 365,
-    "ended": "2026-12-28"
+    "ended": "2026-12-28",
+    "price": 149.99,
+    "usual": 122.57
   },
   {
     "category": "smarthome",
     "name": "Blink Outdoor 2K+ (ultimo modello), Confezione da 3 con Sync Module Core",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F95PFKY4",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 86.99,
     "low_days": 365,
-    "price": 86.99,
-    "usual": 173.43
+    "price": 249.99,
+    "usual": 174.08,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -712,24 +717,26 @@
     "name": "Ring Judas vidéo 2K sans fil (nouvelle gén.), porte 32,5-60 mm",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GGVW3BX9",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 49.99,
     "low_days": 365,
-    "price": 49.99,
-    "usual": 85.72
+    "price": 99.99,
+    "usual": 85.98,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
     "name": "Amazon Echo Dot Max (nouvelle génération), Graphite",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DKLFHZDH",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 54.99,
     "low_days": 365,
-    "price": 54.99,
-    "usual": 91.62
+    "price": 129.99,
+    "usual": 91.91,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -927,12 +934,13 @@
     "name": "Ring Videocitofono 2K Plus a batteria (ultimo modello)",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F6436L5P",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 89.99,
     "low_days": 365,
-    "price": 89.99,
-    "usual": 137.84
+    "price": 179.99,
+    "usual": 138.19,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -1059,9 +1067,9 @@
     "checked": "2026-12-29",
     "low": 164.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 243.84,
-    "ended": "2026-12-29"
+    "usual": 243.84
   },
   {
     "category": "smarthome",
@@ -1132,12 +1140,13 @@
     "name": "Ring Intercom Video (última gen.)",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DMTVGZL3",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 47.99,
     "low_days": 365,
-    "price": 47.99,
-    "usual": 71.73
+    "price": 99.99,
+    "usual": 71.91,
+    "ended": "2026-12-29"
   },
   {
     "category": "smarthome",
@@ -1172,9 +1181,9 @@
     "checked": "2026-12-29",
     "low": 109.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 158.14,
-    "ended": "2026-12-29"
+    "usual": 158.14
   },
   {
     "category": "smarthome",
@@ -1265,7 +1274,7 @@
     "low": 87.01,
     "low_days": 365,
     "price": 87.01,
-    "usual": 184.82,
+    "usual": 184.28,
     "best": true
   },
   {
@@ -1444,7 +1453,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 158.73
+    "usual": 158.12
   },
   {
     "category": "pcparts",
@@ -1480,7 +1489,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 134.2,
+    "usual": 133.97,
     "other_seller": true
   },
   {
@@ -1493,7 +1502,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 142.88,
+    "usual": 142.48,
     "other_seller": true
   },
   {
@@ -1807,7 +1816,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 449.99,
-    "usual": 390.75
+    "usual": 390.77
   },
   {
     "category": "music",
@@ -1883,7 +1892,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 277.55,
+    "usual": 276.99,
     "other_seller": true
   },
   {
@@ -1896,7 +1905,7 @@
     "low": 101.12,
     "low_days": 365,
     "price": 103.75,
-    "usual": 168.9
+    "usual": 168.57
   },
   {
     "category": "garden",
@@ -2578,11 +2587,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B01LWN3J7G",
     "deal": true,
-    "checked": "2026-12-28",
+    "checked": "2026-12-29",
     "low": 50.5,
     "low_days": 365,
     "price": 54.3,
-    "usual": 79.13,
+    "usual": 78.96,
     "other_seller": true
   },
   {
@@ -2594,9 +2603,9 @@
     "checked": "2026-12-29",
     "low": 126.4,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 301.95,
-    "usual": 205.58,
-    "ended": "2026-12-29"
+    "usual": 205.58
   },
   {
     "category": "whisky",
@@ -2711,7 +2720,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 80.91
+    "usual": 80.67
   },
   {
     "category": "luggage",
@@ -2897,7 +2906,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 76.8
+    "usual": 70.6
   },
   {
     "category": "beauty",
@@ -3048,7 +3057,8 @@
     "low": 229.9,
     "low_days": 365,
     "price": 229.9,
-    "usual": 350.27
+    "usual": 350.27,
+    "best": true
   },
   {
     "category": "sports",
@@ -3084,7 +3094,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 926.49,
+    "usual": 924.35,
     "other_seller": true
   },
   {
@@ -3109,7 +3119,7 @@
     "low": 51.99,
     "low_days": 365,
     "price": 51.99,
-    "usual": 97.83
+    "usual": 97.58
   },
   {
     "category": "sports",
@@ -3194,8 +3204,8 @@
     "checked": "2026-12-29",
     "low": 106.87,
     "low_days": 365,
-    "price": 106.87,
-    "usual": 158.49
+    "price": 117.5,
+    "usual": 158.21
   },
   {
     "category": "sports",
@@ -3243,7 +3253,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 111.66,
+    "usual": 111.12,
     "other_seller": true
   },
   {
@@ -3291,8 +3301,8 @@
     "checked": "2026-12-29",
     "low": 92.15,
     "low_days": 365,
-    "price": 102.39,
-    "usual": 161.27
+    "price": 92.15,
+    "usual": 161.16
   },
   {
     "category": "beauty",
@@ -3462,7 +3472,7 @@
     "low": 109.97,
     "low_days": 365,
     "price": 109.97,
-    "usual": 156.53
+    "usual": 156.17
   },
   {
     "category": "beauty",
@@ -3524,7 +3534,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 89.86,
+    "usual": 89.72,
     "other_seller": true
   },
   {
@@ -3599,7 +3609,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 308.09
+    "usual": 302.56
   },
   {
     "category": "luggage",
@@ -3722,7 +3732,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 118.65,
+    "usual": 117.57,
     "other_seller": true
   },
   {
@@ -4412,7 +4422,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 409.99,
-    "usual": 646.84
+    "usual": 644.59
   },
   {
     "category": "laptops",
@@ -4424,7 +4434,7 @@
     "low": 459.0,
     "low_days": 365,
     "price": 459.0,
-    "usual": 674.09
+    "usual": 672.31
   },
   {
     "category": "audio",
@@ -4436,7 +4446,7 @@
     "low": 272.34,
     "low_days": 365,
     "price": 419.17,
-    "usual": 617.82,
+    "usual": 614.66,
     "other_seller": true
   },
   {
@@ -4449,7 +4459,7 @@
     "low": 248.12,
     "low_days": 365,
     "price": 248.12,
-    "usual": 493.86,
+    "usual": 492.55,
     "other_seller": true,
     "best": true
   },
@@ -4489,7 +4499,7 @@
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 101.43
+    "usual": 100.9
   },
   {
     "category": "designer",
@@ -4513,7 +4523,7 @@
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 640.63,
+    "usual": 639.03,
     "other_seller": true
   },
   {
@@ -4960,8 +4970,8 @@
     "low": 222.4,
     "low_days": 365,
     "ended": "2026-12-28",
-    "price": 272.99,
-    "usual": 317.36
+    "price": 279.99,
+    "usual": 317.0
   },
   {
     "category": "home",
@@ -4980,13 +4990,14 @@
     "name": "Hape Eisenbahn Propeller-Lok aus Holz, ab 3 Jahren",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B01N5OYMKY",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 26.29,
     "low_days": 365,
-    "price": 26.89,
-    "usual": 50.27,
-    "other_seller": true
+    "price": 61.59,
+    "usual": 50.1,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "designer",
@@ -4998,7 +5009,7 @@
     "low": 67.92,
     "low_days": 365,
     "price": 67.92,
-    "usual": 109.99
+    "usual": 109.78
   },
   {
     "category": "designer",
@@ -5022,7 +5033,7 @@
     "low": 151.4,
     "low_days": 365,
     "price": 186.23,
-    "usual": 243.26
+    "usual": 242.99
   },
   {
     "category": "designer",
@@ -5047,7 +5058,7 @@
     "low": 42.69,
     "low_days": 365,
     "price": 44.94,
-    "usual": 72.28
+    "usual": 71.99
   },
   {
     "category": "perfumes",
@@ -5059,7 +5070,7 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 77.29
+    "usual": 77.07
   },
   {
     "category": "perfumes",
@@ -5072,7 +5083,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 127.92,
-    "usual": 105.44,
+    "usual": 93.06,
     "other_seller": true
   },
   {
@@ -5084,8 +5095,8 @@
     "checked": "2026-12-29",
     "low": 78.0,
     "low_days": 365,
-    "price": 112.55,
-    "usual": 132.98,
+    "price": 88.68,
+    "usual": 132.72,
     "other_seller": true
   },
   {
@@ -5950,7 +5961,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 460.38,
-    "usual": 341.67,
+    "usual": 342.16,
     "other_seller": true
   },
   {
@@ -5963,7 +5974,7 @@
     "low": 84.7,
     "low_days": 365,
     "price": 84.7,
-    "usual": 151.86,
+    "usual": 151.61,
     "other_seller": true
   },
   {
@@ -5988,7 +5999,7 @@
     "low": 81.66,
     "low_days": 365,
     "price": 81.66,
-    "usual": 120.01,
+    "usual": 120.0,
     "other_seller": true
   },
   {
@@ -6001,7 +6012,7 @@
     "low": 98.72,
     "low_days": 365,
     "price": 98.72,
-    "usual": 141.36,
+    "usual": 141.09,
     "other_seller": true
   },
   {
@@ -6499,25 +6510,27 @@
     "name": "Fujifilm X-M5 Kit de Lentes de cámara Digital sin Espejo XC15-45mm F3.5-5.6 OIS",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DJQ2YK29",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 1036.4,
     "low_days": 365,
-    "price": 1036.4,
-    "usual": 1736.79,
-    "best": true
+    "price": 1890.81,
+    "usual": 1726.78,
+    "ended": "2026-12-29"
   },
   {
     "category": "cameras",
     "name": "Fujifilm X-M5 Spiegellose Digitalkamera XC15-45mmF3.5-5.6 OIS PZ Objektiv-Kit",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DJQ2YK29",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 825.9,
     "low_days": 365,
-    "price": 859.0,
-    "usual": 1359.02
+    "price": 1433.0,
+    "usual": 1356.37,
+    "other_seller": true,
+    "ended": "2026-12-29"
   },
   {
     "category": "networking",
@@ -7039,7 +7052,7 @@
     "low": 95.99,
     "low_days": 365,
     "price": 95.99,
-    "usual": 163.55
+    "usual": 163.15
   },
   {
     "category": "wine",
@@ -7051,7 +7064,7 @@
     "low": 32.17,
     "low_days": 365,
     "price": 32.17,
-    "usual": 50.85
+    "usual": 50.76
   },
   {
     "category": "wine",
@@ -7063,7 +7076,7 @@
     "low": 26.05,
     "low_days": 365,
     "price": 27.31,
-    "usual": 43.44
+    "usual": 43.33
   },
   {
     "category": "wine",
@@ -7087,7 +7100,7 @@
     "low": 27.59,
     "low_days": 365,
     "price": 31.08,
-    "usual": 47.99
+    "usual": 47.86
   },
   {
     "category": "wine",
@@ -7099,7 +7112,7 @@
     "low": 48.65,
     "low_days": 365,
     "price": 48.65,
-    "usual": 71.89
+    "usual": 71.68
   },
   {
     "category": "wine",
@@ -7135,7 +7148,7 @@
     "low": 35.2,
     "low_days": 365,
     "price": 35.2,
-    "usual": 66.38,
+    "usual": 66.23,
     "other_seller": true
   },
   {
@@ -7590,11 +7603,11 @@
     "url": "https://www.amazon.de/dp/B0DW97WTZ5",
     "deal": true,
     "checked": "2026-12-29",
+    "low": 70.6,
+    "low_days": 365,
     "price": 70.6,
     "usual": 129.15,
     "other_seller": true,
-    "low": 70.6,
-    "low_days": 365,
     "best": true
   },
   {
@@ -7604,10 +7617,10 @@
     "url": "https://www.amazon.it/dp/B07RGV92FM",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 52.99,
-    "usual": 83.26,
     "low": 52.99,
-    "low_days": 365
+    "low_days": 365,
+    "price": 52.99,
+    "usual": 83.26
   },
   {
     "category": "perfumes",
@@ -7616,9 +7629,33 @@
     "url": "https://www.amazon.it/dp/B0BKJRPTPS",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 48.64,
-    "usual": 75.1,
     "low": 48.64,
+    "low_days": 365,
+    "price": 48.64,
+    "usual": 75.1
+  },
+  {
+    "category": "garden",
+    "name": "BLACK+DECKER Lijadora Rotorbital 18V 12000 RPM Ø orbita 1.3 mm, BDCROS18",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0752GDN4T",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 51.84,
+    "usual": 89.51,
+    "low": 51.84,
+    "low_days": 365
+  },
+  {
+    "category": "sports",
+    "name": "Wilson Hurakn Pro V2 Zapatillas de pádel para Hombre",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0F2DVBVV3",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 77.43,
+    "usual": 112.6,
+    "low": 75.99,
     "low_days": 365
   }
 ]

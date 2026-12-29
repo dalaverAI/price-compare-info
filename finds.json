@@ -275,7 +275,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 1449.99,
-    "usual": 1626.71,
+    "usual": 1624.16,
     "other_seller": true
   },
   {
@@ -711,7 +711,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 119.99,
-    "usual": 81.36
+    "usual": 81.72
   },
   {
     "category": "smarthome",
@@ -802,7 +802,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 137.85
+    "usual": 138.31
   },
   {
     "category": "smarthome",
@@ -902,9 +902,9 @@
     "checked": "2026-12-29",
     "low": 69.99,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 112.77,
-    "ended": "2026-12-29"
+    "usual": 112.77
   },
   {
     "category": "smarthome",
@@ -994,7 +994,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 106.06,
-    "usual": 152.73,
+    "usual": 152.55,
     "other_seller": true
   },
   {
@@ -1021,7 +1021,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 237.69
+    "usual": 238.32
   },
   {
     "category": "smarthome",
@@ -1125,7 +1125,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 137.83
+    "usual": 138.29
   },
   {
     "category": "smarthome",
@@ -1559,8 +1559,8 @@
     "checked": "2026-12-29",
     "low": 79.99,
     "low_days": 365,
-    "price": 115.99,
-    "usual": 214.49,
+    "price": 115.75,
+    "usual": 198.55,
     "other_seller": true
   },
   {
@@ -1844,10 +1844,10 @@
     "url": "https://www.amazon.es/dp/B005HNZ5FK",
     "deal": true,
     "checked": "2026-12-29",
-    "low": 272.79,
+    "low": 272.77,
     "low_days": 365,
-    "price": 272.79,
-    "usual": 407.26,
+    "price": 272.77,
+    "usual": 406.57,
     "other_seller": true
   },
   {
@@ -1872,7 +1872,7 @@
     "low": 68.56,
     "low_days": 365,
     "price": 68.56,
-    "usual": 120.59
+    "usual": 120.31
   },
   {
     "category": "music",
@@ -2015,12 +2015,13 @@
     "name": "Campingaz Tour & Grill CV Plus, BBQ de Camping Portable 3-en-1, 2,4 kW",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0CF2CQ8PZ",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 107.89,
     "low_days": 365,
     "price": 119.9,
-    "usual": 187.5
+    "usual": 118.65,
+    "ended": "2026-12-29"
   },
   {
     "category": "garden",
@@ -2032,7 +2033,7 @@
     "low": 59.0,
     "low_days": 365,
     "price": 59.0,
-    "usual": 90.87
+    "usual": 84.4
   },
   {
     "category": "garden",
@@ -2044,7 +2045,7 @@
     "low": 326.88,
     "low_days": 365,
     "price": 341.93,
-    "usual": 508.05
+    "usual": 470.63
   },
   {
     "category": "garden",
@@ -2081,7 +2082,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 112.8
+    "usual": 112.39
   },
   {
     "category": "garden",
@@ -2104,9 +2105,9 @@
     "checked": "2026-12-29",
     "low": 98.19,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 190.45,
-    "usual": 160.82,
-    "ended": "2026-12-29"
+    "usual": 160.82
   },
   {
     "category": "garden",
@@ -2155,7 +2156,7 @@
     "low": 49.0,
     "low_days": 365,
     "price": 49.0,
-    "usual": 119.48,
+    "usual": 119.05,
     "other_seller": true,
     "best": true
   },
@@ -2170,7 +2171,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 115.03,
-    "usual": 98.35,
+    "usual": 98.26,
     "other_seller": true
   },
   {
@@ -2408,7 +2409,7 @@
     "low": 343.35,
     "low_days": 365,
     "price": 393.88,
-    "usual": 561.56
+    "usual": 560.41
   },
   {
     "category": "sports",
@@ -3606,7 +3607,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 141.07
+    "usual": 138.99
   },
   {
     "category": "sports",
@@ -3630,7 +3631,7 @@
     "low": 76.31,
     "low_days": 365,
     "price": 78.31,
-    "usual": 131.46
+    "usual": 130.97
   },
   {
     "category": "luggage",
@@ -3875,7 +3876,7 @@
     "low": 155.22,
     "low_days": 365,
     "price": 155.22,
-    "usual": 276.35
+    "usual": 275.78
   },
   {
     "category": "designer",
@@ -3888,7 +3889,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 103.21,
-    "usual": 107.88
+    "usual": 107.86
   },
   {
     "category": "designer",
@@ -3912,7 +3913,7 @@
     "low": 106.41,
     "low_days": 365,
     "price": 106.41,
-    "usual": 173.33
+    "usual": 172.93
   },
   {
     "category": "designer",
@@ -3936,7 +3937,7 @@
     "low": 104.89,
     "low_days": 365,
     "price": 117.67,
-    "usual": 178.65
+    "usual": 177.82
   },
   {
     "category": "designer",
@@ -3985,7 +3986,7 @@
     "low": 87.0,
     "low_days": 365,
     "price": 87.0,
-    "usual": 126.3
+    "usual": 123.02
   },
   {
     "category": "designer",
@@ -4070,7 +4071,7 @@
     "low": 80.51,
     "low_days": 365,
     "price": 80.51,
-    "usual": 147.88
+    "usual": 145.47
   },
   {
     "category": "beauty",
@@ -4593,7 +4594,7 @@
     "low": 102.35,
     "low_days": 365,
     "price": 119.5,
-    "usual": 190.53,
+    "usual": 190.02,
     "other_seller": true
   },
   {
@@ -4606,7 +4607,7 @@
     "low": 94.52,
     "low_days": 365,
     "price": 94.9,
-    "usual": 151.6,
+    "usual": 151.41,
     "other_seller": true
   },
   {
@@ -4651,12 +4652,13 @@
     "name": "Philips Plancha de pelo serie 5000 con Tecnología ThermoShield, Iones",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09NYD73N4",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-29",
     "low": 32.9,
     "low_days": 365,
-    "price": 32.99,
-    "usual": 50.54
+    "price": 49.9,
+    "usual": 47.24,
+    "ended": "2026-12-29"
   },
   {
     "category": "beauty",
@@ -4668,7 +4670,7 @@
     "low": 104.4,
     "low_days": 365,
     "price": 104.4,
-    "usual": 157.59,
+    "usual": 157.29,
     "other_seller": true
   },
   {
@@ -4719,7 +4721,7 @@
     "low": 59.98,
     "low_days": 365,
     "price": 59.98,
-    "usual": 88.95
+    "usual": 88.72
   },
   {
     "category": "beauty",
@@ -4756,7 +4758,7 @@
     "low": 44.9,
     "low_days": 365,
     "price": 49.9,
-    "usual": 73.52
+    "usual": 73.53
   },
   {
     "category": "beauty",
@@ -4780,7 +4782,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 101.59
+    "usual": 101.07
   },
   {
     "category": "beauty",
@@ -4829,7 +4831,7 @@
     "low": 80.22,
     "low_days": 365,
     "price": 84.16,
-    "usual": 124.61
+    "usual": 124.27
   },
   {
     "category": "designer",
@@ -4879,7 +4881,7 @@
     "low": 105.12,
     "low_days": 365,
     "price": 105.12,
-    "usual": 156.68
+    "usual": 150.51
   },
   {
     "category": "designer",
@@ -4905,7 +4907,7 @@
     "low": 67.84,
     "low_days": 365,
     "price": 70.45,
-    "usual": 102.49
+    "usual": 92.83
   },
   {
     "category": "designer",
@@ -5304,7 +5306,7 @@
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 631.13,
+    "usual": 629.19,
     "other_seller": true
   },
   {
@@ -5355,8 +5357,8 @@
     "checked": "2026-12-29",
     "low": 99.0,
     "low_days": 365,
-    "price": 99.9,
-    "usual": 146.06,
+    "price": 102.36,
+    "usual": 142.41,
     "other_seller": true
   },
   {
@@ -5419,7 +5421,7 @@
     "low": 173.0,
     "low_days": 365,
     "price": 173.0,
-    "usual": 247.69
+    "usual": 247.1
   },
   {
     "category": "designer",
@@ -5443,8 +5445,8 @@
     "checked": "2026-12-29",
     "low": 281.2,
     "low_days": 365,
-    "price": 305.87,
-    "usual": 445.7
+    "price": 314.87,
+    "usual": 445.05
   },
   {
     "category": "smarthome",
@@ -5506,7 +5508,7 @@
     "low": 61.13,
     "low_days": 365,
     "price": 61.13,
-    "usual": 106.38
+    "usual": 102.47
   },
   {
     "category": "designer",
@@ -6033,7 +6035,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 101.96,
+    "usual": 101.76,
     "other_seller": true
   },
   {
@@ -6046,7 +6048,7 @@
     "low": 199.0,
     "low_days": 365,
     "price": 199.99,
-    "usual": 312.0
+    "usual": 311.21
   },
   {
     "category": "perfumes",
@@ -6059,7 +6061,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 99.0,
-    "usual": 111.76,
+    "usual": 111.66,
     "other_seller": true
   },
   {
@@ -6072,7 +6074,7 @@
     "low": 122.34,
     "low_days": 365,
     "price": 129.99,
-    "usual": 208.21
+    "usual": 194.8
   },
   {
     "category": "audio",
@@ -6111,7 +6113,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 106.27,
+    "usual": 105.99,
     "other_seller": true
   },
   {
@@ -6124,7 +6126,7 @@
     "low": 167.0,
     "low_days": 365,
     "price": 167.0,
-    "usual": 256.83
+    "usual": 232.33
   },
   {
     "category": "designer",
@@ -6183,8 +6185,8 @@
     "checked": "2026-12-29",
     "low": 53.99,
     "low_days": 365,
-    "price": 55.99,
-    "usual": 101.36
+    "price": 53.99,
+    "usual": 78.49
   },
   {
     "category": "kids",
@@ -6232,9 +6234,7 @@
     "checked": "2026-12-29",
     "low": 47.99,
     "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 154.99,
-    "usual": 108.52
+    "ended": "2026-12-29"
   },
   {
     "category": "ski",
@@ -6273,7 +6273,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 395.8,
-    "usual": 332.62
+    "usual": 332.76
   },
   {
     "category": "ski",
@@ -6297,7 +6297,7 @@
     "low": 86.5,
     "low_days": 365,
     "price": 86.5,
-    "usual": 132.18
+    "usual": 131.89
   },
   {
     "category": "ski",
@@ -6740,7 +6740,7 @@
     "low": 70.0,
     "low_days": 365,
     "price": 70.0,
-    "usual": 112.82
+    "usual": 111.97
   },
   {
     "category": "pcparts",
@@ -7255,9 +7255,9 @@
     "checked": "2026-12-29",
     "low": 124.5,
     "low_days": 365,
+    "ended": "2026-12-29",
     "price": 125.0,
-    "usual": 128.77,
-    "ended": "2026-12-29"
+    "usual": 128.77
   },
   {
     "category": "designer",
@@ -7319,7 +7319,7 @@
     "low": 79.9,
     "low_days": 365,
     "price": 79.9,
-    "usual": 120.31
+    "usual": 119.98
   },
   {
     "category": "music",
@@ -7331,7 +7331,7 @@
     "low": 473.54,
     "low_days": 365,
     "price": 473.54,
-    "usual": 694.32
+    "usual": 692.92
   },
   {
     "category": "music",
@@ -7343,7 +7343,7 @@
     "low": 205.16,
     "low_days": 365,
     "price": 209.07,
-    "usual": 304.14
+    "usual": 303.63
   },
   {
     "category": "kids",
@@ -7771,10 +7771,10 @@
     "url": "https://www.amazon.de/dp/B0DZJ3TBSV",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 385.0,
-    "usual": 680.5,
     "low": 385.0,
     "low_days": 365,
+    "price": 385.0,
+    "usual": 680.5,
     "best": true
   },
   {
@@ -7784,10 +7784,10 @@
     "url": "https://www.amazon.de/dp/B0D92FFFBQ",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 162.84,
-    "usual": 275.11,
     "low": 162.84,
-    "low_days": 365
+    "low_days": 365,
+    "price": 162.84,
+    "usual": 275.11
   },
   {
     "category": "ski",
@@ -7796,10 +7796,10 @@
     "url": "https://www.amazon.de/dp/B0BCKQYDBZ",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 72.33,
-    "usual": 120.03,
     "low": 68.46,
-    "low_days": 365
+    "low_days": 365,
+    "price": 72.33,
+    "usual": 120.03
   },
   {
     "category": "ski",
@@ -7808,10 +7808,10 @@
     "url": "https://www.amazon.de/dp/B0D9BFBN7Q",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 223.72,
-    "usual": 361.65,
     "low": 223.72,
-    "low_days": 365
+    "low_days": 365,
+    "price": 223.72,
+    "usual": 361.65
   },
   {
     "category": "ski",
@@ -7820,10 +7820,10 @@
     "url": "https://www.amazon.it/dp/B0GJTB67Z5",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 118.91,
-    "usual": 179.64,
     "low": 118.91,
-    "low_days": 365
+    "low_days": 365,
+    "price": 118.91,
+    "usual": 179.64
   },
   {
     "category": "ski",
@@ -7832,9 +7832,45 @@
     "url": "https://www.amazon.it/dp/B0B3C62BFD",
     "deal": true,
     "checked": "2026-12-29",
-    "price": 63.18,
-    "usual": 95.23,
     "low": 63.18,
+    "low_days": 365,
+    "price": 63.18,
+    "usual": 95.23
+  },
+  {
+    "category": "designer",
+    "name": "Emporio Armani Montre pour homme, mouvement chronographe",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B09QT1FHPM",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 116.97,
+    "usual": 177.08,
+    "low": 116.97,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Emporio Armani Reloj Hombre, Movimiento cronógrafo",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B09QT1FHPM",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 117.18,
+    "usual": 176.01,
+    "low": 117.18,
+    "low_days": 365
+  },
+  {
+    "category": "whisky",
+    "name": "Auchentoshan 21YO Malt 43%",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0929SFLJ5",
+    "deal": true,
+    "checked": "2026-12-29",
+    "price": 133.39,
+    "usual": 193.48,
+    "low": 133.39,
     "low_days": 365
   }
 ]

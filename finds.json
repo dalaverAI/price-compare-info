@@ -86,7 +86,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 214.24,
-    "usual": 317.75
+    "usual": 317.06
   },
   {
     "category": "home",
@@ -149,7 +149,7 @@
     "low": 319.49,
     "low_days": 365,
     "price": 374.14,
-    "usual": 465.03,
+    "usual": 464.39,
     "other_seller": true
   },
   {
@@ -352,7 +352,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 118.89
+    "usual": 119.37
   },
   {
     "category": "smarthome",
@@ -440,7 +440,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.7
+    "usual": 76.98
   },
   {
     "category": "smarthome",
@@ -568,7 +568,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 174.91
+    "usual": 175.82
   },
   {
     "category": "smarthome",
@@ -941,7 +941,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 138.65
+    "usual": 139.15
   },
   {
     "category": "smarthome",
@@ -1149,7 +1149,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.17
+    "usual": 72.45
   },
   {
     "category": "smarthome",
@@ -1212,7 +1212,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 148.38,
-    "usual": 137.11,
+    "usual": 137.05,
     "other_seller": true
   },
   {
@@ -1277,7 +1277,7 @@
     "low": 87.01,
     "low_days": 365,
     "price": 87.01,
-    "usual": 183.74,
+    "usual": 183.16,
     "best": true
   },
   {
@@ -1365,7 +1365,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 75.46,
+    "usual": 75.29,
     "other_seller": true
   },
   {
@@ -1455,8 +1455,8 @@
     "checked": "2026-12-30",
     "low": 79.99,
     "low_days": 365,
-    "price": 99.56,
-    "usual": 157.43,
+    "price": 99.0,
+    "usual": 156.62,
     "other_seller": true
   },
   {
@@ -1506,7 +1506,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 142.07,
+    "usual": 141.62,
     "other_seller": true
   },
   {
@@ -1806,7 +1806,7 @@
     "low": 200.7,
     "low_days": 365,
     "price": 200.7,
-    "usual": 283.5
+    "usual": 282.9
   },
   {
     "category": "music",
@@ -1897,7 +1897,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 276.44,
+    "usual": 275.83,
     "other_seller": true
   },
   {
@@ -1910,7 +1910,7 @@
     "low": 101.12,
     "low_days": 365,
     "price": 103.75,
-    "usual": 168.21
+    "usual": 167.81
   },
   {
     "category": "garden",
@@ -2640,8 +2640,7 @@
     "low_days": 365,
     "price": 236.9,
     "usual": 374.64,
-    "other_seller": true,
-    "best": true
+    "other_seller": true
   },
   {
     "category": "home",
@@ -2916,7 +2915,7 @@
     "low": 49.99,
     "low_days": 365,
     "price": 49.99,
-    "usual": 70.58
+    "usual": 70.55
   },
   {
     "category": "beauty",
@@ -3186,7 +3185,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 177.9,
-    "usual": 114.96
+    "usual": 115.02
   },
   {
     "category": "sports",
@@ -3222,7 +3221,7 @@
     "low": 106.87,
     "low_days": 365,
     "price": 117.5,
-    "usual": 157.94
+    "usual": 157.65
   },
   {
     "category": "sports",
@@ -3246,7 +3245,7 @@
     "low": 106.0,
     "low_days": 365,
     "price": 114.4,
-    "usual": 149.58
+    "usual": 149.19
   },
   {
     "category": "beauty",
@@ -3258,7 +3257,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 541.83
+    "usual": 540.56
   },
   {
     "category": "beauty",
@@ -3308,7 +3307,7 @@
     "low": 159.93,
     "low_days": 365,
     "price": 159.93,
-    "usual": 247.16
+    "usual": 247.01
   },
   {
     "category": "beauty",
@@ -3332,7 +3331,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 72.75,
+    "usual": 72.53,
     "other_seller": true
   },
   {
@@ -3477,7 +3476,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 85.56,
+    "usual": 85.41,
     "other_seller": true
   },
   {
@@ -3541,7 +3540,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.57,
-    "usual": 112.9
+    "usual": 112.62
   },
   {
     "category": "perfumes",
@@ -3553,7 +3552,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 89.55,
+    "usual": 89.39,
     "other_seller": true
   },
   {
@@ -3579,7 +3578,7 @@
     "low": 45.97,
     "low_days": 365,
     "price": 45.97,
-    "usual": 73.96
+    "usual": 73.83
   },
   {
     "category": "designer",
@@ -3752,7 +3751,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 116.37,
+    "usual": 115.06,
     "other_seller": true
   },
   {
@@ -4468,7 +4467,7 @@
     "low": 272.34,
     "low_days": 365,
     "price": 417.97,
-    "usual": 611.5,
+    "usual": 608.04,
     "other_seller": true
   },
   {
@@ -4480,10 +4479,10 @@
     "checked": "2026-12-30",
     "low": 248.12,
     "low_days": 365,
+    "ended": "2026-12-30",
     "price": 526.0,
     "usual": 489.94,
-    "other_seller": true,
-    "ended": "2026-12-30"
+    "other_seller": true
   },
   {
     "category": "kids",
@@ -4495,7 +4494,7 @@
     "low": 159.95,
     "low_days": 365,
     "price": 159.95,
-    "usual": 227.78,
+    "usual": 227.18,
     "other_seller": true
   },
   {
@@ -4521,7 +4520,7 @@
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 100.33
+    "usual": 99.81
   },
   {
     "category": "designer",
@@ -4645,7 +4644,7 @@
     "low": 84.46,
     "low_days": 365,
     "price": 84.46,
-    "usual": 129.39,
+    "usual": 129.11,
     "other_seller": true
   },
   {
@@ -4981,9 +4980,9 @@
     "checked": "2026-12-30",
     "low": 126.3,
     "low_days": 365,
+    "ended": "2026-12-30",
     "price": 431.43,
-    "usual": 225.33,
-    "ended": "2026-12-30"
+    "usual": 225.33
   },
   {
     "category": "phones",
@@ -4996,7 +4995,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 279.99,
-    "usual": 316.61
+    "usual": 316.25
   },
   {
     "category": "home",
@@ -5071,7 +5070,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 129.13,
+    "usual": 128.77,
     "other_seller": true
   },
   {
@@ -5084,7 +5083,7 @@
     "low": 42.69,
     "low_days": 365,
     "price": 42.69,
-    "usual": 71.7
+    "usual": 71.37
   },
   {
     "category": "perfumes",
@@ -5096,19 +5095,18 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 76.82
+    "usual": 76.54
   },
   {
     "category": "perfumes",
     "name": "Set de regalo Dolce & Gabbana Light Blue Eau de Toilette 50 ml (Contiene 50 ml",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0FT1PXW3M",
-    "deal": false,
+    "deal": true,
     "checked": "2026-12-30",
     "low": 69.58,
     "low_days": 365,
-    "ended": "2026-12-28",
-    "price": 127.92,
+    "price": 69.9,
     "usual": 93.06,
     "other_seller": true
   },
@@ -5173,7 +5171,7 @@
     "low": 71.48,
     "low_days": 365,
     "price": 80.7,
-    "usual": 106.69
+    "usual": 106.52
   },
   {
     "category": "designer",
@@ -5910,11 +5908,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B09QT1FHPM",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 122.1,
     "low_days": 365,
     "price": 122.1,
-    "usual": 231.95
+    "usual": 231.82
   },
   {
     "category": "designer",
@@ -5975,7 +5973,7 @@
     "low": 70.4,
     "low_days": 365,
     "price": 70.4,
-    "usual": 353.89,
+    "usual": 349.29,
     "other_seller": true,
     "best": true
   },
@@ -6003,7 +6001,7 @@
     "low": 84.7,
     "low_days": 365,
     "price": 84.7,
-    "usual": 151.35,
+    "usual": 151.07,
     "other_seller": true,
     "best": true
   },
@@ -6026,9 +6024,9 @@
     "url": "https://www.amazon.es/dp/B071LLZJZL",
     "deal": true,
     "checked": "2026-12-30",
-    "low": 81.66,
+    "low": 78.61,
     "low_days": 365,
-    "price": 81.66,
+    "price": 78.61,
     "usual": 120.0,
     "other_seller": true
   },
@@ -6042,7 +6040,7 @@
     "low": 98.72,
     "low_days": 365,
     "price": 98.72,
-    "usual": 140.82,
+    "usual": 140.53,
     "other_seller": true
   },
   {
@@ -7151,7 +7149,7 @@
     "low": 48.65,
     "low_days": 365,
     "price": 48.65,
-    "usual": 71.47
+    "usual": 71.23
   },
   {
     "category": "wine",
@@ -7175,20 +7173,21 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 537.47
+    "usual": 535.93
   },
   {
     "category": "perfumes",
     "name": "Chloé Nomade Eau de Parfum Spray para Mujer- 50 ml",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B079P8QHHG",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 35.2,
     "low_days": 365,
-    "price": 35.2,
-    "usual": 66.06,
-    "other_seller": true
+    "price": 62.25,
+    "usual": 65.96,
+    "other_seller": true,
+    "ended": "2026-12-30"
   },
   {
     "category": "perfumes",
@@ -7654,13 +7653,12 @@
     "name": "Panasonic ER-GK80-S503 - Rasoio per corporale ricaricabile da uomo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B07RGV92FM",
-    "deal": false,
+    "deal": true,
     "checked": "2026-12-30",
     "low": 52.99,
     "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 74.99,
-    "usual": 83.06
+    "price": 52.99,
+    "usual": 82.86
   },
   {
     "category": "perfumes",
@@ -7671,8 +7669,8 @@
     "checked": "2026-12-30",
     "low": 48.64,
     "low_days": 365,
-    "price": 49.51,
-    "usual": 74.95
+    "price": 50.37,
+    "usual": 74.81
   },
   {
     "category": "garden",
@@ -7708,7 +7706,7 @@
     "low": 89.64,
     "low_days": 365,
     "price": 89.64,
-    "usual": 128.79
+    "usual": 128.74
   },
   {
     "category": "designer",
@@ -8211,7 +8209,7 @@
     "low": 51.66,
     "low_days": 365,
     "price": 51.66,
-    "usual": 84.04
+    "usual": 83.85
   },
   {
     "category": "luggage",
@@ -8495,11 +8493,11 @@
     "url": "https://www.amazon.es/dp/B0DD4CNWYJ",
     "deal": true,
     "checked": "2026-12-30",
+    "low": 66.99,
+    "low_days": 365,
     "price": 66.99,
     "usual": 101.96,
-    "other_seller": true,
-    "low": 66.99,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "wine",
@@ -8508,9 +8506,35 @@
     "url": "https://www.amazon.es/dp/B0H4HFXKWB",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 39.45,
-    "usual": 58.01,
     "low": 37.61,
+    "low_days": 365,
+    "price": 39.45,
+    "usual": 58.01
+  },
+  {
+    "category": "tools",
+    "name": "Bosch EXPERT Abbruch- und Montageset",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GYNNKC1L",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 77.99,
+    "usual": 127.75,
+    "low": 77.99,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "wine",
+    "name": "Cuvee Vaux Brut, 0.75 l",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B006NVBMZW",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 22.95,
+    "usual": 33.42,
+    "other_seller": true,
+    "low": 22.95,
     "low_days": 365
   }
 ]

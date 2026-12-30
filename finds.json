@@ -334,7 +334,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GSH7T7VW",
     "deal": false,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 59.99,
     "low_days": 365,
     "ended": "2026-12-29",
@@ -478,7 +478,7 @@
     "low": 179.0,
     "low_days": 365,
     "price": 199.0,
-    "usual": 268.44,
+    "usual": 267.25,
     "other_seller": true
   },
   {
@@ -619,7 +619,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 86.97
+    "usual": 87.25
   },
   {
     "category": "smarthome",
@@ -787,7 +787,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 138.43
+    "usual": 138.89
   },
   {
     "category": "smarthome",
@@ -839,7 +839,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 174.82
+    "usual": 175.65
   },
   {
     "category": "smarthome",
@@ -1005,7 +1005,7 @@
     "low": 169.99,
     "low_days": 365,
     "price": 169.99,
-    "usual": 246.04,
+    "usual": 245.55,
     "other_seller": true
   },
   {
@@ -1390,8 +1390,8 @@
     "checked": "2026-12-30",
     "low": 44.87,
     "low_days": 365,
-    "price": 44.87,
-    "usual": 75.57,
+    "price": 46.0,
+    "usual": 75.55,
     "other_seller": true
   },
   {
@@ -1583,7 +1583,7 @@
     "low": 73.14,
     "low_days": 365,
     "price": 73.14,
-    "usual": 124.47
+    "usual": 124.1
   },
   {
     "category": "pcparts",
@@ -1731,7 +1731,7 @@
     "low": 186.08,
     "low_days": 365,
     "price": 186.08,
-    "usual": 299.21
+    "usual": 298.08
   },
   {
     "category": "music",
@@ -2346,8 +2346,8 @@
     "low": 55.83,
     "low_days": 365,
     "ended": "2026-12-27",
-    "price": 82.55,
-    "usual": 87.02,
+    "price": 83.41,
+    "usual": 86.95,
     "other_seller": true
   },
   {
@@ -2486,7 +2486,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 199.69,
+    "usual": 199.36,
     "other_seller": true
   },
   {
@@ -2513,7 +2513,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 117.01,
-    "usual": 120.4
+    "usual": 120.31
   },
   {
     "category": "sports",
@@ -2539,7 +2539,7 @@
     "low": 45.68,
     "low_days": 365,
     "price": 52.3,
-    "usual": 96.97
+    "usual": 96.51
   },
   {
     "category": "whisky",
@@ -2563,7 +2563,7 @@
     "low": 28.95,
     "low_days": 365,
     "price": 28.95,
-    "usual": 51.27,
+    "usual": 51.18,
     "best": true
   },
   {
@@ -2666,7 +2666,7 @@
     "low": 52.19,
     "low_days": 365,
     "price": 52.19,
-    "usual": 121.17,
+    "usual": 120.78,
     "best": true
   },
   {
@@ -2752,13 +2752,12 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FXHB3JC1",
     "deal": false,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 121.75,
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 165.75,
-    "usual": 184.9,
-    "other_seller": true
+    "usual": 184.48
   },
   {
     "category": "luggage",
@@ -2942,7 +2941,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 65.95,
-    "usual": 69.85,
+    "usual": 69.81,
     "other_seller": true
   },
   {
@@ -3018,7 +3017,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 65.75
+    "usual": 65.72
   },
   {
     "category": "beauty",
@@ -3083,7 +3082,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 224.95,
-    "usual": 209.17,
+    "usual": 209.19,
     "other_seller": true
   },
   {
@@ -3160,7 +3159,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 155.14,
-    "usual": 138.09
+    "usual": 138.13
   },
   {
     "category": "sports",
@@ -4242,7 +4241,7 @@
     "low": 188.99,
     "low_days": 365,
     "price": 188.99,
-    "usual": 269.4
+    "usual": 268.88
   },
   {
     "category": "beauty",
@@ -4955,7 +4954,7 @@
     "low": 699.99,
     "low_days": 365,
     "price": 739.7,
-    "usual": 1111.22
+    "usual": 1107.97
   },
   {
     "category": "laptops",
@@ -5622,7 +5621,7 @@
     "low": 67.16,
     "low_days": 365,
     "price": 80.66,
-    "usual": 139.71,
+    "usual": 139.22,
     "other_seller": true
   },
   {
@@ -5644,11 +5643,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0F7QKYVJL",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 159.31,
+    "usual": 158.91,
     "other_seller": true
   },
   {
@@ -5697,7 +5696,7 @@
     "low": 203.81,
     "low_days": 365,
     "price": 211.89,
-    "usual": 302.62
+    "usual": 302.57
   },
   {
     "category": "luggage",
@@ -5710,7 +5709,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 40.0,
-    "usual": 35.7
+    "usual": 36.08
   },
   {
     "category": "luggage",
@@ -5787,7 +5786,7 @@
     "low": 57.87,
     "low_days": 365,
     "price": 57.87,
-    "usual": 108.44
+    "usual": 108.36
   },
   {
     "category": "designer",
@@ -5799,7 +5798,7 @@
     "low": 156.0,
     "low_days": 365,
     "price": 156.0,
-    "usual": 235.02
+    "usual": 234.35
   },
   {
     "category": "designer",
@@ -5811,7 +5810,7 @@
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 223.03
+    "usual": 222.45
   },
   {
     "category": "designer",
@@ -5883,11 +5882,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DQQC6J23",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 110.47,
     "low_days": 365,
     "price": 110.72,
-    "usual": 196.88,
+    "usual": 196.62,
     "other_seller": true
   },
   {
@@ -5924,7 +5923,7 @@
     "low": 58.7,
     "low_days": 365,
     "price": 73.25,
-    "usual": 117.52
+    "usual": 117.42
   },
   {
     "category": "designer",
@@ -6456,7 +6455,7 @@
     "low": 55.99,
     "low_days": 365,
     "price": 56.99,
-    "usual": 76.4
+    "usual": 76.24
   },
   {
     "category": "networking",
@@ -6500,12 +6499,14 @@
     "name": "Braun Serie 7 Regolabarba Uomo, 12 Accessori, Custodia BT7545 Grigio",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DQWLLM7Z",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 64.99,
     "low_days": 365,
-    "price": 64.99,
-    "usual": 92.92
+    "price": 92.0,
+    "usual": 92.76,
+    "other_seller": true,
+    "ended": "2026-12-30"
   },
   {
     "category": "designer",
@@ -6934,7 +6935,7 @@
     "low": 93.99,
     "low_days": 365,
     "price": 93.99,
-    "usual": 145.75
+    "usual": 145.48
   },
   {
     "category": "sports",
@@ -6966,7 +6967,7 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DSCLZHPW",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 126.99,
     "low_days": 365,
     "price": 137.68,
@@ -6978,12 +6979,14 @@
     "name": "Maison Margiela Replica By the Fireplace 100 ml",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B016PIL63K",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 59.12,
     "low_days": 365,
-    "price": 59.12,
-    "usual": 110.65
+    "price": 170.24,
+    "usual": 110.71,
+    "other_seller": true,
+    "ended": "2026-12-30"
   },
   {
     "category": "designer",
@@ -7021,7 +7024,7 @@
     "low": 68.0,
     "low_days": 365,
     "price": 68.0,
-    "usual": 105.27,
+    "usual": 105.04,
     "other_seller": true
   },
   {
@@ -7466,8 +7469,8 @@
     "checked": "2026-12-30",
     "low": 247.08,
     "low_days": 365,
-    "price": 247.25,
-    "usual": 354.1,
+    "price": 247.43,
+    "usual": 352.94,
     "other_seller": true
   },
   {
@@ -7479,10 +7482,10 @@
     "checked": "2026-12-30",
     "low": 375.89,
     "low_days": 365,
+    "ended": "2026-12-30",
     "price": 616.88,
     "usual": 538.09,
-    "other_seller": true,
-    "ended": "2026-12-30"
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -7491,10 +7494,10 @@
     "url": "https://www.amazon.it/dp/B0H82BHJ41",
     "deal": true,
     "checked": "2026-12-30",
-    "low": 155.9,
+    "low": 150.0,
     "low_days": 365,
-    "price": 155.9,
-    "usual": 226.62,
+    "price": 150.0,
+    "usual": 225.5,
     "other_seller": true
   },
   {
@@ -7507,7 +7510,7 @@
     "low": 84.97,
     "low_days": 365,
     "price": 84.97,
-    "usual": 126.72
+    "usual": 126.43
   },
   {
     "category": "luggage",
@@ -7519,7 +7522,7 @@
     "low": 41.49,
     "low_days": 365,
     "price": 41.49,
-    "usual": 92.24
+    "usual": 91.72
   },
   {
     "category": "luggage",
@@ -7555,7 +7558,7 @@
     "low": 109.36,
     "low_days": 365,
     "price": 109.36,
-    "usual": 163.45
+    "usual": 162.97
   },
   {
     "category": "luggage",
@@ -7591,7 +7594,7 @@
     "low": 51.19,
     "low_days": 365,
     "price": 56.17,
-    "usual": 81.09
+    "usual": 80.71
   },
   {
     "category": "phones",
@@ -7617,7 +7620,7 @@
     "low": 83.4,
     "low_days": 365,
     "price": 83.4,
-    "usual": 124.0
+    "usual": 123.99
   },
   {
     "category": "pcparts",
@@ -8035,7 +8038,7 @@
     "low": 79.44,
     "low_days": 365,
     "price": 90.47,
-    "usual": 132.56
+    "usual": 132.46
   },
   {
     "category": "luggage",
@@ -8097,7 +8100,7 @@
     "low": 70.11,
     "low_days": 365,
     "price": 75.03,
-    "usual": 117.97
+    "usual": 117.72
   },
   {
     "category": "designer",
@@ -8120,8 +8123,8 @@
     "checked": "2026-12-30",
     "low": 170.51,
     "low_days": 365,
-    "price": 170.82,
-    "usual": 285.03,
+    "price": 170.83,
+    "usual": 284.4,
     "other_seller": true
   },
   {
@@ -8134,7 +8137,7 @@
     "low": 123.27,
     "low_days": 365,
     "price": 123.57,
-    "usual": 188.52
+    "usual": 188.11
   },
   {
     "category": "designer",
@@ -8146,7 +8149,7 @@
     "low": 149.67,
     "low_days": 365,
     "price": 149.67,
-    "usual": 228.16,
+    "usual": 227.59,
     "other_seller": true
   },
   {
@@ -8156,10 +8159,10 @@
     "url": "https://www.amazon.it/dp/B0G7K6ZC95",
     "deal": true,
     "checked": "2026-12-30",
-    "low": 170.83,
+    "low": 170.82,
     "low_days": 365,
-    "price": 170.83,
-    "usual": 294.99,
+    "price": 170.82,
+    "usual": 294.36,
     "other_seller": true
   },
   {
@@ -8368,10 +8371,10 @@
     "url": "https://www.amazon.de/dp/B08RZ73RSR",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 81.62,
-    "usual": 125.21,
     "low": 72.0,
-    "low_days": 365
+    "low_days": 365,
+    "price": 81.62,
+    "usual": 125.21
   },
   {
     "category": "designer",
@@ -8380,10 +8383,74 @@
     "url": "https://www.amazon.it/dp/B0BVKHDDKT",
     "deal": true,
     "checked": "2026-12-30",
+    "low": 68.0,
+    "low_days": 365,
     "price": 68.0,
     "usual": 109.14,
+    "other_seller": true
+  },
+  {
+    "category": "luggage",
+    "name": "travelite NFL Bolsa de Viaje con Ruedas Green Bay Packers",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GVP3KJQK",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 55.14,
+    "usual": 80.32,
+    "low": 52.28,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Lacoste Lunettes de Soleil L6082S Transparent light grey 55/19/145 UNISEX",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GF953B4N",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 93.0,
+    "usual": 135.77,
     "other_seller": true,
-    "low": 68.0,
+    "low": 93.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Montre Philipp Plein Analogique Quartz pour Femmes Date Superlative",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0FKBVNXN1",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 273.9,
+    "usual": 397.98,
+    "other_seller": true,
+    "low": 271.74,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Tommy Hilfiger Gafas de Sol TH 1939/S Havana/blue 51/22/150 Hombres",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0BFR83SYV",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 74.0,
+    "usual": 119.19,
+    "other_seller": true,
+    "low": 74.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Plein Sport Thunder Force",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0CYCQW4B1",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 119.0,
+    "usual": 171.01,
+    "other_seller": true,
+    "low": 119.0,
     "low_days": 365
   }
 ]

@@ -22,7 +22,7 @@
     },
     "ended": "2026-12-26",
     "price": 2589.0,
-    "usual": 2337.18
+    "usual": 2337.86
   },
   {
     "category": "tablets",
@@ -363,7 +363,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 80.5
+    "usual": 80.48
   },
   {
     "category": "smarthome",
@@ -528,7 +528,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 98.01
+    "usual": 97.43
   },
   {
     "category": "smarthome",
@@ -876,7 +876,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 87.15
+    "usual": 87.45
   },
   {
     "category": "smarthome",
@@ -888,7 +888,7 @@
     "low": 54.46,
     "low_days": 365,
     "price": 54.99,
-    "usual": 89.55
+    "usual": 89.49
   },
   {
     "category": "smarthome",
@@ -927,7 +927,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 138.94
+    "usual": 139.44
   },
   {
     "category": "smarthome",
@@ -1428,7 +1428,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 82.41,
-    "usual": 75.98,
+    "usual": 75.96,
     "other_seller": true
   },
   {
@@ -1569,7 +1569,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 125.99,
-    "usual": 237.22,
+    "usual": 235.64,
     "other_seller": true
   },
   {
@@ -2197,7 +2197,7 @@
     "low": 399.0,
     "low_days": 365,
     "price": 399.0,
-    "usual": 672.22,
+    "usual": 670.56,
     "other_seller": true
   },
   {
@@ -2210,7 +2210,7 @@
     "low": 70.19,
     "low_days": 365,
     "price": 80.0,
-    "usual": 121.99,
+    "usual": 121.75,
     "other_seller": true
   },
   {
@@ -2272,7 +2272,7 @@
     "low": 92.8,
     "low_days": 365,
     "price": 92.8,
-    "usual": 135.48
+    "usual": 135.17
   },
   {
     "category": "sports",
@@ -2373,7 +2373,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 55.38,
-    "usual": 59.07
+    "usual": 59.03
   },
   {
     "category": "sports",
@@ -2679,7 +2679,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 168.19,
+    "usual": 167.56,
     "other_seller": true,
     "best": true
   },
@@ -2866,7 +2866,7 @@
     "low": 129.99,
     "low_days": 365,
     "price": 129.99,
-    "usual": 245.76
+    "usual": 245.56
   },
   {
     "category": "beauty",
@@ -2903,7 +2903,7 @@
     "low": 159.99,
     "low_days": 365,
     "price": 159.99,
-    "usual": 230.13
+    "usual": 230.04
   },
   {
     "category": "beauty",
@@ -2927,7 +2927,7 @@
     "low": 37.69,
     "low_days": 365,
     "price": 37.69,
-    "usual": 56.73,
+    "usual": 56.59,
     "other_seller": true
   },
   {
@@ -3911,7 +3911,7 @@
     "low": 72.19,
     "low_days": 365,
     "price": 72.19,
-    "usual": 118.67
+    "usual": 118.19
   },
   {
     "category": "designer",
@@ -3955,12 +3955,12 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FDGWDLLB",
     "deal": false,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 70.36,
     "low_days": 365,
     "ended": "2026-12-29",
-    "price": 107.9,
-    "usual": 107.47
+    "price": 108.06,
+    "usual": 107.61
   },
   {
     "category": "designer",
@@ -4044,7 +4044,7 @@
     "low": 159.78,
     "low_days": 365,
     "price": 163.03,
-    "usual": 230.2
+    "usual": 229.8
   },
   {
     "category": "designer",
@@ -4106,7 +4106,7 @@
     "low": 74.99,
     "low_days": 365,
     "price": 74.99,
-    "usual": 116.17
+    "usual": 115.91
   },
   {
     "category": "beauty",
@@ -4181,7 +4181,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 33.99,
-    "usual": 47.84
+    "usual": 47.76
   },
   {
     "category": "beauty",
@@ -4290,7 +4290,7 @@
     "low": 47.02,
     "low_days": 365,
     "price": 47.4,
-    "usual": 87.85,
+    "usual": 87.57,
     "other_seller": true
   },
   {
@@ -4367,7 +4367,7 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 497.95
+    "usual": 497.84
   },
   {
     "category": "beauty",
@@ -4696,7 +4696,7 @@
     "low": 132.9,
     "low_days": 365,
     "price": 132.9,
-    "usual": 198.94,
+    "usual": 198.57,
     "other_seller": true
   },
   {
@@ -5484,7 +5484,7 @@
     "low": 64.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 92.23,
+    "usual": 92.06,
     "other_seller": true
   },
   {
@@ -5496,9 +5496,9 @@
     "checked": "2026-12-30",
     "low": 49.39,
     "low_days": 365,
+    "ended": "2026-12-30",
     "price": 81.38,
-    "usual": 77.7,
-    "ended": "2026-12-30"
+    "usual": 77.7
   },
   {
     "category": "designer",
@@ -5536,7 +5536,7 @@
     "low": 360.35,
     "low_days": 365,
     "price": 373.65,
-    "usual": 636.78,
+    "usual": 635.02,
     "other_seller": true
   },
   {
@@ -5549,7 +5549,7 @@
     "low": 145.38,
     "low_days": 365,
     "price": 155.57,
-    "usual": 253.27
+    "usual": 253.22
   },
   {
     "category": "designer",
@@ -5561,7 +5561,7 @@
     "low": 214.82,
     "low_days": 365,
     "price": 217.98,
-    "usual": 357.32
+    "usual": 356.37
   },
   {
     "category": "designer",
@@ -5574,7 +5574,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 219.0,
-    "usual": 145.73
+    "usual": 145.81
   },
   {
     "category": "designer",
@@ -5599,8 +5599,8 @@
     "checked": "2026-12-30",
     "low": 78.6,
     "low_days": 365,
-    "price": 85.82,
-    "usual": 122.7
+    "price": 86.1,
+    "usual": 122.42
   },
   {
     "category": "audio",
@@ -5658,12 +5658,13 @@
     "name": "Cooler Master ML 360 Atmos II Pixel LED White",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0FM7J4KCG",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 84.9,
     "low_days": 365,
-    "price": 84.9,
-    "usual": 121.69
+    "price": 159.49,
+    "usual": 121.74,
+    "ended": "2026-12-30"
   },
   {
     "category": "music",
@@ -6218,7 +6219,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 104.53,
+    "usual": 104.31,
     "other_seller": true
   },
   {
@@ -6231,7 +6232,7 @@
     "low": 82.95,
     "low_days": 365,
     "price": 89.95,
-    "usual": 129.6
+    "usual": 129.24
   },
   {
     "category": "ski",
@@ -6243,7 +6244,7 @@
     "low": 116.5,
     "low_days": 365,
     "price": 116.5,
-    "usual": 170.91
+    "usual": 170.39
   },
   {
     "category": "smarthome",
@@ -6267,7 +6268,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 78.38,
-    "usual": 67.66
+    "usual": 67.68
   },
   {
     "category": "ski",
@@ -6747,7 +6748,7 @@
     "low": 860.44,
     "low_days": 365,
     "price": 860.44,
-    "usual": 1372.05,
+    "usual": 1369.69,
     "best": true
   },
   {
@@ -6784,7 +6785,7 @@
     "low": 94.57,
     "low_days": 365,
     "price": 104.89,
-    "usual": 149.25
+    "usual": 148.91
   },
   {
     "category": "music",
@@ -6822,7 +6823,7 @@
     "low": 60.87,
     "low_days": 365,
     "price": 60.87,
-    "usual": 95.19
+    "usual": 94.86
   },
   {
     "category": "luggage",
@@ -6830,11 +6831,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FXN3HHXY",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 57.13,
     "low_days": 365,
     "price": 57.13,
-    "usual": 87.36
+    "usual": 87.09
   },
   {
     "category": "beauty",
@@ -6858,8 +6859,8 @@
     "checked": "2026-12-30",
     "low": 356.13,
     "low_days": 365,
-    "price": 439.53,
-    "usual": 540.62,
+    "price": 444.02,
+    "usual": 540.12,
     "other_seller": true
   },
   {
@@ -6872,7 +6873,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 111.77,
-    "usual": 158.85,
+    "usual": 158.5,
     "other_seller": true
   },
   {
@@ -6912,7 +6913,7 @@
     "low": 68.71,
     "low_days": 365,
     "price": 68.71,
-    "usual": 115.59
+    "usual": 115.25
   },
   {
     "category": "sports",
@@ -7393,11 +7394,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B085B2S3MD",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 103.49,
     "low_days": 365,
     "price": 117.95,
-    "usual": 171.17
+    "usual": 170.78
   },
   {
     "category": "kids",
@@ -7911,11 +7912,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0FF54HQVV",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 61.02,
     "low_days": 365,
     "price": 65.72,
-    "usual": 101.19
+    "usual": 101.12
   },
   {
     "category": "wine",
@@ -7964,7 +7965,7 @@
     "low": 87.5,
     "low_days": 365,
     "price": 87.5,
-    "usual": 138.08,
+    "usual": 137.55,
     "other_seller": true
   },
   {
@@ -8321,7 +8322,7 @@
     "low": 135.99,
     "low_days": 365,
     "price": 135.99,
-    "usual": 203.52,
+    "usual": 202.95,
     "other_seller": true
   },
   {
@@ -8334,7 +8335,7 @@
     "low": 150.95,
     "low_days": 365,
     "price": 150.95,
-    "usual": 220.66
+    "usual": 220.27
   },
   {
     "category": "luggage",
@@ -8346,7 +8347,7 @@
     "low": 101.09,
     "low_days": 365,
     "price": 101.09,
-    "usual": 179.64,
+    "usual": 179.15,
     "other_seller": true
   },
   {
@@ -8359,7 +8360,7 @@
     "low": 39.64,
     "low_days": 365,
     "price": 45.49,
-    "usual": 70.76
+    "usual": 70.55
   },
   {
     "category": "designer",
@@ -8634,11 +8635,11 @@
     "url": "https://www.amazon.es/dp/B0DS6JC9SP",
     "deal": true,
     "checked": "2026-12-30",
+    "low": 162.98,
+    "low_days": 365,
     "price": 170.72,
     "usual": 306.81,
-    "other_seller": true,
-    "low": 162.98,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -8647,10 +8648,10 @@
     "url": "https://www.amazon.es/dp/B0G349NKP7",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 96.85,
-    "usual": 140.7,
     "low": 96.85,
-    "low_days": 365
+    "low_days": 365,
+    "price": 96.85,
+    "usual": 140.7
   },
   {
     "category": "ski",
@@ -8659,10 +8660,10 @@
     "url": "https://www.amazon.fr/dp/B0CJ2VW3RF",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 176.28,
-    "usual": 254.62,
     "low": 155.14,
-    "low_days": 365
+    "low_days": 365,
+    "price": 176.28,
+    "usual": 254.62
   },
   {
     "category": "smarthome",
@@ -8671,10 +8672,58 @@
     "url": "https://www.amazon.fr/dp/B00DG72MSM",
     "deal": true,
     "checked": "2026-12-30",
+    "low": 81.43,
+    "low_days": 365,
     "price": 81.43,
     "usual": 141.06,
-    "other_seller": true,
-    "low": 81.43,
+    "other_seller": true
+  },
+  {
+    "category": "luggage",
+    "name": "HAUPTSTADTKOFFER - X-Kölln - 2er Koffer-Set Trolley-Set Rollkoffer Reisekoffer",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B01H7D2RQ2",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 86.25,
+    "usual": 145.42,
+    "low": 86.25,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck FLYDUCK Trolley Large, champagner, Taglia unica, FLYDUCK",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0C5R936SP",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 99.99,
+    "usual": 169.38,
+    "low": 99.99,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck MD20 LEATHER BACKPACK",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FXN21NT3",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 100.57,
+    "usual": 158.64,
+    "low": 100.57,
+    "low_days": 365
+  },
+  {
+    "category": "luggage",
+    "name": "Mandarina Duck MELLOW LEATHER HUNTING BAG",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0DKYCQLSF",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 65.59,
+    "usual": 101.49,
+    "low": 57.46,
     "low_days": 365
   }
 ]

@@ -158,7 +158,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DT1HKRG2",
     "deal": false,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 153.26,
     "low_days": 365,
     "ended": "2026-12-27"
@@ -247,7 +247,8 @@
     "low_days": 365,
     "price": 409.49,
     "usual": 980.51,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "music",
@@ -258,8 +259,8 @@
     "checked": "2026-12-30",
     "low": 1080.26,
     "low_days": 365,
-    "price": 1099.68,
-    "usual": 1948.89,
+    "price": 1113.05,
+    "usual": 1938.07,
     "other_seller": true
   },
   {
@@ -285,10 +286,9 @@
     "checked": "2026-12-30",
     "low": 409.49,
     "low_days": 365,
-    "price": 409.49,
-    "usual": 1026.42,
-    "other_seller": true,
-    "best": true
+    "price": 759.45,
+    "usual": 1025.9,
+    "other_seller": true
   },
   {
     "category": "garden",
@@ -427,7 +427,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.39
+    "usual": 99.42
   },
   {
     "category": "smarthome",
@@ -644,7 +644,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 168.11
+    "usual": 168.09
   },
   {
     "category": "smarthome",
@@ -722,7 +722,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 86.27
+    "usual": 86.55
   },
   {
     "category": "smarthome",
@@ -735,7 +735,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 92.24
+    "usual": 92.57
   },
   {
     "category": "smarthome",
@@ -813,7 +813,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 76.67
+    "usual": 76.95
   },
   {
     "category": "smarthome",
@@ -915,7 +915,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 108.27
+    "usual": 108.71
   },
   {
     "category": "smarthome",
@@ -1058,7 +1058,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.08
+    "usual": 72.37
   },
   {
     "category": "smarthome",
@@ -1071,7 +1071,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 244.52
+    "usual": 245.27
   },
   {
     "category": "smarthome",
@@ -1379,7 +1379,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 150.58,
-    "usual": 80.63
+    "usual": 81.04
   },
   {
     "category": "networking",
@@ -1493,7 +1493,7 @@
     "low": 79.25,
     "low_days": 365,
     "price": 81.77,
-    "usual": 133.71,
+    "usual": 133.46,
     "other_seller": true
   },
   {
@@ -1545,7 +1545,7 @@
     "low": 125.99,
     "low_days": 365,
     "price": 136.49,
-    "usual": 196.08,
+    "usual": 195.64,
     "other_seller": true
   },
   {
@@ -1705,7 +1705,7 @@
     "low": 145.4,
     "low_days": 365,
     "price": 149.84,
-    "usual": 260.0
+    "usual": 259.28
   },
   {
     "category": "music",
@@ -1819,7 +1819,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 449.99,
-    "usual": 390.79
+    "usual": 390.81
   },
   {
     "category": "music",
@@ -1832,7 +1832,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 138.72,
-    "usual": 120.93,
+    "usual": 120.92,
     "other_seller": true
   },
   {
@@ -1857,9 +1857,9 @@
     "checked": "2026-12-30",
     "low": 66.0,
     "low_days": 365,
+    "ended": "2026-12-30",
     "price": 101.0,
-    "usual": 94.41,
-    "ended": "2026-12-30"
+    "usual": 94.41
   },
   {
     "category": "music",
@@ -1959,7 +1959,7 @@
     "low": 91.44,
     "low_days": 365,
     "price": 96.22,
-    "usual": 150.35
+    "usual": 150.0
   },
   {
     "category": "garden",
@@ -1971,7 +1971,7 @@
     "low": 114.95,
     "low_days": 365,
     "price": 139.08,
-    "usual": 197.42,
+    "usual": 197.08,
     "other_seller": true
   },
   {
@@ -2731,7 +2731,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 80.42
+    "usual": 80.18
   },
   {
     "category": "luggage",
@@ -2781,8 +2781,8 @@
     "checked": "2026-12-30",
     "low": 63.72,
     "low_days": 365,
-    "price": 65.68,
-    "usual": 91.19
+    "price": 67.61,
+    "usual": 91.15
   },
   {
     "category": "luggage",
@@ -2826,11 +2826,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DGLRR9HF",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 99.95,
     "low_days": 365,
     "price": 102.95,
-    "usual": 124.86
+    "usual": 124.77
   },
   {
     "category": "beauty",
@@ -2892,7 +2892,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 48.46,
-    "usual": 56.77
+    "usual": 56.73
   },
   {
     "category": "beauty",
@@ -3108,7 +3108,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 922.21,
+    "usual": 920.06,
     "other_seller": true
   },
   {
@@ -3133,7 +3133,7 @@
     "low": 51.99,
     "low_days": 365,
     "price": 51.99,
-    "usual": 97.33
+    "usual": 97.08
   },
   {
     "category": "sports",
@@ -3172,7 +3172,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 185.11,
+    "usual": 184.67,
     "other_seller": true
   },
   {
@@ -3198,7 +3198,7 @@
     "low": 84.99,
     "low_days": 365,
     "price": 84.99,
-    "usual": 128.15
+    "usual": 127.83
   },
   {
     "category": "sports",
@@ -3270,7 +3270,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 110.57,
+    "usual": 110.03,
     "other_seller": true
   },
   {
@@ -3279,11 +3279,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C8123MZS",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 110.37,
     "low_days": 365,
     "price": 110.37,
-    "usual": 175.88,
+    "usual": 175.43,
     "other_seller": true
   },
   {
@@ -3490,7 +3490,7 @@
     "low": 109.97,
     "low_days": 365,
     "price": 109.97,
-    "usual": 155.82
+    "usual": 155.46
   },
   {
     "category": "beauty",
@@ -3591,7 +3591,7 @@
     "low": 154.94,
     "low_days": 365,
     "price": 154.94,
-    "usual": 340.37,
+    "usual": 338.35,
     "other_seller": true
   },
   {
@@ -3628,7 +3628,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 302.43
+    "usual": 302.3
   },
   {
     "category": "luggage",
@@ -4476,14 +4476,14 @@
     "name": "2017 newest LEGO NASA Apollo Saturn V",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B077QYBL84",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 248.12,
     "low_days": 365,
-    "price": 248.12,
-    "usual": 491.25,
+    "price": 526.0,
+    "usual": 489.94,
     "other_seller": true,
-    "best": true
+    "ended": "2026-12-30"
   },
   {
     "category": "kids",
@@ -4545,7 +4545,7 @@
     "low": 358.8,
     "low_days": 365,
     "price": 373.65,
-    "usual": 637.42,
+    "usual": 635.81,
     "other_seller": true
   },
   {
@@ -4968,7 +4968,7 @@
     "low": 769.37,
     "low_days": 365,
     "price": 810.84,
-    "usual": 2513.48,
+    "usual": 2493.37,
     "other_seller": true,
     "best": true
   },
@@ -4977,12 +4977,13 @@
     "name": "XIAOMI Truclean W10 Pro Wet Dry Vacuum + Window Sensor 2",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0BD5K86LX",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-30",
     "low": 126.3,
     "low_days": 365,
-    "price": 126.3,
-    "usual": 225.26
+    "price": 431.43,
+    "usual": 225.33,
+    "ended": "2026-12-30"
   },
   {
     "category": "phones",
@@ -5020,7 +5021,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 61.59,
-    "usual": 50.17,
+    "usual": 50.23,
     "other_seller": true
   },
   {
@@ -5033,7 +5034,7 @@
     "low": 67.92,
     "low_days": 365,
     "price": 67.92,
-    "usual": 109.57
+    "usual": 109.35
   },
   {
     "category": "designer",
@@ -5054,11 +5055,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0G349C2L2",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 151.4,
     "low_days": 365,
     "price": 186.23,
-    "usual": 242.72
+    "usual": 242.45
   },
   {
     "category": "designer",
@@ -5121,7 +5122,7 @@
     "low": 78.0,
     "low_days": 365,
     "price": 88.68,
-    "usual": 132.41,
+    "usual": 132.14,
     "other_seller": true
   },
   {
@@ -5775,7 +5776,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 279.35,
-    "usual": 193.62,
+    "usual": 193.77,
     "other_seller": true
   },
   {
@@ -5901,7 +5902,7 @@
     "low": 145.0,
     "low_days": 365,
     "price": 145.0,
-    "usual": 215.49
+    "usual": 215.18
   },
   {
     "category": "designer",
@@ -5949,7 +5950,7 @@
     "low": 77.33,
     "low_days": 365,
     "price": 77.65,
-    "usual": 117.33,
+    "usual": 116.96,
     "other_seller": true
   },
   {
@@ -6003,7 +6004,8 @@
     "low_days": 365,
     "price": 84.7,
     "usual": 151.35,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "designer",
@@ -6469,7 +6471,7 @@
     "low": 43.47,
     "low_days": 365,
     "price": 43.47,
-    "usual": 62.6
+    "usual": 62.47
   },
   {
     "category": "networking",
@@ -6493,7 +6495,7 @@
     "low": 137.99,
     "low_days": 365,
     "price": 149.48,
-    "usual": 220.02,
+    "usual": 219.54,
     "other_seller": true
   },
   {
@@ -6520,7 +6522,7 @@
     "low": 115.6,
     "low_days": 365,
     "price": 115.6,
-    "usual": 195.44
+    "usual": 194.86
   },
   {
     "category": "pcparts",
@@ -6532,7 +6534,7 @@
     "low": 86.78,
     "low_days": 365,
     "price": 117.85,
-    "usual": 143.52
+    "usual": 143.26
   },
   {
     "category": "cameras",
@@ -7051,7 +7053,7 @@
     "low": 84.8,
     "low_days": 365,
     "price": 84.8,
-    "usual": 121.7
+    "usual": 121.4
   },
   {
     "category": "luggage",
@@ -7076,7 +7078,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 72.27,
-    "usual": 81.78
+    "usual": 81.64
   },
   {
     "category": "ski",
@@ -7088,7 +7090,7 @@
     "low": 95.99,
     "low_days": 365,
     "price": 112.99,
-    "usual": 162.78
+    "usual": 162.46
   },
   {
     "category": "wine",
@@ -7109,11 +7111,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C353TGZV",
     "deal": true,
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "low": 26.05,
     "low_days": 365,
     "price": 27.31,
-    "usual": 43.23
+    "usual": 43.12
   },
   {
     "category": "wine",
@@ -7125,7 +7127,7 @@
     "low": 119.82,
     "low_days": 365,
     "price": 119.82,
-    "usual": 185.52
+    "usual": 184.87
   },
   {
     "category": "wine",
@@ -7682,7 +7684,7 @@
     "low": 51.84,
     "low_days": 365,
     "price": 51.84,
-    "usual": 89.43
+    "usual": 89.34
   },
   {
     "category": "sports",
@@ -8197,7 +8199,7 @@
     "low": 63.87,
     "low_days": 365,
     "price": 68.49,
-    "usual": 104.98
+    "usual": 104.72
   },
   {
     "category": "luggage",
@@ -8221,7 +8223,7 @@
     "low": 68.98,
     "low_days": 365,
     "price": 68.98,
-    "usual": 114.99,
+    "usual": 114.76,
     "other_seller": true
   },
   {
@@ -8457,10 +8459,10 @@
     "url": "https://www.amazon.de/dp/B0H2D67SGS",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 68.26,
-    "usual": 143.97,
     "low": 68.26,
-    "low_days": 365
+    "low_days": 365,
+    "price": 68.26,
+    "usual": 143.97
   },
   {
     "category": "luggage",
@@ -8469,10 +8471,10 @@
     "url": "https://www.amazon.de/dp/B0BLHP67JN",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 90.85,
-    "usual": 144.74,
     "low": 87.21,
-    "low_days": 365
+    "low_days": 365,
+    "price": 90.85,
+    "usual": 144.74
   },
   {
     "category": "luggage",
@@ -8481,9 +8483,34 @@
     "url": "https://www.amazon.it/dp/B01KA2WTGU",
     "deal": true,
     "checked": "2026-12-30",
-    "price": 62.54,
-    "usual": 93.27,
     "low": 62.54,
+    "low_days": 365,
+    "price": 62.54,
+    "usual": 93.27
+  },
+  {
+    "category": "whisky",
+    "name": "Whisky Single Malt Glenlivet 15 Años 70 cl",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0DD4CNWYJ",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 66.99,
+    "usual": 101.96,
+    "other_seller": true,
+    "low": 66.99,
+    "low_days": 365
+  },
+  {
+    "category": "wine",
+    "name": "French Bloom - Le Blanc, Champagne 0,0º, 150cl",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0H4HFXKWB",
+    "deal": true,
+    "checked": "2026-12-30",
+    "price": 39.45,
+    "usual": 58.01,
+    "low": 37.61,
     "low_days": 365
   }
 ]

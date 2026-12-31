@@ -3831,42 +3831,6 @@
   },
   {
     "category": "designer",
-    "name": "Guess Cliff Herren Uhr 43 mm Edelstahl",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GL89MCTV",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 72.19,
-    "low_days": 365,
-    "price": 72.19,
-    "usual": 118.19
-  },
-  {
-    "category": "designer",
-    "name": "Calvin Klein Zwei-Zeiger-Quarzwerk-Uhr für Herren Kollektion CK Iconic mit",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DQ1PGPSX",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 87.0,
-    "low_days": 365,
-    "price": 87.0,
-    "usual": 122.85
-  },
-  {
-    "category": "designer",
-    "name": "Calvin Klein Zwei-Zeiger-Quarzwerk-Uhr für Damen Kollektion Gleam mit",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0CZ4JZ82P",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 96.66,
-    "low_days": 365,
-    "price": 103.01,
-    "usual": 147.37
-  },
-  {
-    "category": "designer",
     "name": "Love Moschino Schultertasche Damen Smaragd Einheitsgröße",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CNQ8SYWB",
@@ -3889,18 +3853,6 @@
     "price": 224.0,
     "usual": 433.66,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Orologio con Cronografo al Quarzo da Uomo Collezione LACOSTE.12.12",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0C7KMPGWL",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 80.51,
-    "low_days": 365,
-    "price": 80.51,
-    "usual": 145.22
   },
   {
     "category": "beauty",
@@ -4346,43 +4298,6 @@
   },
   {
     "category": "designer",
-    "name": "Diesel Orologio Analogico Quarzo Uomo con Cinturino in Pelle DZ7419",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B07N339WN1",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 135.32,
-    "low_days": 365,
-    "price": 150.39,
-    "usual": 237.95
-  },
-  {
-    "category": "designer",
-    "name": "Philipp Plein Orologio da uomo analogico automatico $KELETON",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B09SHLTF3R",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 358.8,
-    "low_days": 365,
-    "price": 373.65,
-    "usual": 634.05,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Diesel Orologio Griffed da uomo, movimento cronografo al quarzo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B07VDNTQ21",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 116.0,
-    "low_days": 365,
-    "price": 116.0,
-    "usual": 192.4
-  },
-  {
-    "category": "designer",
     "name": "Carrera Occhiali da Sole 1055/S Black/Dark Grey Shaded 62/15/145 uomo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0BVHCZPF1",
@@ -4644,18 +4559,6 @@
   },
   {
     "category": "designer",
-    "name": "Lacoste Orologio Analogico al Quarzo da Donna Collezione VICTORIA con Cinturino",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B00ENWRPUY",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 80.22,
-    "low_days": 365,
-    "price": 84.16,
-    "usual": 123.54
-  },
-  {
-    "category": "designer",
     "name": "KARL LAGERFELD Borsa a tracolla porta-telefono Maybelle da donna",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DWYBQSYT",
@@ -4680,18 +4583,6 @@
     "price": 179.3,
     "usual": 129.2,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Orologio Quarzo Multifunzione Analogico-Digitale da uomo Collezione",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0DFX1JWB3",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 67.84,
-    "low_days": 365,
-    "price": 70.45,
-    "usual": 92.76
   },
   {
     "category": "tv",
@@ -4785,19 +4676,6 @@
   },
   {
     "category": "designer",
-    "name": "Diesel Orologio Cronografo Quarzo Uomo con Cinturino in Acciaio Inossidabile",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B00B8EAYJ4",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 145.0,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 197.69,
-    "usual": 219.42
-  },
-  {
-    "category": "designer",
     "name": "Carrera Occhiali da Sole 1062/S Matte black gold black 62/14/145 Uomo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CCJNMRJL",
@@ -4886,18 +4764,6 @@
     "price": 56.21,
     "usual": 100.86,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Calvin Klein Orologio Con Movimento Al Quarzo A Due Lancette da Donna",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G1WKS9D9",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 99.86,
-    "low_days": 365,
-    "price": 99.86,
-    "usual": 149.61
   },
   {
     "category": "ski",
@@ -5012,32 +4878,6 @@
   },
   {
     "category": "designer",
-    "name": "Philipp Plein $KELETON Montre analogique Automatique pour Homme",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B09SHLTF3R",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 358.8,
-    "low_days": 365,
-    "price": 373.65,
-    "usual": 623.19,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Montre Guess",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0B9Q2X6DQ",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 79.23,
-    "low_days": 365,
-    "price": 82.64,
-    "usual": 109.63,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "KARL LAGERFELD Sac à bandoulière Maybelle pour femme, M, Kl Image 2, M",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DWYBQSYT",
@@ -5047,33 +4887,6 @@
     "low_days": 365,
     "price": 93.86,
     "usual": 120.35,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "GUESS Montre Analogique Quartz pour Femmes Charlotte",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0D9QD18DK",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 99.0,
-    "low_days": 365,
-    "price": 116.0,
-    "usual": 142.35,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Citizen Montre décontractée NJ0150-56Z, Argenté., Taille Unique, Bracelet",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0DJ95N7HF",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 213.32,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 310.23,
-    "usual": 313.56,
     "other_seller": true
   },
   {
@@ -5089,43 +4902,6 @@
     "price": 164.8,
     "usual": 137.48,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Montre Analogique à Quartz pour Femme avec Bracelet en Cuir Argent et",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B00ENWRPUY",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 104.54,
-    "low_days": 365,
-    "price": 104.55,
-    "usual": 150.46
-  },
-  {
-    "category": "designer",
-    "name": "Diesel DZ2227 Montre",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0FD9XN67P",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 173.0,
-    "low_days": 365,
-    "price": 173.0,
-    "usual": 245.81
-  },
-  {
-    "category": "designer",
-    "name": "Calvin Klein Reloj Analógico Geometric Elegance para Mujer de Acero Inoxidable",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GGHPSBR9",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 69.52,
-    "low_days": 365,
-    "ended": "2026-12-28",
-    "price": 129.95,
-    "usual": 132.74
   },
   {
     "category": "kitchen",
@@ -5179,20 +4955,6 @@
   },
   {
     "category": "designer",
-    "name": "Diesel Mr. Daddy Slim DZ7493",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0FRMNT8PT",
-    "usual_cap": 254.76,
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 163.19,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 317.13,
-    "usual": 254.76
-  },
-  {
-    "category": "designer",
     "name": "GUESS - RADAR TOP ZIP SHOULD, Bolsa Mujer",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0C6ML6KWL",
@@ -5218,18 +4980,6 @@
   },
   {
     "category": "designer",
-    "name": "Diesel Mr. Daddy Reloj para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07N339WN1",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 145.38,
-    "low_days": 365,
-    "price": 155.57,
-    "usual": 253.22
-  },
-  {
-    "category": "designer",
     "name": "DSQUARED2 D2 0089/S Gafas, 2M2, 52 para Hombre",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0BXLGMB5S",
@@ -5241,18 +4991,6 @@
     "price": 179.3,
     "usual": 141.88,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Diesel Reloj Mega Chief para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07G65557X",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 78.6,
-    "low_days": 365,
-    "price": 86.1,
-    "usual": 122.42
   },
   {
     "category": "audio",
@@ -5446,18 +5184,6 @@
   },
   {
     "category": "designer",
-    "name": "Diesel Reloj Mega Chief para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B00KMGPH7I",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 149.0,
-    "low_days": 365,
-    "price": 149.0,
-    "usual": 221.82
-  },
-  {
-    "category": "designer",
     "name": "KARL LAGERFELD Maybelle - Bandolera cruzada para mujer, talla M, Kl Image 2, M",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0DWYBQSYT",
@@ -5467,32 +5193,6 @@
     "low_days": 365,
     "price": 96.29,
     "usual": 120.68,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Reloj con Movimiento de Cuarzo de Tres Manecillas para Mujer Colección",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0DDX3HT3D",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 69.95,
-    "low_days": 365,
-    "price": 69.95,
-    "usual": 102.7
-  },
-  {
-    "category": "designer",
-    "name": "Citizen Reloj Casual NJ0150-56Z, Plata, Talla única, Pulsera",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0DJ95N7HF",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 214.53,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 312.44,
-    "usual": 269.09,
     "other_seller": true
   },
   {
@@ -5543,19 +5243,6 @@
     "low_days": 365,
     "price": 62.93,
     "usual": 102.3
-  },
-  {
-    "category": "designer",
-    "name": "GUESS WATCHES LADIES - MELODY 3 ATM / GW0469L2",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0B9Q2X6DQ",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 77.33,
-    "low_days": 365,
-    "price": 77.65,
-    "usual": 116.59,
-    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -5724,18 +5411,6 @@
     "low_days": 365,
     "price": 132.3,
     "usual": 189.91
-  },
-  {
-    "category": "designer",
-    "name": "Philipp Plein Plein Edge - Reloj analógico de Cuarzo para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GPCZXJ4M",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 314.84,
-    "low_days": 365,
-    "price": 349.68,
-    "usual": 442.54
   },
   {
     "category": "ski",
@@ -6036,18 +5711,6 @@
     "price": 93.99,
     "usual": 92.66,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Diesel Closer Herren Uhr, Solarbetriebenes Quarzwerk mit Silikon",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DQPT9N28",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 115.6,
-    "low_days": 365,
-    "price": 115.6,
-    "usual": 194.28
   },
   {
     "category": "pcparts",
@@ -7398,20 +7061,6 @@
     "best": true
   },
   {
-    "category": "designer",
-    "name": "Diesel Montre pour Homme Mr. Daddy 2.0, Mouvement Chronographe",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B07N339WN1",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 136.16,
-    "low_days": 365,
-    "ended": "2026-12-31",
-    "price": 184.79,
-    "usual": 210.86,
-    "other_seller": true
-  },
-  {
     "category": "tv",
     "name": "Panasonic TX-65MZ700E, Smart 2023 TV OLED 65 Pollici 4K Ultra HD",
     "shop": "Amazon.it",
@@ -7523,18 +7172,6 @@
     "low_days": 365,
     "price": 47.87,
     "usual": 99.58
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Reloj Cronógrafo de Cuarzo para Hombre Colección Boston con Correa de",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B08H2F78G6",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 111.39,
-    "low_days": 365,
-    "price": 116.28,
-    "usual": 168.73
   },
   {
     "category": "smarthome",
@@ -7659,19 +7296,6 @@
     "low_days": 365,
     "price": 93.0,
     "usual": 135.7,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Montre Philipp Plein Analogique Quartz pour Femmes Date Superlative",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0FKBVNXN1",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 271.74,
-    "low_days": 365,
-    "price": 273.9,
-    "usual": 397.36,
     "other_seller": true
   },
   {
@@ -7880,18 +7504,6 @@
     "other_seller": true
   },
   {
-    "category": "designer",
-    "name": "Calvin Klein Reloj Hombre CK Tailored con baño IP Negro",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0G349NKP7",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 96.85,
-    "low_days": 365,
-    "price": 96.85,
-    "usual": 140.7
-  },
-  {
     "category": "ski",
     "name": "Bollé - V-Line, Casques de Ski, Lightest Gris Mat, Unisexe",
     "shop": "Amazon.fr",
@@ -7978,19 +7590,6 @@
     "low_days": 365,
     "price": 60.99,
     "usual": 89.86
-  },
-  {
-    "category": "designer",
-    "name": "Philipp Plein The $keleton Uhr für Herren in der Farbe Weiß mit Armband aus",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B09SHLTF3R",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 358.75,
-    "low_days": 365,
-    "price": 358.75,
-    "usual": 632.38,
-    "other_seller": true
   },
   {
     "category": "designer",

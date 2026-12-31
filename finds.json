@@ -2660,17 +2660,6 @@
     "other_seller": true
   },
   {
-    "category": "perfumes",
-    "name": "HUGO Man Estuche de Regalo Eau de Toilette para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0H96VNWF9",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 52.19,
-    "low_days": 365,
-    "ended": "2026-12-31"
-  },
-  {
     "category": "beauty",
     "name": "Moresoo Butterfly Weft Echthaar Extensions Espresso Braun 60cm 100g",
     "shop": "Amazon.de",
@@ -2749,19 +2738,6 @@
   },
   {
     "category": "luggage",
-    "name": "Mandarina Duck LOGODUCK + Trolley Large EXP",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FXHB3JC1",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 121.75,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 165.75,
-    "usual": 184.02
-  },
-  {
-    "category": "luggage",
     "name": "American Tourister Hypertwist Trolley da cabina, 55 cm",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C789F735",
@@ -2807,18 +2783,6 @@
     "low_days": 365,
     "price": 96.0,
     "usual": 125.54
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck HUNTER CROSSOVER",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0F6VM9VZW",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 46.12,
-    "low_days": 365,
-    "price": 46.12,
-    "usual": 80.54
   },
   {
     "category": "luggage",
@@ -3570,18 +3534,6 @@
     "other_seller": true
   },
   {
-    "category": "perfumes",
-    "name": "BOSS The Scent Eau de Parfum Intense for Him 50ml",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXMJQFBK",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 45.97,
-    "low_days": 365,
-    "price": 45.97,
-    "usual": 73.7
-  },
-  {
     "category": "designer",
     "name": "Oakley Brillen für Herren, Silber matt/Blau Colorshift/Prizm Trail Torch, 39 mm",
     "shop": "Amazon.de",
@@ -3879,31 +3831,6 @@
   },
   {
     "category": "designer",
-    "name": "Emporio Armani Watch for Women",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0F24NKCGJ",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 155.22,
-    "low_days": 365,
-    "price": 156.0,
-    "usual": 274.6
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Damen Satchel Bag Tasche Essential mit Branding",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FDGWKJ2P",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 52.8,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 103.2,
-    "usual": 107.8
-  },
-  {
-    "category": "designer",
     "name": "Guess Cliff Herren Uhr 43 mm Edelstahl",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GL89MCTV",
@@ -3916,79 +3843,6 @@
   },
   {
     "category": "designer",
-    "name": "Armani Exchange Herrenuhr",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0D8QH7JFW",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 106.41,
-    "low_days": 365,
-    "price": 106.41,
-    "usual": 172.0
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Herren-Chronograph, Edelstahluhr, 43 mm Gehäusegröße",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B015QE55KO",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 90.07,
-    "low_days": 365,
-    "price": 101.21,
-    "usual": 151.68
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Watch For Men",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B00JGODETK",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 104.89,
-    "low_days": 365,
-    "price": 117.67,
-    "usual": 176.18
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Damen Tote Bag Tasche Modern mit Branding, Rot (Velvet Maroon)",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FDGWDLLB",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 70.36,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 108.06,
-    "usual": 107.61
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Watch for Women",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0D8QDZNJP",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 90.0,
-    "low_days": 365,
-    "price": 90.0,
-    "usual": 134.19
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Damen Th Essential Mini Toteaw0aw19403 Tote, Black, One Size",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GWVBWZ2Z",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 74.59,
-    "low_days": 365,
-    "price": 79.2,
-    "usual": 109.69
-  },
-  {
-    "category": "designer",
     "name": "Calvin Klein Zwei-Zeiger-Quarzwerk-Uhr für Herren Kollektion CK Iconic mit",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DQ1PGPSX",
@@ -3998,18 +3852,6 @@
     "low_days": 365,
     "price": 87.0,
     "usual": 122.85
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Uhr für Damen, Zweizeiger Uhrwerk",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0BQVRM9QP",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 152.72,
-    "low_days": 365,
-    "price": 157.46,
-    "usual": 221.44
   },
   {
     "category": "designer",
@@ -4037,18 +3879,6 @@
   },
   {
     "category": "designer",
-    "name": "Emporio Armani Damen 28MM Silberfarbene Edelstahl Uhr, AR11768",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GVY3285S",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 159.78,
-    "low_days": 365,
-    "price": 163.03,
-    "usual": 229.8
-  },
-  {
-    "category": "designer",
     "name": "Tom Ford Occhiali unisex Fausto, Havana/Altro, 53 (M)",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B07JNDJQMQ",
@@ -4059,18 +3889,6 @@
     "price": 224.0,
     "usual": 434.92,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Orologio Cronografo Al Quarzo da Uomo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0094KMB4U",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 105.0,
-    "low_days": 365,
-    "price": 105.0,
-    "usual": 185.93
   },
   {
     "category": "designer",
@@ -4576,19 +4394,6 @@
     "usual": 126.45
   },
   {
-    "category": "designer",
-    "name": "Tommy Hilfiger Th Joy Satchel AW0AW19067 Satchel, NERO (nero), taglia unica",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B08RZ7BJD7",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 64.86,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 103.99,
-    "usual": 105.71
-  },
-  {
     "category": "beauty",
     "name": "Philips Lumea serie 8000, dispositivo de depilación IPL",
     "shop": "Amazon.es",
@@ -4851,19 +4656,6 @@
   },
   {
     "category": "designer",
-    "name": "Stetson Madison Coppola Pelle Berretto Vintage Uomo Estate Inverno",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B071LLZJZL",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 80.52,
-    "low_days": 365,
-    "price": 80.52,
-    "usual": 126.73,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "KARL LAGERFELD Borsa a tracolla porta-telefono Maybelle da donna",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DWYBQSYT",
@@ -4874,30 +4666,6 @@
     "price": 99.31,
     "usual": 117.79,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Orologio Tommy Hilfiger Abby da donna con movimento al quarzo a tre lancette e",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0H8SGQ5TY",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 111.74,
-    "low_days": 365,
-    "price": 137.43,
-    "usual": 168.11
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Orologio Con Movimento Al Quarzo A Due Lancette di Colore Dorato",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G58VBJCL",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 105.12,
-    "low_days": 365,
-    "price": 105.12,
-    "usual": 150.35
   },
   {
     "category": "designer",
@@ -4924,18 +4692,6 @@
     "low_days": 365,
     "price": 70.45,
     "usual": 92.76
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Donna Orologio 26MM in acciaio inossidabile color argento",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0GTBD6Y5S",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 155.67,
-    "low_days": 365,
-    "price": 155.67,
-    "usual": 222.4
   },
   {
     "category": "tv",
@@ -5029,18 +4785,6 @@
   },
   {
     "category": "designer",
-    "name": "Tommy Hilfiger Damen Schultertasche Icon Jacquard mit Monogramm-Print",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FVYCZ2JV",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 67.92,
-    "low_days": 365,
-    "price": 67.92,
-    "usual": 109.12
-  },
-  {
-    "category": "designer",
     "name": "Diesel Orologio Cronografo Quarzo Uomo con Cinturino in Acciaio Inossidabile",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B00B8EAYJ4",
@@ -5051,18 +4795,6 @@
     "ended": "2026-12-29",
     "price": 197.69,
     "usual": 219.42
-  },
-  {
-    "category": "designer",
-    "name": "Hugo Boss Orologio analogico da uomo con bracciale in acciaio inox",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G349C2L2",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 151.4,
-    "low_days": 365,
-    "price": 186.23,
-    "usual": 242.13
   },
   {
     "category": "designer",
@@ -5079,19 +4811,6 @@
   },
   {
     "category": "perfumes",
-    "name": "Boss The Scent Magnetic Eau de Parfum para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0BNNSSZSN",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 42.69,
-    "low_days": 365,
-    "price": 42.69,
-    "usual": 71.01,
-    "best": true
-  },
-  {
-    "category": "perfumes",
     "name": "CALVIN KLEIN CK EVERYONE Eau de Parfum",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B09JSW4L2M",
@@ -5100,7 +4819,8 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 76.25
+    "usual": 76.25,
+    "best": true
   },
   {
     "category": "perfumes",
@@ -5169,18 +4889,6 @@
   },
   {
     "category": "designer",
-    "name": "Tommy Hilfiger Th Essential Mini Toteaw0aw19403 Tote Donna, Light Sandalwood",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0GWVD2G9D",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 71.48,
-    "low_days": 365,
-    "price": 80.7,
-    "usual": 106.34
-  },
-  {
-    "category": "designer",
     "name": "Calvin Klein Orologio Con Movimento Al Quarzo A Due Lancette da Donna",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0G1WKS9D9",
@@ -5190,18 +4898,6 @@
     "low_days": 365,
     "price": 99.86,
     "usual": 149.61
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Orologio Analogico Multifunzione al Quarzo Argentato con",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G58TY17S",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 111.74,
-    "low_days": 365,
-    "price": 118.35,
-    "usual": 167.56
   },
   {
     "category": "ski",
@@ -5355,19 +5051,6 @@
   },
   {
     "category": "designer",
-    "name": "Armani Exchange Watch For Men",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0CQXTXW5G",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 125.0,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 199.0,
-    "usual": 188.85
-  },
-  {
-    "category": "designer",
     "name": "GUESS Montre Analogique Quartz pour Femmes Charlotte",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0D9QD18DK",
@@ -5405,19 +5088,6 @@
     "ended": "2026-12-31",
     "price": 164.8,
     "usual": 137.48,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Stetson Casquette en Cuir Madison Homme",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B071LLZJZL",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 79.94,
-    "low_days": 365,
-    "price": 79.94,
-    "usual": 121.5,
     "other_seller": true
   },
   {
@@ -5557,31 +5227,6 @@
     "low_days": 365,
     "price": 155.57,
     "usual": 253.22
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Reloj analógico automático para Hombre con Correa de Acero",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0FRT3CMQL",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 214.82,
-    "low_days": 365,
-    "price": 217.98,
-    "usual": 356.37
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Relojes para hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B06XQCCDCL",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 87.69,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 219.0,
-    "usual": 145.81
   },
   {
     "category": "designer",
@@ -5801,18 +5446,6 @@
   },
   {
     "category": "designer",
-    "name": "Emporio Armani Watch For Women",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B012R0QPYU",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 156.0,
-    "low_days": 365,
-    "price": 156.0,
-    "usual": 233.63
-  },
-  {
-    "category": "designer",
     "name": "Diesel Reloj Mega Chief para Hombre",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B00KMGPH7I",
@@ -5864,20 +5497,6 @@
   },
   {
     "category": "designer",
-    "name": "Armani Exchange Reloj de Acero Inoxidable Negro de 42 mm para Hombre, AX4301",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GTBJS1QY",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 119.0,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 198.99,
-    "usual": 176.21,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "Love Moschino Jc4039pp1mlc0110, Hecho a Mano Mujeres, Blanco Perla (ral 1013)",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0D49VQLVL",
@@ -5900,30 +5519,6 @@
     "price": 110.72,
     "usual": 196.33,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Montre Pour Femmes",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0B5HMVLY6",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 145.0,
-    "low_days": 365,
-    "price": 145.0,
-    "usual": 214.86
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Orologio da uomo, movimento cronografo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B09QT1FHPM",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 122.1,
-    "low_days": 365,
-    "price": 122.1,
-    "usual": 231.7
   },
   {
     "category": "designer",
@@ -6028,19 +5623,6 @@
     "usual": 107.4
   },
   {
-    "category": "designer",
-    "name": "Stetson Gorra Plana de Cuero Madison, Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B071LLZJZL",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 78.61,
-    "low_days": 365,
-    "price": 78.61,
-    "usual": 119.98,
-    "other_seller": true
-  },
-  {
     "category": "luggage",
     "name": "THE NORTH FACE W BACK-TO-BERKELEY IV TEXTILE WP Scarponi",
     "shop": "Amazon.it",
@@ -6093,18 +5675,6 @@
     "other_seller": true
   },
   {
-    "category": "designer",
-    "name": "Tommy Hilfiger Orologio con Cronografo al Quarzo da Uomo con Cinturino in",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FC3YR2GV",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 122.34,
-    "low_days": 365,
-    "price": 129.99,
-    "usual": 194.58
-  },
-  {
     "category": "audio",
     "name": "JBL Live 780NC Casque Circum-Auriculaire Sans Fil, Champagne",
     "shop": "Amazon.fr",
@@ -6142,31 +5712,6 @@
     "price": 69.95,
     "usual": 105.41,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Black Watch for Men",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0DFGH71L5",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 167.0,
-    "low_days": 365,
-    "price": 167.0,
-    "usual": 232.17
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Reloj para Hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GD64TG1Z",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 100.0,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 153.0,
-    "usual": 161.89
   },
   {
     "category": "designer",
@@ -6228,18 +5773,6 @@
     "price": 69.95,
     "usual": 104.31,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Zwei-Zeiger-Quarzwerk-Uhr für Damen mit Goldfarben",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0G35VV1V6",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 82.95,
-    "low_days": 365,
-    "price": 89.95,
-    "usual": 129.24
   },
   {
     "category": "ski",
@@ -6402,19 +5935,6 @@
     "ended": "2026-12-29",
     "price": 68.0,
     "usual": 66.42,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "BOSS Occhiali da Sole Hugo 1506/S Black 52/20/145 Uomo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0BVKGDX4F",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 92.0,
-    "low_days": 365,
-    "price": 92.0,
-    "usual": 209.52,
     "other_seller": true
   },
   {
@@ -6821,30 +6341,6 @@
     "usual": 152.64
   },
   {
-    "category": "luggage",
-    "name": "Mandarina Duck MELLOW LEATHER POCHETTE",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXN49WPV",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 60.87,
-    "low_days": 365,
-    "price": 60.87,
-    "usual": 94.86
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck Mellow Leather Wallet, Accessori da Viaggio-Portafogli Donna",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXN3HHXY",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 57.13,
-    "low_days": 365,
-    "price": 57.13,
-    "usual": 87.09
-  },
-  {
     "category": "beauty",
     "name": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9525, Titan",
     "shop": "Amazon.de",
@@ -6999,18 +6495,6 @@
   },
   {
     "category": "designer",
-    "name": "Armani Exchange Black Watch For Men",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0D8QJ2CHB",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 134.43,
-    "low_days": 365,
-    "price": 134.67,
-    "usual": 228.63
-  },
-  {
-    "category": "designer",
     "name": "Guess Damen Satchel Tasche Samantha Girlfriend Burgundy",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GNS69S6J",
@@ -7021,19 +6505,6 @@
     "ended": "2026-12-30",
     "price": 144.0,
     "usual": 124.77,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Occhiali da Sole TH 2127/S BLUE BLACK FANTASY/GREY SHADED",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0DGGQR1KT",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 68.0,
-    "low_days": 365,
-    "price": 68.0,
-    "usual": 104.78,
     "other_seller": true
   },
   {
@@ -7285,19 +6756,6 @@
   },
   {
     "category": "designer",
-    "name": "Armani Exchange Montre pour Homme en Acier Inoxydable Noir 44 mm AX1971",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0GD5PKXRC",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 124.5,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 133.94,
-    "usual": 128.4
-  },
-  {
-    "category": "designer",
     "name": "Lacoste",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B07MKZ9VJ2",
@@ -7320,31 +6778,6 @@
     "price": 146.59,
     "usual": 223.98,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Armani Exchange Reloj para Hombre de 42 mm de Acero Inoxidable en Color Gris",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0H71RKPG5",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 126.64,
-    "low_days": 365,
-    "price": 126.64,
-    "usual": 188.95,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Th Joy AW0AW19069 Women's Tote Bag, Black (Black)",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B08RZ7215N",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 70.36,
-    "low_days": 365,
-    "price": 87.95,
-    "usual": 126.93
   },
   {
     "category": "pcparts",
@@ -7524,30 +6957,6 @@
   },
   {
     "category": "luggage",
-    "name": "Mandarina Duck MELLOW LEATHER CROSSOVER",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXMZX8T7",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 41.49,
-    "low_days": 365,
-    "price": 41.49,
-    "usual": 91.2
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck MELLOW LEATHER BACKPACK",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXN2RJLK",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 102.03,
-    "low_days": 365,
-    "price": 102.03,
-    "usual": 172.81
-  },
-  {
-    "category": "luggage",
     "name": "MD20 BACKPACK",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0D1YBW637",
@@ -7557,18 +6966,6 @@
     "low_days": 365,
     "price": 67.93,
     "usual": 103.57
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck, MELLOW LEATHER BACKPACK Donna, Taglia Unica",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXN27TWC",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 109.36,
-    "low_days": 365,
-    "price": 109.36,
-    "usual": 162.49
   },
   {
     "category": "luggage",
@@ -7717,19 +7114,6 @@
   },
   {
     "category": "designer",
-    "name": "Stetson Hatteras Schirmmütze Ballonmütze Tweed meliert Mehrfarbig Damen und",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B005ZSFJJE",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 64.99,
-    "low_days": 365,
-    "price": 64.99,
-    "usual": 127.15,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
     "name": "Love Moschino BORSA A MANO",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F9XGP14Q",
@@ -7752,18 +7136,6 @@
     "price": 76.95,
     "usual": 128.59,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Hugo Boss Orologio analogico da donna con cinturino in acciaio inox con",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G348VR8C",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 164.63,
-    "low_days": 365,
-    "price": 164.63,
-    "usual": 234.94
   },
   {
     "category": "luggage",
@@ -7876,30 +7248,6 @@
     "ended": "2026-12-30",
     "price": 89.36,
     "usual": 94.62
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Montre pour homme, mouvement chronographe",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B09QT1FHPM",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 116.97,
-    "low_days": 365,
-    "price": 116.97,
-    "usual": 176.57
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Reloj Hombre, Movimiento cronógrafo",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B09QT1FHPM",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 117.18,
-    "low_days": 365,
-    "price": 117.18,
-    "usual": 175.54
   },
   {
     "category": "whisky",
@@ -8025,30 +7373,6 @@
   },
   {
     "category": "luggage",
-    "name": "Mandarina Duck Mellow Leather Crossover, Donna, 6 Mesi, Taglia Unica",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0F6VLPZ41",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 91.34,
-    "low_days": 365,
-    "price": 91.34,
-    "usual": 131.21
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck Mellow Leather Crossover, Mujer, 06 metros",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0F6VLPZ41",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 79.44,
-    "low_days": 365,
-    "price": 90.47,
-    "usual": 132.4
-  },
-  {
-    "category": "luggage",
     "name": "Kipling CLASS ROOM Mediana Mochila, VIP Purple",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GH9P6HMJ",
@@ -8100,30 +7424,6 @@
     "usual": 1955.78
   },
   {
-    "category": "perfumes",
-    "name": "Cofanetto Regalo BOSS Bottled Beyond Eau de Parfum for Women",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0H1JGBVRR",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 70.11,
-    "low_days": 365,
-    "price": 75.03,
-    "usual": 117.46
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Montre Pour Homme",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FV6Y6N9P",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 79.0,
-    "low_days": 365,
-    "price": 79.0,
-    "usual": 183.75
-  },
-  {
     "category": "designer",
     "name": "Coccinelle Leder Handtasche Umhängetasche C-Easy Handbag Suede Seagrass khaki",
     "shop": "Amazon.de",
@@ -8135,18 +7435,6 @@
     "price": 170.83,
     "usual": 283.71,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "BOSS Uhr mit DREI-Zeiger-Quarzwerk für Herren Kollektion TROPER Sport mit",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FV1VRP1V",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 123.27,
-    "low_days": 365,
-    "price": 123.57,
-    "usual": 187.67
   },
   {
     "category": "designer",
@@ -8213,18 +7501,6 @@
   },
   {
     "category": "luggage",
-    "name": "Mandarina Duck Mellow Leather Crossover, Damen, Winter Rose",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DKY9LC17",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 51.66,
-    "low_days": 365,
-    "price": 51.66,
-    "usual": 83.66
-  },
-  {
-    "category": "luggage",
     "name": "THE NORTH FACE Y THERMOBALL TRACTION MULE II",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0BZ8YS6GB",
@@ -8259,19 +7535,6 @@
     "low_days": 365,
     "price": 116.28,
     "usual": 168.73
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Occhiali da Sole TH 2100/S Havana 53/19/140 Donna",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0CSSYZ859",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 68.0,
-    "low_days": 365,
-    "price": 68.0,
-    "usual": 117.86,
-    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -8374,31 +7637,6 @@
     "usual": 70.55
   },
   {
-    "category": "designer",
-    "name": "Tommy Hilfiger TH BUCKLE TOTEAW0AW19032 Damen Tasche, Schwarz (Schwarz)",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B08RZ73RSR",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 72.0,
-    "low_days": 365,
-    "price": 81.62,
-    "usual": 124.78
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Occhiali da Sole TH 1971/S Grey 53/20/150 Uomo",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0BVKHDDKT",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 68.0,
-    "low_days": 365,
-    "price": 68.0,
-    "usual": 108.9,
-    "other_seller": true
-  },
-  {
     "category": "luggage",
     "name": "travelite NFL Bolsa de Viaje con Ruedas Green Bay Packers",
     "shop": "Amazon.es",
@@ -8434,19 +7672,6 @@
     "low_days": 365,
     "price": 273.9,
     "usual": 397.36,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Gafas de Sol TH 1939/S Havana/blue 51/22/150 Hombres",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0BFR83SYV",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 74.0,
-    "low_days": 365,
-    "price": 74.0,
-    "usual": 118.9,
     "other_seller": true
   },
   {
@@ -8702,42 +7927,6 @@
     "usual": 145.42
   },
   {
-    "category": "luggage",
-    "name": "Mandarina Duck FLYDUCK Trolley Large, champagner, Taglia unica, FLYDUCK",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0C5R936SP",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 99.99,
-    "low_days": 365,
-    "price": 99.99,
-    "usual": 169.38
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck MD20 LEATHER BACKPACK",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXN21NT3",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 100.57,
-    "low_days": 365,
-    "price": 100.57,
-    "usual": 158.64
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck MELLOW LEATHER HUNTING BAG",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0DKYCQLSF",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 57.46,
-    "low_days": 365,
-    "price": 65.59,
-    "usual": 101.49
-  },
-  {
     "category": "cameras",
     "name": "Insta360 Ace Pro 2 Xplorer Pro-Grip-Kit",
     "shop": "Amazon.de",
@@ -8803,31 +7992,6 @@
   },
   {
     "category": "designer",
-    "name": "Emporio Armani Montre Pour Hommes",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DQPT6W61",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 160.25,
-    "low_days": 365,
-    "price": 177.98,
-    "usual": 263.97,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Boss Analog-Armbanduhr für Damen, Violett-Kollektion",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0H6FMYXYC",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 146.07,
-    "low_days": 365,
-    "price": 146.07,
-    "usual": 210.71
-  },
-  {
-    "category": "designer",
     "name": "Oakley Oo9508 Frogskins S Occhiali da sole rotondi da uomo, 53 mm",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DS6JC9SP",
@@ -8852,18 +8016,6 @@
     "usual": 134.42
   },
   {
-    "category": "designer",
-    "name": "Tommy Hilfiger Orologio con Movimento al Quarzo a Tre Lancette Bianco con",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0G58SRKWW",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 76.52,
-    "low_days": 365,
-    "price": 76.52,
-    "usual": 115.1
-  },
-  {
     "category": "sports",
     "name": "Wilson Roland-Garros 2026 Triumph Raquette de Tennis, Marine/Orange, Grip 3",
     "shop": "Amazon.fr",
@@ -8875,18 +8027,6 @@
     "price": 48.9,
     "usual": 85.28,
     "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "Mandarina Duck Mochila con Compartimento para portátil Zephyr Trolley Backpack",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0CPMC4Q7W",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 87.77,
-    "low_days": 365,
-    "price": 87.77,
-    "usual": 129.16
   },
   {
     "category": "home",
@@ -8927,44 +8067,6 @@
     "other_seller": true
   },
   {
-    "category": "designer",
-    "name": "Stetson Yutan Sombrero de Fieltro con Fieltro de Lana de Asahi Guard",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B004TVSP1M",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 90.74,
-    "low_days": 365,
-    "price": 90.74,
-    "usual": 149.79,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "HUGO BOSS BOSS Gafas de Sol Hugo 1004/S/IT Black/Grey 56/17/145 hombre",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B09ZSQNLFP",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 98.0,
-    "low_days": 365,
-    "price": 98.0,
-    "usual": 156.17,
-    "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "BOSS Reloj Analógico de Cuarzo para hombre con Correa en piel Negro",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B01LF55K3A",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 87.04,
-    "low_days": 365,
-    "price": 87.04,
-    "usual": 133.01
-  },
-  {
     "category": "home",
     "name": "Hama Reisestativ „Ramble II Duo“ Carbon-Stativ (Kamerastativ",
     "shop": "Amazon.de",
@@ -9003,55 +8105,5 @@
     "low": 24.05,
     "low_days": 365,
     "best": true
-  },
-  {
-    "category": "designer",
-    "name": "Stetson Yutan Wollfilz Traveller Hut Packable Asahi Guard Herren und Damen",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B004TVSP1M",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 88.99,
-    "usual": 145.65,
-    "other_seller": true,
-    "low": 88.99,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "Tommy Hilfiger Damen Th Essential Toteaw0aw19404 Tote, Black, One Size",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GWVHR3B7",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 90.59,
-    "usual": 139.63,
-    "low": 90.59,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "Emporio Armani Herrenuhr Chronograph Edelstahl schwarz, AR11457",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B09QT1FHPM",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 90.78,
-    "usual": 138.77,
-    "low": 90.78,
-    "low_days": 365
-  },
-  {
-    "category": "designer",
-    "name": "BOSS 1004/S/IT Occhiali da sole Uomo, Nero Opaco Grigio",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B09ZSQNLFP",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 92.0,
-    "usual": 144.54,
-    "other_seller": true,
-    "low": 92.0,
-    "low_days": 365
   }
 ]

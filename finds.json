@@ -87,7 +87,7 @@
     "low": 190.54,
     "low_days": 365,
     "price": 214.24,
-    "usual": 316.24
+    "usual": 315.55
   },
   {
     "category": "home",
@@ -376,7 +376,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 87.39
+    "usual": 87.67
   },
   {
     "category": "smarthome",
@@ -452,7 +452,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.3
+    "usual": 77.53
   },
   {
     "category": "smarthome",
@@ -491,7 +491,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.73
+    "usual": 72.96
   },
   {
     "category": "smarthome",
@@ -760,7 +760,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 114.99,
-    "usual": 79.86
+    "usual": 79.9
   },
   {
     "category": "smarthome",
@@ -773,7 +773,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.74
+    "usual": 77.97
   },
   {
     "category": "smarthome",
@@ -1031,7 +1031,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 159.78
+    "usual": 160.2
   },
   {
     "category": "smarthome",
@@ -1109,7 +1109,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.6
+    "usual": 77.83
   },
   {
     "category": "smarthome",
@@ -1135,7 +1135,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 139.55
+    "usual": 139.97
   },
   {
     "category": "smarthome",
@@ -1238,7 +1238,7 @@
     "low": 39.9,
     "low_days": 365,
     "price": 39.9,
-    "usual": 61.35,
+    "usual": 61.05,
     "other_seller": true
   },
   {
@@ -1275,9 +1275,9 @@
     "checked": "2026-12-31",
     "low": 78.31,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 206.03,
-    "usual": 182.08,
-    "ended": "2026-12-31"
+    "usual": 182.08
   },
   {
     "category": "networking",
@@ -1313,7 +1313,7 @@
     "low": 50.64,
     "low_days": 365,
     "price": 50.64,
-    "usual": 79.5,
+    "usual": 79.31,
     "other_seller": true
   },
   {
@@ -1414,7 +1414,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 78.37
+    "usual": 78.19
   },
   {
     "category": "networking",
@@ -1679,7 +1679,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 162.57,
-    "usual": 158.74
+    "usual": 158.73
   },
   {
     "category": "music",
@@ -2059,7 +2059,7 @@
     "low": 71.58,
     "low_days": 365,
     "price": 71.6,
-    "usual": 102.65
+    "usual": 102.44
   },
   {
     "category": "garden",
@@ -2095,8 +2095,8 @@
     "checked": "2026-12-31",
     "low": 44.42,
     "low_days": 365,
-    "price": 45.2,
-    "usual": 76.39
+    "price": 48.06,
+    "usual": 76.38
   },
   {
     "category": "garden",
@@ -2132,8 +2132,8 @@
     "checked": "2026-12-31",
     "low": 735.53,
     "low_days": 365,
-    "price": 748.0,
-    "usual": 1204.07
+    "price": 773.64,
+    "usual": 1201.15
   },
   {
     "category": "sports",
@@ -2452,7 +2452,7 @@
     "low": 79.95,
     "low_days": 365,
     "price": 79.95,
-    "usual": 114.62,
+    "usual": 114.37,
     "other_seller": true
   },
   {
@@ -2630,8 +2630,8 @@
     "checked": "2026-12-31",
     "low": 43.43,
     "low_days": 365,
-    "price": 49.37,
-    "usual": 69.36
+    "price": 53.87,
+    "usual": 69.32
   },
   {
     "category": "tools",
@@ -2656,7 +2656,7 @@
     "low": 32.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 84.62,
+    "usual": 84.25,
     "other_seller": true
   },
   {
@@ -3183,10 +3183,10 @@
     "checked": "2026-12-31",
     "low": 92.15,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 170.38,
     "usual": 160.92,
-    "other_seller": true,
-    "ended": "2026-12-31"
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3198,7 +3198,7 @@
     "low": 47.5,
     "low_days": 365,
     "price": 47.5,
-    "usual": 72.27,
+    "usual": 72.05,
     "other_seller": true
   },
   {
@@ -3223,7 +3223,7 @@
     "low": 34.9,
     "low_days": 365,
     "price": 34.9,
-    "usual": 52.64
+    "usual": 52.54
   },
   {
     "category": "beauty",
@@ -3247,7 +3247,7 @@
     "low": 70.12,
     "low_days": 365,
     "price": 70.12,
-    "usual": 102.13
+    "usual": 101.83
   },
   {
     "category": "beauty",
@@ -3278,12 +3278,14 @@
     "name": "Braun Silk-épil 9 Depilatore Donna",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CQRRCRXY",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 101.6,
     "low_days": 365,
-    "price": 101.6,
-    "usual": 156.19
+    "price": 163.66,
+    "usual": 155.99,
+    "other_seller": true,
+    "ended": "2026-12-31"
   },
   {
     "category": "beauty",
@@ -3368,7 +3370,7 @@
     "low": 34.99,
     "low_days": 365,
     "price": 34.99,
-    "usual": 49.71
+    "usual": 49.64
   },
   {
     "category": "perfumes",
@@ -3531,7 +3533,7 @@
     "low": 315.03,
     "low_days": 365,
     "price": 315.03,
-    "usual": 528.84
+    "usual": 527.23
   },
   {
     "category": "beauty",
@@ -3555,7 +3557,7 @@
     "low": 99.95,
     "low_days": 365,
     "price": 99.95,
-    "usual": 156.28,
+    "usual": 155.57,
     "other_seller": true
   },
   {
@@ -4095,7 +4097,7 @@
     "low": 68.77,
     "low_days": 365,
     "price": 68.77,
-    "usual": 126.45
+    "usual": 126.41
   },
   {
     "category": "beauty",
@@ -4170,7 +4172,7 @@
     "low": 36.3,
     "low_days": 365,
     "price": 39.41,
-    "usual": 51.64
+    "usual": 51.62
   },
   {
     "category": "beauty",
@@ -4331,7 +4333,7 @@
     "low": 47.88,
     "low_days": 365,
     "price": 47.88,
-    "usual": 69.63
+    "usual": 69.46
   },
   {
     "category": "perfumes",
@@ -4447,7 +4449,7 @@
     "low": 261.0,
     "low_days": 365,
     "price": 261.0,
-    "usual": 378.99
+    "usual": 378.35
   },
   {
     "category": "kids",
@@ -4486,7 +4488,7 @@
     "low": 49.94,
     "low_days": 365,
     "price": 49.95,
-    "usual": 76.25,
+    "usual": 76.0,
     "best": true
   },
   {
@@ -4539,7 +4541,7 @@
     "low": 65.2,
     "low_days": 365,
     "price": 70.27,
-    "usual": 119.93
+    "usual": 119.87
   },
   {
     "category": "designer",
@@ -4551,7 +4553,7 @@
     "low": 49.42,
     "low_days": 365,
     "price": 56.21,
-    "usual": 100.86,
+    "usual": 100.5,
     "other_seller": true
   },
   {
@@ -4589,7 +4591,7 @@
     "low": 113.58,
     "low_days": 365,
     "price": 121.76,
-    "usual": 181.41,
+    "usual": 181.05,
     "other_seller": true
   },
   {
@@ -4602,7 +4604,7 @@
     "low": 78.17,
     "low_days": 365,
     "price": 107.78,
-    "usual": 136.1
+    "usual": 136.12
   },
   {
     "category": "ski",
@@ -4663,7 +4665,7 @@
     "low": 113.18,
     "low_days": 365,
     "price": 113.18,
-    "usual": 168.96
+    "usual": 168.89
   },
   {
     "category": "designer",
@@ -5433,7 +5435,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 1890.81,
-    "usual": 1726.36
+    "usual": 1726.23
   },
   {
     "category": "cameras",
@@ -5481,13 +5483,13 @@
     "name": "Delas Hermitage Cru Les Bessards Syrah Rhone Wein (1 x 0.75 l)",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B017KOTI92",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 86.62,
     "low_days": 365,
-    "price": 86.62,
-    "usual": 159.01,
-    "best": true
+    "price": 246.09,
+    "usual": 158.48,
+    "ended": "2026-12-31"
   },
   {
     "category": "wine",
@@ -5512,7 +5514,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 185.96,
-    "usual": 202.32
+    "usual": 202.0
   },
   {
     "category": "wine",
@@ -5523,8 +5525,8 @@
     "checked": "2026-12-31",
     "low": 21.95,
     "low_days": 365,
-    "price": 21.95,
-    "usual": 34.73
+    "price": 24.37,
+    "usual": 34.6
   },
   {
     "category": "wine",
@@ -5586,7 +5588,7 @@
     "low": 22.16,
     "low_days": 365,
     "price": 23.16,
-    "usual": 33.48
+    "usual": 33.37
   },
   {
     "category": "wine",
@@ -5598,7 +5600,7 @@
     "low": 20.84,
     "low_days": 365,
     "price": 20.84,
-    "usual": 32.45
+    "usual": 32.36
   },
   {
     "category": "wine",
@@ -5610,7 +5612,7 @@
     "low": 37.97,
     "low_days": 365,
     "price": 37.97,
-    "usual": 54.28,
+    "usual": 54.19,
     "other_seller": true
   },
   {
@@ -6001,7 +6003,7 @@
     "low": 42.51,
     "low_days": 365,
     "price": 44.04,
-    "usual": 65.51,
+    "usual": 65.19,
     "other_seller": true
   },
   {
@@ -6037,7 +6039,7 @@
     "low": 44.99,
     "low_days": 365,
     "price": 44.99,
-    "usual": 65.32
+    "usual": 65.12
   },
   {
     "category": "tv",
@@ -6324,9 +6326,9 @@
     "checked": "2026-12-31",
     "low": 52.99,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 74.99,
-    "usual": 82.34,
-    "ended": "2026-12-31"
+    "usual": 82.34
   },
   {
     "category": "perfumes",
@@ -6398,7 +6400,7 @@
     "low": 75.74,
     "low_days": 365,
     "price": 76.95,
-    "usual": 128.59,
+    "usual": 128.4,
     "other_seller": true
   },
   {
@@ -6438,7 +6440,7 @@
     "low": 162.84,
     "low_days": 365,
     "price": 162.84,
-    "usual": 272.58
+    "usual": 271.83
   },
   {
     "category": "ski",
@@ -6487,7 +6489,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 89.36,
-    "usual": 94.62
+    "usual": 94.48
   },
   {
     "category": "whisky",
@@ -6524,7 +6526,8 @@
     "low_days": 365,
     "price": 31.89,
     "usual": 57.73,
-    "other_seller": true
+    "other_seller": true,
+    "best": true
   },
   {
     "category": "wine",
@@ -6722,11 +6725,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0GPXSTBW8",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 47.87,
     "low_days": 365,
     "price": 47.87,
-    "usual": 99.58
+    "usual": 99.06
   },
   {
     "category": "smarthome",
@@ -6738,7 +6741,7 @@
     "low": 32.11,
     "low_days": 365,
     "price": 32.11,
-    "usual": 64.37
+    "usual": 64.11
   },
   {
     "category": "designer",
@@ -7172,12 +7175,13 @@
     "name": "JBL Charge 6, Enceinte Bluetooth Portable sans Fil, Camouflage",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0DXKNXT7F",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 97.99,
     "low_days": 365,
-    "price": 97.99,
-    "usual": 141.74
+    "price": 129.99,
+    "usual": 141.49,
+    "ended": "2026-12-31"
   },
   {
     "category": "pcparts",
@@ -7377,9 +7381,21 @@
     "url": "https://www.amazon.es/dp/B07ZSY7BMY",
     "deal": true,
     "checked": "2026-12-31",
-    "price": 301.95,
-    "usual": 449.59,
     "low": 301.95,
+    "low_days": 365,
+    "price": 301.95,
+    "usual": 449.59
+  },
+  {
+    "category": "luggage",
+    "name": "Eastpak Tranverz S Valigia Cabina 42L Piccola Morbida Ruote Bagaglio Mano",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0CR8SH1XP",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 66.31,
+    "usual": 138.7,
+    "low": 66.31,
     "low_days": 365,
     "best": true
   }

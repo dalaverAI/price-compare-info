@@ -74,7 +74,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 297.79,
-    "usual": 218.05,
+    "usual": 218.53,
     "other_seller": true
   },
   {
@@ -388,7 +388,7 @@
     "low": 54.99,
     "low_days": 365,
     "price": 54.99,
-    "usual": 90.85
+    "usual": 90.81
   },
   {
     "category": "smarthome",
@@ -401,7 +401,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 113.7
+    "usual": 114.08
   },
   {
     "category": "smarthome",
@@ -605,7 +605,7 @@
     "low": 80.24,
     "low_days": 365,
     "price": 114.73,
-    "usual": 137.95
+    "usual": 137.77
   },
   {
     "category": "smarthome",
@@ -708,7 +708,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 119.99,
-    "usual": 82.82
+    "usual": 83.14
   },
   {
     "category": "smarthome",
@@ -799,7 +799,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 139.73
+    "usual": 140.14
   },
   {
     "category": "smarthome",
@@ -1018,7 +1018,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 240.44
+    "usual": 241.07
   },
   {
     "category": "smarthome",
@@ -1044,7 +1044,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 219.99,
-    "usual": 166.48
+    "usual": 166.88
   },
   {
     "category": "smarthome",
@@ -1301,7 +1301,7 @@
     "low": 369.0,
     "low_days": 365,
     "price": 369.0,
-    "usual": 601.9
+    "usual": 600.47
   },
   {
     "category": "networking",
@@ -1326,7 +1326,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 399.77
+    "usual": 398.63
   },
   {
     "category": "networking",
@@ -1519,7 +1519,8 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 199.08
+    "usual": 199.08,
+    "best": true
   },
   {
     "category": "pcparts",
@@ -1654,7 +1655,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 114.55
+    "usual": 114.37
   },
   {
     "category": "music",
@@ -1663,10 +1664,10 @@
     "url": "https://www.amazon.de/dp/B0B3YBSDSJ",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 86.6,
+    "low": 81.91,
     "low_days": 365,
-    "price": 86.6,
-    "usual": 137.52
+    "price": 81.91,
+    "usual": 137.08
   },
   {
     "category": "music",
@@ -1869,10 +1870,10 @@
     "url": "https://www.amazon.es/dp/B08T9C9Y6W",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 68.56,
+    "low": 61.7,
     "low_days": 365,
-    "price": 68.56,
-    "usual": 119.36
+    "price": 61.7,
+    "usual": 119.08
   },
   {
     "category": "music",
@@ -1948,8 +1949,8 @@
     "checked": "2026-12-31",
     "low": 72.46,
     "low_days": 365,
-    "price": 73.65,
-    "usual": 126.63
+    "price": 75.27,
+    "usual": 126.28
   },
   {
     "category": "garden",
@@ -1986,7 +1987,7 @@
     "low": 53.05,
     "low_days": 365,
     "price": 53.05,
-    "usual": 81.35
+    "usual": 81.23
   },
   {
     "category": "garden",
@@ -2047,7 +2048,7 @@
     "low": 326.88,
     "low_days": 365,
     "price": 341.93,
-    "usual": 469.66
+    "usual": 469.39
   },
   {
     "category": "garden",
@@ -2071,7 +2072,7 @@
     "low": 58.98,
     "low_days": 365,
     "price": 58.98,
-    "usual": 83.13,
+    "usual": 82.96,
     "other_seller": true
   },
   {
@@ -2109,7 +2110,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 190.45,
-    "usual": 161.06
+    "usual": 161.12
   },
   {
     "category": "garden",
@@ -2145,7 +2146,7 @@
     "low": 46.09,
     "low_days": 365,
     "price": 46.09,
-    "usual": 82.67,
+    "usual": 82.59,
     "other_seller": true
   },
   {
@@ -2158,7 +2159,7 @@
     "low": 49.0,
     "low_days": 365,
     "price": 49.0,
-    "usual": 117.67,
+    "usual": 117.25,
     "other_seller": true,
     "best": true
   },
@@ -2185,8 +2186,8 @@
     "checked": "2026-12-31",
     "low": 106.37,
     "low_days": 365,
-    "price": 108.8,
-    "usual": 182.33
+    "price": 115.28,
+    "usual": 181.9
   },
   {
     "category": "sports",
@@ -2643,7 +2644,7 @@
     "low": 236.9,
     "low_days": 365,
     "price": 236.9,
-    "usual": 372.29,
+    "usual": 371.23,
     "other_seller": true
   },
   {
@@ -3007,8 +3008,8 @@
     "low": 56.75,
     "low_days": 365,
     "ended": "2026-12-30",
-    "price": 120.35,
-    "usual": 101.51,
+    "price": 140.98,
+    "usual": 101.42,
     "other_seller": true
   },
   {
@@ -3282,10 +3283,10 @@
     "checked": "2026-12-31",
     "low": 101.6,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 163.66,
     "usual": 155.99,
-    "other_seller": true,
-    "ended": "2026-12-31"
+    "other_seller": true
   },
   {
     "category": "beauty",
@@ -3321,7 +3322,7 @@
     "low": 223.44,
     "low_days": 365,
     "price": 239.99,
-    "usual": 337.56
+    "usual": 336.13
   },
   {
     "category": "beauty",
@@ -3333,7 +3334,7 @@
     "low": 349.98,
     "low_days": 365,
     "price": 349.98,
-    "usual": 499.88
+    "usual": 498.9
   },
   {
     "category": "beauty",
@@ -3521,7 +3522,7 @@
     "low": 289.99,
     "low_days": 365,
     "price": 299.95,
-    "usual": 459.74
+    "usual": 459.59
   },
   {
     "category": "beauty",
@@ -3643,7 +3644,7 @@
     "low": 224.0,
     "low_days": 365,
     "price": 224.0,
-    "usual": 433.66,
+    "usual": 432.6,
     "other_seller": true
   },
   {
@@ -4072,7 +4073,7 @@
     "low": 207.99,
     "low_days": 365,
     "price": 217.0,
-    "usual": 394.61,
+    "usual": 394.5,
     "other_seller": true
   },
   {
@@ -4223,7 +4224,7 @@
     "low": 74.99,
     "low_days": 365,
     "price": 74.99,
-    "usual": 110.46
+    "usual": 110.2
   },
   {
     "category": "beauty",
@@ -4260,7 +4261,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.49
+    "usual": 59.46
   },
   {
     "category": "beauty",
@@ -4285,7 +4286,7 @@
     "low": 44.9,
     "low_days": 365,
     "price": 49.9,
-    "usual": 73.54
+    "usual": 73.55
   },
   {
     "category": "beauty",
@@ -4309,7 +4310,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 101.03
+    "usual": 101.02
   },
   {
     "category": "beauty",
@@ -4321,7 +4322,7 @@
     "low": 34.9,
     "low_days": 365,
     "price": 34.9,
-    "usual": 49.13
+    "usual": 49.11
   },
   {
     "category": "perfumes",
@@ -4346,7 +4347,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 61.0,
-    "usual": 54.57
+    "usual": 54.59
   },
   {
     "category": "designer",
@@ -4528,7 +4529,7 @@
     "low": 45.03,
     "low_days": 365,
     "price": 50.34,
-    "usual": 71.57,
+    "usual": 71.36,
     "other_seller": true
   },
   {
@@ -4653,7 +4654,7 @@
     "low": 102.23,
     "low_days": 365,
     "price": 118.9,
-    "usual": 145.35
+    "usual": 145.12
   },
   {
     "category": "ski",
@@ -5087,7 +5088,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 99.0,
-    "usual": 111.38,
+    "usual": 111.3,
     "other_seller": true
   },
   {
@@ -5139,7 +5140,7 @@
     "low": 132.3,
     "low_days": 365,
     "price": 132.3,
-    "usual": 189.91
+    "usual": 189.55
   },
   {
     "category": "ski",
@@ -5151,7 +5152,7 @@
     "low": 45.0,
     "low_days": 365,
     "price": 45.0,
-    "usual": 78.97
+    "usual": 78.74
   },
   {
     "category": "ski",
@@ -5238,7 +5239,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 395.8,
-    "usual": 333.25
+    "usual": 333.33
   },
   {
     "category": "ski",
@@ -5487,9 +5488,9 @@
     "checked": "2026-12-31",
     "low": 86.62,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 246.09,
-    "usual": 158.48,
-    "ended": "2026-12-31"
+    "usual": 158.48
   },
   {
     "category": "wine",
@@ -5501,7 +5502,7 @@
     "low": 25.65,
     "low_days": 365,
     "price": 25.65,
-    "usual": 42.17
+    "usual": 42.01
   },
   {
     "category": "wine",
@@ -5575,7 +5576,7 @@
     "low": 405.98,
     "low_days": 365,
     "price": 405.98,
-    "usual": 624.73,
+    "usual": 623.53,
     "other_seller": true
   },
   {
@@ -5651,7 +5652,7 @@
     "low": 70.0,
     "low_days": 365,
     "price": 70.0,
-    "usual": 111.75
+    "usual": 111.67
   },
   {
     "category": "pcparts",
@@ -6011,11 +6012,13 @@
     "name": "Govee RGBIC TV Light Bars, Retroilluminazione WiFi con doppie perle LED",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C5ZW36QJ",
-    "deal": false,
+    "deal": true,
     "checked": "2026-12-31",
     "low": 39.99,
     "low_days": 365,
-    "ended": "2026-12-29"
+    "price": 39.99,
+    "usual": 77.58,
+    "other_seller": true
   },
   {
     "category": "networking",
@@ -6047,12 +6050,13 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CD2HF2CF",
     "usual_cap": 666.0,
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 431.78,
     "low_days": 365,
-    "price": 465.0,
-    "usual": 666.0
+    "price": 1072.52,
+    "usual": 666.0,
+    "ended": "2026-12-31"
   },
   {
     "category": "designer",
@@ -6072,12 +6076,13 @@
     "name": "GUESS Desideria Flap Shoulder Mini sac bandoulière",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0C1S8N55R",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 64.8,
     "low_days": 365,
-    "price": 71.51,
-    "usual": 103.63
+    "price": 115.0,
+    "usual": 103.59,
+    "ended": "2026-12-31"
   },
   {
     "category": "designer",
@@ -6449,10 +6454,10 @@
     "url": "https://www.amazon.de/dp/B0BCKQYDBZ",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 68.46,
+    "low": 65.1,
     "low_days": 365,
-    "price": 72.33,
-    "usual": 119.19
+    "price": 65.1,
+    "usual": 118.93
   },
   {
     "category": "ski",
@@ -6476,7 +6481,7 @@
     "low": 118.91,
     "low_days": 365,
     "price": 131.47,
-    "usual": 178.62
+    "usual": 178.36
   },
   {
     "category": "ski",
@@ -6501,7 +6506,7 @@
     "low": 133.39,
     "low_days": 365,
     "price": 133.39,
-    "usual": 192.75
+    "usual": 192.54
   },
   {
     "category": "whisky",
@@ -6753,7 +6758,7 @@
     "low": 104.92,
     "low_days": 365,
     "price": 118.3,
-    "usual": 198.11,
+    "usual": 197.89,
     "other_seller": true
   },
   {
@@ -6922,7 +6927,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 1058.0,
-    "usual": 1047.32,
+    "usual": 1047.36,
     "other_seller": true
   },
   {
@@ -6949,7 +6954,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 1093.09,
-    "usual": 1057.25,
+    "usual": 1057.45,
     "other_seller": true
   },
   {
@@ -7179,23 +7184,23 @@
     "checked": "2026-12-31",
     "low": 97.99,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 129.99,
-    "usual": 141.49,
-    "ended": "2026-12-31"
+    "usual": 141.49
   },
   {
     "category": "pcparts",
     "name": "Intel Core i5 14400 4.7GHz 20MB 1700 Box",
     "shop": "Amazon.fr",
     "url": "https://www.amazon.fr/dp/B0GKWX62ND",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 24.05,
     "low_days": 365,
-    "price": 24.05,
-    "usual": 213.0,
+    "price": 219.95,
+    "usual": 212.88,
     "other_seller": true,
-    "best": true
+    "ended": "2026-12-31"
   },
   {
     "category": "ski",
@@ -7207,7 +7212,7 @@
     "low": 123.71,
     "low_days": 365,
     "price": 137.77,
-    "usual": 204.88
+    "usual": 204.33
   },
   {
     "category": "wine",
@@ -7393,10 +7398,35 @@
     "url": "https://www.amazon.it/dp/B0CR8SH1XP",
     "deal": true,
     "checked": "2026-12-31",
-    "price": 66.31,
-    "usual": 138.7,
     "low": 66.31,
     "low_days": 365,
+    "price": 66.31,
+    "usual": 138.7,
     "best": true
+  },
+  {
+    "category": "designer",
+    "name": "Lacoste Montre Analogique à Quartz pour Homme Collection Moon avec Bracelet en",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B07ND9N75K",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 69.33,
+    "usual": 102.93,
+    "low": 67.25,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Borsalino Casquette Sport Femme/Homme",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CFDMT7J5",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 159.0,
+    "usual": 232.28,
+    "other_seller": true,
+    "low": 159.0,
+    "low_days": 365
   }
 ]

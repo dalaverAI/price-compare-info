@@ -325,7 +325,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 171.72
+    "usual": 172.48
   },
   {
     "category": "smarthome",
@@ -512,11 +512,11 @@
     "url": "https://www.amazon.de/dp/B09BZWZS6S",
     "deal": false,
     "checked": "2026-12-31",
-    "low": 115.0,
+    "low": 119.0,
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 163.61
+    "usual": 163.7
   },
   {
     "category": "smarthome",
@@ -901,7 +901,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 114.11
+    "usual": 114.48
   },
   {
     "category": "smarthome",
@@ -979,7 +979,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.83
+    "usual": 73.09
   },
   {
     "category": "smarthome",
@@ -1122,7 +1122,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 139.74
+    "usual": 140.16
   },
   {
     "category": "smarthome",
@@ -1225,7 +1225,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 277.52,
-    "usual": 295.72,
+    "usual": 295.35,
     "other_seller": true
   },
   {
@@ -1398,10 +1398,10 @@
     "url": "https://www.amazon.es/dp/B0CSP3MCW4",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 95.85,
+    "low": 86.27,
     "low_days": 365,
-    "price": 95.85,
-    "usual": 169.04,
+    "price": 86.27,
+    "usual": 168.63,
     "best": true
   },
   {
@@ -1608,7 +1608,7 @@
     "low": 77.77,
     "low_days": 365,
     "price": 79.99,
-    "usual": 118.01
+    "usual": 117.79
   },
   {
     "category": "pcparts",
@@ -1844,10 +1844,10 @@
     "url": "https://www.amazon.es/dp/B005HNZ5FK",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 272.68,
+    "low": 272.61,
     "low_days": 365,
-    "price": 272.68,
-    "usual": 404.39,
+    "price": 272.61,
+    "usual": 403.76,
     "other_seller": true
   },
   {
@@ -2023,7 +2023,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 188.86,
-    "usual": 125.31,
+    "usual": 127.46,
     "other_seller": true
   },
   {
@@ -2085,7 +2085,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 111.07
+    "usual": 110.69
   },
   {
     "category": "garden",
@@ -2119,10 +2119,10 @@
     "url": "https://www.amazon.es/dp/B06XVGHDVV",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 67.72,
+    "low": 64.04,
     "low_days": 365,
-    "price": 67.72,
-    "usual": 111.36
+    "price": 64.04,
+    "usual": 111.02
   },
   {
     "category": "laptops",
@@ -2174,7 +2174,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 115.03,
-    "usual": 97.97,
+    "usual": 97.89,
     "other_seller": true
   },
   {
@@ -2337,7 +2337,7 @@
     "low": 599.95,
     "low_days": 365,
     "price": 599.95,
-    "usual": 925.54,
+    "usual": 923.53,
     "other_seller": true
   },
   {
@@ -2414,7 +2414,7 @@
     "low": 343.35,
     "low_days": 365,
     "price": 393.88,
-    "usual": 556.81
+    "usual": 556.05
   },
   {
     "category": "sports",
@@ -3259,8 +3259,8 @@
     "checked": "2026-12-31",
     "low": 70.76,
     "low_days": 365,
-    "price": 70.76,
-    "usual": 109.6
+    "price": 75.24,
+    "usual": 109.34
   },
   {
     "category": "beauty",
@@ -3473,7 +3473,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 138.8
+    "usual": 138.44
   },
   {
     "category": "sports",
@@ -3545,8 +3545,8 @@
     "checked": "2026-12-31",
     "low": 57.01,
     "low_days": 365,
-    "price": 57.01,
-    "usual": 100.23
+    "price": 64.48,
+    "usual": 99.93
   },
   {
     "category": "beauty",
@@ -3759,7 +3759,7 @@
     "low": 349.95,
     "low_days": 365,
     "price": 349.95,
-    "usual": 503.73
+    "usual": 502.69
   },
   {
     "category": "beauty",
@@ -4122,7 +4122,7 @@
     "low": 102.35,
     "low_days": 365,
     "price": 119.5,
-    "usual": 188.39,
+    "usual": 187.92,
     "other_seller": true
   },
   {
@@ -4135,7 +4135,7 @@
     "low": 94.52,
     "low_days": 365,
     "price": 94.9,
-    "usual": 150.76,
+    "usual": 150.58,
     "other_seller": true
   },
   {
@@ -4186,7 +4186,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 49.9,
-    "usual": 47.26
+    "usual": 47.28
   },
   {
     "category": "beauty",
@@ -4236,7 +4236,7 @@
     "low": 65.99,
     "low_days": 365,
     "price": 65.99,
-    "usual": 90.89,
+    "usual": 90.74,
     "other_seller": true
   },
   {
@@ -4249,7 +4249,7 @@
     "low": 59.98,
     "low_days": 365,
     "price": 59.98,
-    "usual": 87.99
+    "usual": 87.78
   },
   {
     "category": "beauty",
@@ -4273,7 +4273,7 @@
     "low": 190.8,
     "low_days": 365,
     "price": 190.8,
-    "usual": 280.77,
+    "usual": 280.27,
     "other_seller": true
   },
   {
@@ -4298,7 +4298,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 399.99,
-    "usual": 588.45
+    "usual": 588.36
   },
   {
     "category": "beauty",
@@ -4566,8 +4566,8 @@
     "checked": "2026-12-31",
     "low": 71.49,
     "low_days": 365,
-    "price": 72.99,
-    "usual": 136.65
+    "price": 74.99,
+    "usual": 136.33
   },
   {
     "category": "ski",
@@ -4750,12 +4750,13 @@
     "name": "GUESS - RADAR TOP ZIP SHOULD, Bolsa Mujer",
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0C6ML6KWL",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 61.13,
     "low_days": 365,
-    "price": 61.13,
-    "usual": 102.24
+    "price": 130.0,
+    "usual": 102.17,
+    "ended": "2026-12-31"
   },
   {
     "category": "designer",
@@ -5062,7 +5063,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 101.13,
+    "usual": 100.95,
     "other_seller": true
   },
   {
@@ -5075,7 +5076,7 @@
     "low": 199.0,
     "low_days": 365,
     "price": 199.99,
-    "usual": 308.72
+    "usual": 308.01
   },
   {
     "category": "perfumes",
@@ -5127,7 +5128,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 105.11,
+    "usual": 104.86,
     "other_seller": true
   },
   {
@@ -5164,7 +5165,7 @@
     "low": 53.99,
     "low_days": 365,
     "price": 53.99,
-    "usual": 78.06
+    "usual": 77.94
   },
   {
     "category": "kids",
@@ -5263,7 +5264,7 @@
     "low": 86.5,
     "low_days": 365,
     "price": 86.5,
-    "usual": 130.9
+    "usual": 130.63
   },
   {
     "category": "ski",
@@ -5539,7 +5540,7 @@
     "low": 39.86,
     "low_days": 365,
     "price": 39.86,
-    "usual": 64.77
+    "usual": 64.51
   },
   {
     "category": "wine",
@@ -6054,9 +6055,9 @@
     "checked": "2026-12-31",
     "low": 431.78,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 1072.52,
-    "usual": 666.0,
-    "ended": "2026-12-31"
+    "usual": 666.0
   },
   {
     "category": "designer",
@@ -6068,7 +6069,7 @@
     "low": 59.95,
     "low_days": 365,
     "price": 66.9,
-    "usual": 134.38,
+    "usual": 133.82,
     "other_seller": true
   },
   {
@@ -6080,9 +6081,9 @@
     "checked": "2026-12-31",
     "low": 64.8,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 115.0,
-    "usual": 103.59,
-    "ended": "2026-12-31"
+    "usual": 103.59
   },
   {
     "category": "designer",
@@ -6094,7 +6095,7 @@
     "low": 76.95,
     "low_days": 365,
     "price": 110.95,
-    "usual": 142.23
+    "usual": 142.22
   },
   {
     "category": "designer",
@@ -6119,19 +6120,20 @@
     "low": 79.9,
     "low_days": 365,
     "price": 79.9,
-    "usual": 118.92
+    "usual": 118.62
   },
   {
     "category": "music",
     "name": "Behringer S32",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B014CWQYAG",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
-    "low": 473.54,
+    "low": 426.25,
     "low_days": 365,
-    "price": 473.54,
-    "usual": 688.98
+    "price": 620.0,
+    "usual": 688.53,
+    "ended": "2026-12-31"
   },
   {
     "category": "music",
@@ -6143,7 +6145,7 @@
     "low": 205.16,
     "low_days": 365,
     "price": 209.07,
-    "usual": 302.01
+    "usual": 301.55
   },
   {
     "category": "kids",
@@ -6431,8 +6433,8 @@
     "low": 385.0,
     "low_days": 365,
     "ended": "2026-12-30",
-    "price": 617.01,
-    "usual": 679.09,
+    "price": 611.82,
+    "usual": 679.04,
     "other_seller": true
   },
   {
@@ -6466,10 +6468,10 @@
     "url": "https://www.amazon.de/dp/B0D9BFBN7Q",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 223.72,
+    "low": 212.39,
     "low_days": 365,
-    "price": 223.72,
-    "usual": 356.85
+    "price": 212.39,
+    "usual": 355.47
   },
   {
     "category": "ski",
@@ -6530,7 +6532,7 @@
     "low": 31.89,
     "low_days": 365,
     "price": 31.89,
-    "usual": 57.73,
+    "usual": 57.57,
     "other_seller": true,
     "best": true
   },
@@ -6544,7 +6546,7 @@
     "low": 31.54,
     "low_days": 365,
     "price": 31.54,
-    "usual": 45.47
+    "usual": 45.42
   },
   {
     "category": "tools",
@@ -6771,8 +6773,8 @@
     "low": 38.57,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 63.24,
-    "usual": 65.99,
+    "price": 64.96,
+    "usual": 65.95,
     "other_seller": true
   },
   {
@@ -6967,7 +6969,7 @@
     "low": 72.36,
     "low_days": 365,
     "price": 72.36,
-    "usual": 113.04,
+    "usual": 112.78,
     "other_seller": true
   },
   {
@@ -6975,12 +6977,13 @@
     "name": "Logitech G G413 SE Tastiera Meccanica Gaming Full Size",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B07W5JKC6P",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 54.99,
     "low_days": 365,
-    "price": 54.99,
-    "usual": 86.82
+    "price": 147.83,
+    "usual": 86.81,
+    "ended": "2026-12-31"
   },
   {
     "category": "sports",
@@ -6992,7 +6995,7 @@
     "low": 44.9,
     "low_days": 365,
     "price": 44.9,
-    "usual": 85.2,
+    "usual": 85.05,
     "other_seller": true
   },
   {
@@ -7197,10 +7200,10 @@
     "checked": "2026-12-31",
     "low": 24.05,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 219.95,
     "usual": 212.88,
-    "other_seller": true,
-    "ended": "2026-12-31"
+    "other_seller": true
   },
   {
     "category": "ski",
@@ -7224,7 +7227,7 @@
     "low": 32.98,
     "low_days": 365,
     "price": 33.83,
-    "usual": 49.96
+    "usual": 49.83
   },
   {
     "category": "garden",
@@ -7411,10 +7414,10 @@
     "url": "https://www.amazon.fr/dp/B07ND9N75K",
     "deal": true,
     "checked": "2026-12-31",
-    "price": 69.33,
-    "usual": 102.93,
     "low": 67.25,
-    "low_days": 365
+    "low_days": 365,
+    "price": 69.33,
+    "usual": 102.93
   },
   {
     "category": "designer",
@@ -7423,10 +7426,22 @@
     "url": "https://www.amazon.fr/dp/B0CFDMT7J5",
     "deal": true,
     "checked": "2026-12-31",
+    "low": 159.0,
+    "low_days": 365,
     "price": 159.0,
     "usual": 232.28,
-    "other_seller": true,
-    "low": 159.0,
+    "other_seller": true
+  },
+  {
+    "category": "designer",
+    "name": "Calvin Klein Donna Borsa Satchel Bold Large Bucket con Chiusura con Cordoncino",
+    "shop": "Amazon.it",
+    "url": "https://www.amazon.it/dp/B0FDGY78XS",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 57.99,
+    "usual": 101.14,
+    "low": 57.99,
     "low_days": 365
   }
 ]

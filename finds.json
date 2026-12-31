@@ -2685,19 +2685,6 @@
     "ended": "2026-12-28"
   },
   {
-    "category": "luggage",
-    "name": "THE NORTH FACE NF0A8BKDQLI W ANTORA RAIN JACKET",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D4SGLBY4",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 50.95,
-    "low_days": 365,
-    "price": 50.95,
-    "usual": 114.2,
-    "best": true
-  },
-  {
     "category": "ski",
     "name": "Fischer Scarponi da scialpinismo TRAVERS CTX Unisex Mis. 26, 5 Blu",
     "shop": "Amazon.it",
@@ -2709,92 +2696,6 @@
     "price": 224.89,
     "usual": 441.69,
     "best": true
-  },
-  {
-    "category": "luggage",
-    "name": "Kipling Gabbie Umhängetasche, Leicht, Mittlere Größe mit mehreren Fächern",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GHZ338HB",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 49.95,
-    "low_days": 365,
-    "price": 49.95,
-    "usual": 79.91
-  },
-  {
-    "category": "luggage",
-    "name": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0BN25X1GM",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 67.98,
-    "low_days": 365,
-    "ended": "2026-12-28",
-    "price": 120.0,
-    "usual": 107.21,
-    "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "American Tourister Hypertwist Trolley da cabina, 55 cm",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0C789F735",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 54.99,
-    "low_days": 365,
-    "price": 54.99,
-    "usual": 82.25
-  },
-  {
-    "category": "luggage",
-    "name": "Samsonite Litebeam Trolley sottosedile 2 ruote, 45 cm",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0CGMD9CJF",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 63.72,
-    "low_days": 365,
-    "price": 67.61,
-    "usual": 91.11
-  },
-  {
-    "category": "luggage",
-    "name": "Kipling Seoul 27L Zaino Porta PC Per Laptop da 15 Pollici Leggero Viaggio",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0GH9P6HN2",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 39.96,
-    "low_days": 365,
-    "price": 49.95,
-    "usual": 78.98
-  },
-  {
-    "category": "luggage",
-    "name": "Eastpak Tranverz S Trolley Cabina 42L (51 x 32,5 x 24 cm)",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FZC993KW",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 79.99,
-    "low_days": 365,
-    "price": 96.0,
-    "usual": 125.54
-  },
-  {
-    "category": "luggage",
-    "name": "THE NORTH FACE W HEDGEHOG MID GORE-TEX Sneaker",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0DGLRR9HF",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 99.95,
-    "low_days": 365,
-    "price": 102.95,
-    "usual": 124.68
   },
   {
     "category": "beauty",
@@ -3581,118 +3482,6 @@
     "low_days": 365,
     "price": 216.99,
     "usual": 302.16
-  },
-  {
-    "category": "luggage",
-    "name": "Hauptstadtkoffer - Alex - Set de 3 Valises rigides Bagage Trolley 4 Roues, (S",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B00518KPTM",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 76.31,
-    "low_days": 365,
-    "price": 78.31,
-    "usual": 129.44
-  },
-  {
-    "category": "luggage",
-    "name": "Eastpak TRANVERZ S Valise, 45 cm, 42 L",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0D8KKLWN3",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 91.62,
-    "low_days": 365,
-    "ended": "2026-12-27",
-    "price": 171.39,
-    "usual": 108.29,
-    "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "American Tourister Soundbox Valise 4 Roues, 55 cm",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0DX2FKPZB",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 97.95,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 159.95,
-    "usual": 150.68
-  },
-  {
-    "category": "luggage",
-    "name": "THE NORTH FACE Y THERMOBALL TRACTION MULE II Pantuflas",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0BZ8YS6GB",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 64.98,
-    "low_days": 365,
-    "price": 64.98,
-    "usual": 109.33,
-    "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "Eastpak TRANVERZ L Maleta, 79 x 40 x 33 cm, 121 L",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0771G89DF",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 78.22,
-    "low_days": 365,
-    "price": 83.69,
-    "usual": 125.73
-  },
-  {
-    "category": "luggage",
-    "name": "HAUPTSTADTKOFFER - Spree - Equipaje de Mano, Maleta rígida, Trolley expandible",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B01M249CHA",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 89.95,
-    "low_days": 365,
-    "price": 95.94,
-    "usual": 148.07
-  },
-  {
-    "category": "luggage",
-    "name": "Eastpak Leatherface S + Bolsa de Viaje, 55 x 34 x 26 cm, 41 L",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07KY8Q9GC",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 47.35,
-    "low_days": 365,
-    "price": 51.6,
-    "usual": 79.84
-  },
-  {
-    "category": "luggage",
-    "name": "American Tourister Wavebreaker Disney Maleta trolley de cabina, 55 cm",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0846JPC73",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 74.95,
-    "low_days": 365,
-    "price": 74.95,
-    "usual": 109.41
-  },
-  {
-    "category": "luggage",
-    "name": "THE NORTH FACE NF0A5LWF32F1 W THERMOBALL PROGRESSIVE ZIP II WP Mujer GARDENIA",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B09TRZQBX9",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 72.2,
-    "low_days": 365,
-    "price": 77.0,
-    "usual": 106.41
   },
   {
     "category": "beauty",
@@ -5080,31 +4869,6 @@
     "usual": 302.52
   },
   {
-    "category": "luggage",
-    "name": "THE NORTH FACE W Osito Etip Glove Drkcst L EU",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FXVYCY1G",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 33.99,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 40.0,
-    "usual": 36.41
-  },
-  {
-    "category": "luggage",
-    "name": "MD20 HOBO",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D1Y9SZL7",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 56.04,
-    "low_days": 365,
-    "price": 70.0,
-    "usual": 94.12
-  },
-  {
     "category": "beauty",
     "name": "Braun All-in-One Series 5 Multigroom, 9-in-1 Trimmer, AIO5535g, Grau",
     "shop": "Amazon.de",
@@ -5282,19 +5046,6 @@
     "low_days": 365,
     "price": 67.54,
     "usual": 107.4
-  },
-  {
-    "category": "luggage",
-    "name": "THE NORTH FACE W BACK-TO-BERKELEY IV TEXTILE WP Scarponi",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0FHBJP18J",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 98.7,
-    "low_days": 365,
-    "price": 98.7,
-    "usual": 140.24,
-    "other_seller": true
   },
   {
     "category": "kids",
@@ -5545,32 +5296,6 @@
     "ended": "2026-12-30",
     "price": 97.22,
     "usual": 97.21
-  },
-  {
-    "category": "luggage",
-    "name": "Osprey Daylite Reise-Duffel mit Rollen, 115L, Black",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0CN1GGZGC",
-    "deal": false,
-    "checked": "2026-12-30",
-    "low": 123.4,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 246.26,
-    "usual": 195.37,
-    "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "Kipling Darcey Up L 88L Großer Reisekoffer mit Rollen",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GH9KQC5Y",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 73.25,
-    "low_days": 365,
-    "price": 73.25,
-    "usual": 124.13
   },
   {
     "category": "beauty",
@@ -6157,43 +5882,6 @@
     "usual": 178.45
   },
   {
-    "category": "luggage",
-    "name": "American Tourister Wavebreaker Disney",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0BBHMQ4NZ",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 84.79,
-    "low_days": 365,
-    "price": 84.79,
-    "usual": 121.09
-  },
-  {
-    "category": "luggage",
-    "name": "Samsonite Attrix Maleta Trolley Grande, 81 cm",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0CZSBFQ3S",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 249.45,
-    "low_days": 365,
-    "price": 268.95,
-    "usual": 387.52
-  },
-  {
-    "category": "luggage",
-    "name": "travelite NFL Maleta de Mano Rígida Philadelphia Eagles, 40 x 55 x 20 cm",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GVNXP3MN",
-    "deal": false,
-    "checked": "2026-12-31",
-    "low": 53.9,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 72.27,
-    "usual": 81.48
-  },
-  {
     "category": "ski",
     "name": "POC Fovea Clarity POW JJ Skibrille mit ZEISS-Glas, Protect Our Winters",
     "shop": "Amazon.de",
@@ -6581,66 +6269,6 @@
     "other_seller": true
   },
   {
-    "category": "luggage",
-    "name": "Thule Chasm 70l 70 L Reisetasche",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0GH4P6TDR",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 84.97,
-    "low_days": 365,
-    "price": 84.97,
-    "usual": 126.15
-  },
-  {
-    "category": "luggage",
-    "name": "MD20 BACKPACK",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D1YBW637",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 67.93,
-    "low_days": 365,
-    "price": 67.93,
-    "usual": 103.57
-  },
-  {
-    "category": "luggage",
-    "name": "MD20 BACKPACK",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D1YF7DY5",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 77.69,
-    "low_days": 365,
-    "price": 77.69,
-    "usual": 109.78
-  },
-  {
-    "category": "luggage",
-    "name": "MD20 CROSSOVER",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D1YD5PTB",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 66.38,
-    "low_days": 365,
-    "price": 66.38,
-    "usual": 96.42
-  },
-  {
-    "category": "luggage",
-    "name": "HUNTER SLIDE",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0D1YDRM4W",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 51.19,
-    "low_days": 365,
-    "price": 56.17,
-    "usual": 80.32
-  },
-  {
     "category": "phones",
     "name": "Smartphone Xiaomi Redmi Note 13 4G desbloqueado, 8 GB+256 GB Octa-core",
     "shop": "Amazon.es",
@@ -6773,30 +6401,6 @@
     "price": 76.95,
     "usual": 128.59,
     "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "HAUPTSTADTKOFFER - Alex - Set de 3 Valises rigides Bagage Trolley 4 Roues, TSA",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B008EHZV5K",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 108.72,
-    "low_days": 365,
-    "price": 111.57,
-    "usual": 177.76
-  },
-  {
-    "category": "luggage",
-    "name": "THE NORTH FACE NF0A83NLRMO1 M EXPLORE CAMP SHANDAL Hombre FOREST OLIVE/TNF",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0CWVKQ1LN",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 57.0,
-    "low_days": 365,
-    "price": 57.0,
-    "usual": 89.44
   },
   {
     "category": "designer",
@@ -7009,18 +6613,6 @@
     "usual": 543.89
   },
   {
-    "category": "luggage",
-    "name": "Kipling CLASS ROOM Mediana Mochila, VIP Purple",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GH9P6HMJ",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 73.37,
-    "low_days": 365,
-    "price": 73.37,
-    "usual": 104.54
-  },
-  {
     "category": "designer",
     "name": "Oakley SI Flak 2.0 XL Sunglasses Prizm Gray Lens Matte Black Frame",
     "shop": "Amazon.fr",
@@ -7123,19 +6715,6 @@
     "usual": 104.43
   },
   {
-    "category": "luggage",
-    "name": "THE NORTH FACE Y THERMOBALL TRACTION MULE II",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0BZ8YS6GB",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 68.98,
-    "low_days": 365,
-    "price": 68.98,
-    "usual": 114.5,
-    "other_seller": true
-  },
-  {
     "category": "designer",
     "name": "Calvin Klein Women's Sunglasses CK26508S",
     "shop": "Amazon.es",
@@ -7224,19 +6803,6 @@
     "usual": 220.27
   },
   {
-    "category": "luggage",
-    "name": "Kipling Damen Elysia Umhängetasche, Back to Beige",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DBJ1X2P4",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 101.09,
-    "low_days": 365,
-    "price": 101.09,
-    "usual": 179.15,
-    "other_seller": true
-  },
-  {
     "category": "beauty",
     "name": "Shark STYLE iQ Haartrockner & Styler 3-in-1, Stylingbürste, Konzentrator",
     "shop": "Amazon.de",
@@ -7247,18 +6813,6 @@
     "low_days": 365,
     "price": 45.49,
     "usual": 70.36
-  },
-  {
-    "category": "luggage",
-    "name": "travelite NFL Bolsa de Viaje con Ruedas Green Bay Packers",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GVP3KJQK",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 52.28,
-    "low_days": 365,
-    "price": 55.14,
-    "usual": 80.18
   },
   {
     "category": "designer",
@@ -7297,30 +6851,6 @@
     "low_days": 365,
     "price": 77.96,
     "usual": 143.3
-  },
-  {
-    "category": "luggage",
-    "name": "Osprey Rolling Transporter 40 Reisetasche, unisex Tan Concrete O/S",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0BLHP67JN",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 87.21,
-    "low_days": 365,
-    "price": 90.85,
-    "usual": 144.19
-  },
-  {
-    "category": "luggage",
-    "name": "HAUPTSTADTKOFFER - ALEX - Valigia rigida, Trolley espandibile",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B01KA2WTGU",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 62.54,
-    "low_days": 365,
-    "price": 62.54,
-    "usual": 93.06
   },
   {
     "category": "whisky",
@@ -7371,19 +6901,6 @@
     "low_days": 365,
     "price": 22.95,
     "usual": 33.35,
-    "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "Kipling, Keefe Mujer, Tonal negro, Talla única",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07QMZYDP9",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 54.95,
-    "low_days": 365,
-    "price": 55.56,
-    "usual": 88.43,
     "other_seller": true
   },
   {
@@ -7502,18 +7019,6 @@
     "price": 81.43,
     "usual": 140.7,
     "other_seller": true
-  },
-  {
-    "category": "luggage",
-    "name": "HAUPTSTADTKOFFER - X-Kölln - 2er Koffer-Set Trolley-Set Rollkoffer Reisekoffer",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B01H7D2RQ2",
-    "deal": true,
-    "checked": "2026-12-30",
-    "low": 86.25,
-    "low_days": 365,
-    "price": 86.25,
-    "usual": 145.42
   },
   {
     "category": "cameras",
@@ -7705,29 +7210,5 @@
     "low_days": 365,
     "price": 33.83,
     "usual": 49.96
-  },
-  {
-    "category": "luggage",
-    "name": "Hauptstadtkoffer Spree – Grande Valise Rigide, Serrure TSA, 4 Doubles roulettes",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B07VXP31HZ",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 72.14,
-    "usual": 103.87,
-    "low": 72.14,
-    "low_days": 365
-  },
-  {
-    "category": "luggage",
-    "name": "Roncato Spider Light -Maleta de 4 Ruedas 68 cm (kirschrojo)",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B008D6AMB0",
-    "deal": true,
-    "checked": "2026-12-31",
-    "price": 91.77,
-    "usual": 132.77,
-    "low": 91.77,
-    "low_days": 365
   }
 ]

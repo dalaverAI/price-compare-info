@@ -120,11 +120,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B07ZS2YLFZ",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 149.0,
     "low_days": 365,
     "price": 149.0,
-    "usual": 256.29,
+    "usual": 255.59,
     "other_seller": true,
     "best": true
   },
@@ -246,7 +246,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 753.66,
-    "usual": 980.45,
+    "usual": 980.54,
     "other_seller": true
   },
   {
@@ -351,7 +351,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 119.9
+    "usual": 120.38
   },
   {
     "category": "smarthome",
@@ -439,7 +439,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.25
+    "usual": 77.51
   },
   {
     "category": "smarthome",
@@ -567,7 +567,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 176.8
+    "usual": 177.56
   },
   {
     "category": "smarthome",
@@ -656,7 +656,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 94.1
+    "usual": 94.4
   },
   {
     "category": "smarthome",
@@ -747,7 +747,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 114.05
+    "usual": 114.42
   },
   {
     "category": "smarthome",
@@ -1148,7 +1148,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.74
+    "usual": 73.0
   },
   {
     "category": "smarthome",
@@ -1211,7 +1211,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 148.38,
-    "usual": 136.99,
+    "usual": 136.93,
     "other_seller": true
   },
   {
@@ -1271,13 +1271,13 @@
     "name": "ASUS TUF GAMING B760M-PLUS II (Socket 1700/B760/DDR5/S-ATA 6Gb/s/Micro ATX)",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CSP3MCW4",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
-    "low": 87.01,
+    "low": 78.31,
     "low_days": 365,
-    "price": 87.01,
-    "usual": 182.59,
-    "best": true
+    "price": 206.03,
+    "usual": 182.08,
+    "ended": "2026-12-31"
   },
   {
     "category": "networking",
@@ -1364,7 +1364,7 @@
     "low": 49.83,
     "low_days": 365,
     "price": 49.83,
-    "usual": 75.12,
+    "usual": 74.95,
     "other_seller": true
   },
   {
@@ -1376,9 +1376,7 @@
     "checked": "2026-12-31",
     "low": 30.51,
     "low_days": 365,
-    "ended": "2026-12-27",
-    "price": 150.58,
-    "usual": 81.54
+    "ended": "2026-12-27"
   },
   {
     "category": "networking",
@@ -1403,7 +1401,8 @@
     "low": 95.85,
     "low_days": 365,
     "price": 95.85,
-    "usual": 169.04
+    "usual": 169.04,
+    "best": true
   },
   {
     "category": "networking",
@@ -1455,7 +1454,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 99.0,
-    "usual": 155.84,
+    "usual": 155.19,
     "other_seller": true
   },
   {
@@ -1506,8 +1505,8 @@
     "low": 99.99,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 187.99,
-    "usual": 141.18,
+    "price": 190.1,
+    "usual": 141.22,
     "other_seller": true
   },
   {
@@ -1705,9 +1704,9 @@
     "checked": "2026-12-31",
     "low": 145.4,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 239.0,
-    "usual": 258.14,
-    "ended": "2026-12-31"
+    "usual": 258.14
   },
   {
     "category": "music",
@@ -1808,7 +1807,7 @@
     "low": 200.7,
     "low_days": 365,
     "price": 200.7,
-    "usual": 282.24
+    "usual": 281.64
   },
   {
     "category": "music",
@@ -1921,10 +1920,10 @@
     "url": "https://www.amazon.de/dp/B08DJ8JDMB",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 56.95,
+    "low": 54.65,
     "low_days": 365,
-    "price": 58.03,
-    "usual": 82.61
+    "price": 54.65,
+    "usual": 82.48
   },
   {
     "category": "garden",
@@ -2504,7 +2503,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 300.0,
-    "usual": 277.41
+    "usual": 277.45
   },
   {
     "category": "sports",
@@ -2590,10 +2589,10 @@
     "url": "https://www.amazon.it/dp/B06WLGVV1F",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 37.42,
+    "low": 35.52,
     "low_days": 365,
-    "price": 37.42,
-    "usual": 55.21
+    "price": 35.52,
+    "usual": 55.01
   },
   {
     "category": "whisky",
@@ -2605,7 +2604,7 @@
     "low": 50.5,
     "low_days": 365,
     "price": 54.3,
-    "usual": 78.37,
+    "usual": 78.21,
     "other_seller": true
   },
   {
@@ -3087,7 +3086,7 @@
     "low": 106.87,
     "low_days": 365,
     "price": 117.5,
-    "usual": 157.36
+    "usual": 157.09
   },
   {
     "category": "sports",
@@ -3111,7 +3110,7 @@
     "low": 106.0,
     "low_days": 365,
     "price": 114.4,
-    "usual": 148.74
+    "usual": 148.39
   },
   {
     "category": "beauty",
@@ -3123,7 +3122,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 539.18
+    "usual": 537.9
   },
   {
     "category": "beauty",
@@ -3161,7 +3160,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 49.96
+    "usual": 49.87
   },
   {
     "category": "beauty",
@@ -3180,12 +3179,14 @@
     "name": "Philips Epilatore Serie 9000",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0GK1XVY2L",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 92.15,
     "low_days": 365,
-    "price": 102.39,
-    "usual": 160.78
+    "price": 170.38,
+    "usual": 160.92,
+    "other_seller": true,
+    "ended": "2026-12-31"
   },
   {
     "category": "beauty",
@@ -3270,7 +3271,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.12
+    "usual": 59.08
   },
   {
     "category": "beauty",
@@ -3342,7 +3343,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 85.24,
+    "usual": 85.09,
     "other_seller": true
   },
   {
@@ -3406,7 +3407,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.57,
-    "usual": 112.33
+    "usual": 112.07
   },
   {
     "category": "perfumes",
@@ -3418,7 +3419,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 89.23,
+    "usual": 89.07,
     "other_seller": true
   },
   {
@@ -3493,7 +3494,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 113.64,
+    "usual": 112.55,
     "other_seller": true
   },
   {
@@ -3506,7 +3507,7 @@
     "low": 29.9,
     "low_days": 365,
     "price": 31.7,
-    "usual": 58.5
+    "usual": 58.44
   },
   {
     "category": "beauty",
@@ -4005,7 +4006,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 409.99,
-    "usual": 637.23
+    "usual": 635.18
   },
   {
     "category": "laptops",
@@ -4017,7 +4018,7 @@
     "low": 459.0,
     "low_days": 365,
     "price": 459.0,
-    "usual": 665.9
+    "usual": 664.12
   },
   {
     "category": "audio",
@@ -4571,11 +4572,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CSFV46K5",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 82.9,
     "low_days": 365,
     "price": 82.9,
-    "usual": 124.24,
+    "usual": 123.89,
     "other_seller": true
   },
   {
@@ -4613,7 +4614,7 @@
     "low": 90.61,
     "low_days": 365,
     "price": 105.5,
-    "usual": 140.07
+    "usual": 139.88
   },
   {
     "category": "ski",
@@ -4638,7 +4639,7 @@
     "low": 85.6,
     "low_days": 365,
     "price": 102.5,
-    "usual": 122.5
+    "usual": 122.39
   },
   {
     "category": "ski",
@@ -4688,7 +4689,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 164.8,
-    "usual": 137.48,
+    "usual": 137.54,
     "other_seller": true
   },
   {
@@ -5019,7 +5020,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 460.38,
-    "usual": 343.79,
+    "usual": 344.22,
     "other_seller": true
   },
   {
@@ -5032,7 +5033,7 @@
     "low": 84.7,
     "low_days": 365,
     "price": 84.7,
-    "usual": 150.8,
+    "usual": 150.54,
     "other_seller": true,
     "best": true
   },
@@ -5368,7 +5369,7 @@
     "low": 43.47,
     "low_days": 365,
     "price": 43.47,
-    "usual": 62.34
+    "usual": 62.23
   },
   {
     "category": "networking",
@@ -5547,7 +5548,7 @@
     "low": 18.99,
     "low_days": 365,
     "price": 20.97,
-    "usual": 32.62,
+    "usual": 32.56,
     "other_seller": true
   },
   {
@@ -5560,7 +5561,7 @@
     "low": 21.22,
     "low_days": 365,
     "price": 21.22,
-    "usual": 32.51
+    "usual": 32.39
   },
   {
     "category": "wine",
@@ -5937,8 +5938,8 @@
     "checked": "2026-12-31",
     "low": 27.59,
     "low_days": 365,
-    "price": 31.08,
-    "usual": 47.43
+    "price": 37.25,
+    "usual": 47.31
   },
   {
     "category": "wine",
@@ -6019,13 +6020,12 @@
     "name": "ASUS Scheda madre Intel® H610 (LGA 1700) mic-ATX con DDR4, PCIe 4.0, slot M.2",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0BH8YZ8RV",
-    "deal": false,
+    "deal": true,
     "checked": "2026-12-31",
     "low": 52.48,
     "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 121.9,
-    "usual": 96.58
+    "price": 69.82,
+    "usual": 96.24
   },
   {
     "category": "networking",
@@ -6099,7 +6099,7 @@
     "low": 146.59,
     "low_days": 365,
     "price": 146.59,
-    "usual": 223.98,
+    "usual": 223.34,
     "other_seller": true
   },
   {
@@ -6320,12 +6320,13 @@
     "name": "Panasonic ER-GK80-S503 - Rasoio per corporale ricaricabile da uomo",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B07RGV92FM",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 52.99,
     "low_days": 365,
-    "price": 52.99,
-    "usual": 82.55
+    "price": 74.99,
+    "usual": 82.34,
+    "ended": "2026-12-31"
   },
   {
     "category": "perfumes",
@@ -6357,11 +6358,11 @@
     "shop": "Amazon.es",
     "url": "https://www.amazon.es/dp/B0F2DVBVV3",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 75.99,
     "low_days": 365,
     "price": 77.43,
-    "usual": 112.45
+    "usual": 112.4
   },
   {
     "category": "kids",
@@ -6370,10 +6371,10 @@
     "url": "https://www.amazon.it/dp/B096YBLFRD",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 84.99,
+    "low": 78.74,
     "low_days": 365,
-    "price": 84.99,
-    "usual": 128.69
+    "price": 78.74,
+    "usual": 128.64
   },
   {
     "category": "designer",
@@ -6382,10 +6383,10 @@
     "url": "https://www.amazon.it/dp/B0F9XGP14Q",
     "deal": true,
     "checked": "2026-12-31",
-    "low": 87.39,
+    "low": 78.65,
     "low_days": 365,
-    "price": 87.39,
-    "usual": 148.8
+    "price": 78.65,
+    "usual": 148.61
   },
   {
     "category": "designer",
@@ -6710,10 +6711,10 @@
     "checked": "2026-12-31",
     "low": 63.87,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 115.25,
     "usual": 104.27,
-    "other_seller": true,
-    "ended": "2026-12-31"
+    "other_seller": true
   },
   {
     "category": "designer",
@@ -6891,7 +6892,7 @@
     "low": 77.99,
     "low_days": 365,
     "price": 77.99,
-    "usual": 126.94,
+    "usual": 126.2,
     "best": true
   },
   {
@@ -6904,7 +6905,7 @@
     "low": 22.95,
     "low_days": 365,
     "price": 22.95,
-    "usual": 33.35,
+    "usual": 33.29,
     "other_seller": true
   },
   {
@@ -7162,7 +7163,7 @@
     "low": 52.99,
     "low_days": 365,
     "price": 52.99,
-    "usual": 145.05,
+    "usual": 144.56,
     "other_seller": true,
     "best": true
   },
@@ -7363,10 +7364,23 @@
     "url": "https://www.amazon.de/dp/B0GKB7GZPV",
     "deal": true,
     "checked": "2026-12-31",
+    "low": 74.9,
+    "low_days": 365,
     "price": 74.9,
     "usual": 123.4,
-    "other_seller": true,
-    "low": 74.9,
-    "low_days": 365
+    "other_seller": true
+  },
+  {
+    "category": "luggage",
+    "name": "Samsonite Lite-Box Maleta de facturación Spinner, 75 cm, Garantía 10 años",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B07ZSY7BMY",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 301.95,
+    "usual": 449.59,
+    "low": 301.95,
+    "low_days": 365,
+    "best": true
   }
 ]

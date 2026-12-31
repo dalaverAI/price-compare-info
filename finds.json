@@ -148,8 +148,8 @@
     "checked": "2026-12-31",
     "low": 319.49,
     "low_days": 365,
-    "price": 374.14,
-    "usual": 463.75,
+    "price": 324.41,
+    "usual": 463.14,
     "other_seller": true
   },
   {
@@ -259,7 +259,7 @@
     "low": 1080.26,
     "low_days": 365,
     "price": 1113.05,
-    "usual": 1927.16,
+    "usual": 1917.18,
     "other_seller": true
   },
   {
@@ -426,7 +426,7 @@
     "low": 59.99,
     "low_days": 365,
     "price": 64.99,
-    "usual": 99.45
+    "usual": 99.47
   },
   {
     "category": "smarthome",
@@ -643,7 +643,7 @@
     "low": 97.71,
     "low_days": 365,
     "price": 97.71,
-    "usual": 168.08
+    "usual": 168.07
   },
   {
     "category": "smarthome",
@@ -721,7 +721,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 86.87
+    "usual": 87.15
   },
   {
     "category": "smarthome",
@@ -734,7 +734,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 92.93
+    "usual": 93.26
   },
   {
     "category": "smarthome",
@@ -812,7 +812,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.23
+    "usual": 77.48
   },
   {
     "category": "smarthome",
@@ -914,7 +914,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 109.16
+    "usual": 109.56
   },
   {
     "category": "smarthome",
@@ -940,7 +940,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 139.65
+    "usual": 140.07
   },
   {
     "category": "smarthome",
@@ -1057,7 +1057,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 72.65
+    "usual": 72.91
   },
   {
     "category": "smarthome",
@@ -1070,7 +1070,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 246.09
+    "usual": 246.71
   },
   {
     "category": "smarthome",
@@ -1701,12 +1701,13 @@
     "name": "Fender Kevin Shields Blender",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CD1F1VG1",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 145.4,
     "low_days": 365,
-    "price": 149.84,
-    "usual": 258.56
+    "price": 239.0,
+    "usual": 258.14,
+    "ended": "2026-12-31"
   },
   {
     "category": "music",
@@ -1833,7 +1834,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 138.72,
-    "usual": 120.9,
+    "usual": 120.88,
     "other_seller": true
   },
   {
@@ -1898,7 +1899,7 @@
     "low": 149.99,
     "low_days": 365,
     "price": 169.0,
-    "usual": 275.22,
+    "usual": 274.71,
     "other_seller": true
   },
   {
@@ -1910,8 +1911,8 @@
     "checked": "2026-12-31",
     "low": 101.12,
     "low_days": 365,
-    "price": 103.75,
-    "usual": 167.41
+    "price": 115.33,
+    "usual": 167.11
   },
   {
     "category": "garden",
@@ -1973,7 +1974,7 @@
     "low": 114.95,
     "low_days": 365,
     "price": 139.08,
-    "usual": 196.74,
+    "usual": 196.42,
     "other_seller": true
   },
   {
@@ -2434,7 +2435,7 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C5LVDQQ3",
     "deal": false,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 69.99,
     "low_days": 365,
     "ended": "2026-12-28",
@@ -2553,7 +2554,7 @@
     "checked": "2026-12-31",
     "low": 47.76,
     "low_days": 365,
-    "price": 52.47,
+    "price": 55.84,
     "usual": 78.0
   },
   {
@@ -2755,9 +2756,7 @@
     "checked": "2026-12-31",
     "low": 31.94,
     "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 48.46,
-    "usual": 56.69
+    "ended": "2026-12-29"
   },
   {
     "category": "beauty",
@@ -2996,8 +2995,8 @@
     "checked": "2026-12-31",
     "low": 51.99,
     "low_days": 365,
-    "price": 51.99,
-    "usual": 96.81
+    "price": 52.99,
+    "usual": 96.56
   },
   {
     "category": "sports",
@@ -3036,7 +3035,7 @@
     "low": 119.99,
     "low_days": 365,
     "price": 119.99,
-    "usual": 184.22,
+    "usual": 183.82,
     "other_seller": true
   },
   {
@@ -3050,7 +3049,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 177.9,
-    "usual": 115.08
+    "usual": 115.13
   },
   {
     "category": "sports",
@@ -3136,7 +3135,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 109.57,
+    "usual": 109.15,
     "other_seller": true
   },
   {
@@ -3145,11 +3144,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C8123MZS",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 110.37,
     "low_days": 365,
     "price": 110.37,
-    "usual": 174.94,
+    "usual": 174.49,
     "other_seller": true
   },
   {
@@ -3174,7 +3173,7 @@
     "low": 159.93,
     "low_days": 365,
     "price": 159.93,
-    "usual": 246.86
+    "usual": 246.73
   },
   {
     "category": "beauty",
@@ -3356,7 +3355,7 @@
     "low": 109.97,
     "low_days": 365,
     "price": 109.97,
-    "usual": 155.07
+    "usual": 154.72
   },
   {
     "category": "beauty",
@@ -3445,7 +3444,7 @@
     "low": 154.94,
     "low_days": 365,
     "price": 154.94,
-    "usual": 336.14,
+    "usual": 334.11,
     "other_seller": true
   },
   {
@@ -3482,7 +3481,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 302.16
+    "usual": 302.03
   },
   {
     "category": "beauty",
@@ -4030,7 +4029,7 @@
     "low": 272.34,
     "low_days": 365,
     "price": 419.17,
-    "usual": 604.58,
+    "usual": 601.69,
     "other_seller": true
   },
   {
@@ -4044,7 +4043,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 526.0,
-    "usual": 490.05,
+    "usual": 490.15,
     "other_seller": true
   },
   {
@@ -4057,7 +4056,7 @@
     "low": 159.95,
     "low_days": 365,
     "price": 159.95,
-    "usual": 226.52,
+    "usual": 225.96,
     "other_seller": true
   },
   {
@@ -4083,7 +4082,7 @@
     "low": 57.45,
     "low_days": 365,
     "price": 57.45,
-    "usual": 99.24
+    "usual": 98.77
   },
   {
     "category": "designer",
@@ -4157,7 +4156,7 @@
     "low": 84.46,
     "low_days": 365,
     "price": 84.46,
-    "usual": 128.8,
+    "usual": 128.54,
     "other_seller": true
   },
   {
@@ -4407,7 +4406,7 @@
     "low": 769.37,
     "low_days": 365,
     "price": 810.84,
-    "usual": 2473.21,
+    "usual": 2454.75,
     "other_seller": true,
     "best": true
   },
@@ -4435,7 +4434,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 279.99,
-    "usual": 315.86
+    "usual": 315.54
   },
   {
     "category": "home",
@@ -4460,7 +4459,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 62.01,
-    "usual": 50.3,
+    "usual": 50.37,
     "other_seller": true
   },
   {
@@ -4473,7 +4472,7 @@
     "low": 90.0,
     "low_days": 365,
     "price": 90.0,
-    "usual": 128.38,
+    "usual": 128.06,
     "other_seller": true
   },
   {
@@ -4512,8 +4511,8 @@
     "low": 78.0,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 118.95,
-    "usual": 131.82,
+    "price": 125.66,
+    "usual": 131.7,
     "other_seller": true
   },
   {
@@ -4903,11 +4902,11 @@
     "url": "https://www.amazon.es/dp/B07HBPDD5Y",
     "deal": false,
     "checked": "2026-12-31",
-    "low": 115.69,
+    "low": 126.64,
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 279.35,
-    "usual": 193.94,
+    "usual": 194.03,
     "other_seller": true
   },
   {
@@ -5005,7 +5004,7 @@
     "low": 70.4,
     "low_days": 365,
     "price": 70.4,
-    "usual": 344.23,
+    "usual": 340.0,
     "other_seller": true,
     "best": true
   },
@@ -5393,7 +5392,7 @@
     "low": 137.99,
     "low_days": 365,
     "price": 149.48,
-    "usual": 219.06,
+    "usual": 218.63,
     "other_seller": true
   },
   {
@@ -5419,8 +5418,8 @@
     "checked": "2026-12-31",
     "low": 86.78,
     "low_days": 365,
-    "price": 117.85,
-    "usual": 143.01
+    "price": 106.07,
+    "usual": 142.78
   },
   {
     "category": "cameras",
@@ -5889,8 +5888,8 @@
     "checked": "2026-12-31",
     "low": 95.99,
     "low_days": 365,
-    "price": 114.99,
-    "usual": 162.11
+    "price": 112.99,
+    "usual": 161.8
   },
   {
     "category": "wine",
@@ -5911,11 +5910,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C353TGZV",
     "deal": true,
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "low": 26.05,
     "low_days": 365,
-    "price": 27.31,
-    "usual": 43.0
+    "price": 27.75,
+    "usual": 42.89
   },
   {
     "category": "wine",
@@ -5923,11 +5922,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DGT16NY8",
     "deal": true,
-    "checked": "2026-12-30",
-    "low": 119.82,
+    "checked": "2026-12-31",
+    "low": 112.62,
     "low_days": 365,
-    "price": 119.82,
-    "usual": 184.21
+    "price": 113.08,
+    "usual": 183.57
   },
   {
     "category": "wine",
@@ -5951,7 +5950,7 @@
     "low": 43.79,
     "low_days": 365,
     "price": 43.79,
-    "usual": 70.99
+    "usual": 70.77
   },
   {
     "category": "wine",
@@ -5975,7 +5974,7 @@
     "low": 299.99,
     "low_days": 365,
     "price": 299.99,
-    "usual": 534.25
+    "usual": 532.85
   },
   {
     "category": "perfumes",
@@ -5988,7 +5987,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 62.25,
-    "usual": 65.93,
+    "usual": 65.9,
     "other_seller": true
   },
   {
@@ -6338,7 +6337,7 @@
     "low": 48.64,
     "low_days": 365,
     "price": 50.37,
-    "usual": 74.67
+    "usual": 74.55
   },
   {
     "category": "garden",
@@ -6350,7 +6349,7 @@
     "low": 51.84,
     "low_days": 365,
     "price": 51.84,
-    "usual": 89.24
+    "usual": 89.16
   },
   {
     "category": "sports",
@@ -6707,12 +6706,14 @@
     "name": "Gardena Classic Spindelmäher 400",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0DT4TCCX8",
-    "deal": true,
+    "deal": false,
     "checked": "2026-12-31",
     "low": 63.87,
     "low_days": 365,
-    "price": 68.49,
-    "usual": 104.43
+    "price": 115.25,
+    "usual": 104.27,
+    "other_seller": true,
+    "ended": "2026-12-31"
   },
   {
     "category": "designer",
@@ -6851,9 +6852,9 @@
     "checked": "2026-12-31",
     "low": 68.26,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 134.98,
-    "usual": 142.73,
-    "ended": "2026-12-31"
+    "usual": 142.73
   },
   {
     "category": "whisky",
@@ -6865,7 +6866,7 @@
     "low": 66.99,
     "low_days": 365,
     "price": 66.99,
-    "usual": 101.77,
+    "usual": 101.59,
     "other_seller": true
   },
   {
@@ -7134,9 +7135,9 @@
     "checked": "2026-12-31",
     "low": 70.46,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 104.35,
-    "usual": 104.42,
-    "ended": "2026-12-31"
+    "usual": 104.42
   },
   {
     "category": "pcparts",
@@ -7147,9 +7148,9 @@
     "checked": "2026-12-31",
     "low": 23.95,
     "low_days": 365,
+    "ended": "2026-12-31",
     "price": 156.99,
-    "usual": 163.32,
-    "ended": "2026-12-31"
+    "usual": 163.32
   },
   {
     "category": "home",
@@ -7312,10 +7313,10 @@
     "url": "https://www.amazon.fr/dp/B0F19F3DCW",
     "deal": true,
     "checked": "2026-12-31",
-    "price": 26.09,
-    "usual": 41.96,
     "low": 26.09,
-    "low_days": 365
+    "low_days": 365,
+    "price": 26.09,
+    "usual": 41.96
   },
   {
     "category": "networking",
@@ -7324,10 +7325,10 @@
     "url": "https://www.amazon.es/dp/B0BSH7R1ZP",
     "deal": true,
     "checked": "2026-12-31",
-    "price": 79.51,
-    "usual": 116.87,
     "low": 79.51,
-    "low_days": 365
+    "low_days": 365,
+    "price": 79.51,
+    "usual": 116.87
   },
   {
     "category": "sports",
@@ -7336,11 +7337,11 @@
     "url": "https://www.amazon.fr/dp/B07N89G6G1",
     "deal": true,
     "checked": "2026-12-31",
+    "low": 53.89,
+    "low_days": 365,
     "price": 53.89,
     "usual": 110.16,
-    "other_seller": true,
-    "low": 53.89,
-    "low_days": 365
+    "other_seller": true
   },
   {
     "category": "sports",
@@ -7349,10 +7350,23 @@
     "url": "https://www.amazon.fr/dp/B0DQLKK66X",
     "deal": true,
     "checked": "2026-12-31",
+    "low": 94.8,
+    "low_days": 365,
     "price": 94.8,
     "usual": 139.92,
+    "other_seller": true
+  },
+  {
+    "category": "sports",
+    "name": "Wilson Roland-Garros 2026 Team 102 Tennisschläger, Blau/Orange, Größe 1",
+    "shop": "Amazon.de",
+    "url": "https://www.amazon.de/dp/B0GKB7GZPV",
+    "deal": true,
+    "checked": "2026-12-31",
+    "price": 74.9,
+    "usual": 123.4,
     "other_seller": true,
-    "low": 94.8,
+    "low": 74.9,
     "low_days": 365
   }
 ]

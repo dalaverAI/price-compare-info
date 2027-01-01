@@ -3394,72 +3394,6 @@
     "usual": 49.5
   },
   {
-    "category": "perfumes",
-    "name": "Alien Extraintense Set (30ML EDP + 10ML EDP)",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0FHMRB8J3",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 42.18,
-    "low_days": 365,
-    "ended": "2026-12-27",
-    "price": 69.65,
-    "usual": 69.46
-  },
-  {
-    "category": "perfumes",
-    "name": "Eros Flame Edp Vapo 200 Ml",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/979077320X",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 91.62,
-    "low_days": 365,
-    "price": 91.62,
-    "usual": 118.69,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Chanel BLEU edp spray twist & spray 3 refills, 20 ml",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B08R3W7BF4",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 99.57,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 185.27,
-    "usual": 111.73,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Mr Burberry Edp Vapo 150 Ml",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B06XDRYNFX",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 56.27,
-    "low_days": 365,
-    "price": 61.0,
-    "usual": 88.8,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Eros Flame Edp Vapo 200 Ml",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/979077320X",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 95.56,
-    "low_days": 365,
-    "price": 96.63,
-    "usual": 118.62,
-    "other_seller": true
-  },
-  {
     "category": "designer",
     "name": "Oakley Brillen für Herren, Silber matt/Blau Colorshift/Prizm Trail Torch, 39 mm",
     "shop": "Amazon.de",
@@ -4311,31 +4245,6 @@
     "usual": 49.07
   },
   {
-    "category": "perfumes",
-    "name": "Dolce e Gabbana Light Blue Coffret Cadeau Femme Eau de Toilette Spray 50 ml et",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B0FZTZR1Z8",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 47.88,
-    "low_days": 365,
-    "price": 51.48,
-    "usual": 69.15
-  },
-  {
-    "category": "perfumes",
-    "name": "NOVA ENGEL Eau Fraîche Deo Vapo 100 Ml",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B002XQ1YOA",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 38.52,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 61.0,
-    "usual": 54.63
-  },
-  {
     "category": "designer",
     "name": "KARL LAGERFELD Borsa a tracolla porta-telefono Maybelle da donna",
     "shop": "Amazon.it",
@@ -4463,59 +4372,6 @@
     "low_days": 365,
     "price": 90.0,
     "usual": 127.41,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "CALVIN KLEIN CK EVERYONE Eau de Parfum",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B09JSW4L2M",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 49.94,
-    "low_days": 365,
-    "price": 49.95,
-    "usual": 75.52,
-    "best": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Set de regalo Dolce & Gabbana Light Blue Eau de Toilette 50 ml (Contiene 50 ml",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0FT1PXW3M",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 69.58,
-    "low_days": 365,
-    "price": 69.9,
-    "usual": 93.06,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "MAISON MARGIELA REPLICA AUTUMN VIBES (U) EDT FR",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B09MS1GF8K",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 78.0,
-    "low_days": 365,
-    "ended": "2026-12-31",
-    "price": 125.66,
-    "usual": 131.48,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Jo Malone Wood Sage & Sea Salt, Agua de colonia para mujeres",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B00NETKGB2",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 45.03,
-    "low_days": 365,
-    "price": 50.34,
-    "usual": 70.98,
     "other_seller": true
   },
   {
@@ -4874,19 +4730,6 @@
     "other_seller": true
   },
   {
-    "category": "perfumes",
-    "name": "Christian Dior Fahrenheit Eau de Toilette Vaporizador 200 ml",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B000GIL12C",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 140.87,
-    "low_days": 365,
-    "ended": "2026-12-29",
-    "price": 140.87,
-    "usual": 140.86
-  },
-  {
     "category": "audio",
     "name": "ASUS ROG Delta - Auriculares Gaming RGB (Hi-Res ESS Quad-DAC",
     "shop": "Amazon.es",
@@ -5040,20 +4883,6 @@
     "low_days": 365,
     "price": 199.99,
     "usual": 306.59
-  },
-  {
-    "category": "perfumes",
-    "name": "Valentino Damen Born In Rom Epv 100 ml",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B07YCLHHB4",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 73.0,
-    "low_days": 365,
-    "ended": "2026-12-28",
-    "price": 99.0,
-    "usual": 111.13,
-    "other_seller": true
   },
   {
     "category": "audio",
@@ -5797,20 +5626,6 @@
     "other_seller": true
   },
   {
-    "category": "perfumes",
-    "name": "Maison Margiela Replica By the Fireplace 100 ml",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B016PIL63K",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 59.12,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 170.24,
-    "usual": 111.71,
-    "other_seller": true
-  },
-  {
     "category": "designer",
     "name": "Guess Damen Satchel Tasche Samantha Girlfriend Burgundy",
     "shop": "Amazon.de",
@@ -5920,33 +5735,6 @@
     "low_days": 365,
     "price": 299.99,
     "usual": 530.05
-  },
-  {
-    "category": "perfumes",
-    "name": "Chloé Nomade Eau de Parfum Spray para Mujer- 50 ml",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B079P8QHHG",
-    "deal": false,
-    "checked": "2027-01-01",
-    "low": 35.2,
-    "low_days": 365,
-    "ended": "2026-12-30",
-    "price": 62.25,
-    "usual": 65.85,
-    "other_seller": true
-  },
-  {
-    "category": "perfumes",
-    "name": "Moschino Toy 2 Gummy Eau de Parfum 30 ml",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B0GWN38QT7",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 42.51,
-    "low_days": 365,
-    "price": 44.04,
-    "usual": 64.53,
-    "other_seller": true
   },
   {
     "category": "smarthome",
@@ -6276,18 +6064,6 @@
     "ended": "2026-12-31",
     "price": 74.99,
     "usual": 82.16
-  },
-  {
-    "category": "perfumes",
-    "name": "Calvin Klein Eternity Eau de Parfum Intense for Her 100 ml",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0BKJRPTPS",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 48.64,
-    "low_days": 365,
-    "price": 50.37,
-    "usual": 74.31
   },
   {
     "category": "garden",
@@ -7725,18 +7501,5 @@
     "low": 261.69,
     "low_days": 365,
     "best": true
-  },
-  {
-    "category": "perfumes",
-    "name": "CALVIN KLEIN ETERNITY MOMENT agua de perfume vaporizador 100 ml",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B000C1UBRO",
-    "usual_cap": 34.4,
-    "deal": true,
-    "checked": "2027-01-01",
-    "price": 23.0,
-    "usual": 34.4,
-    "low": 21.5,
-    "low_days": 365
   }
 ]

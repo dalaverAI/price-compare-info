@@ -273,7 +273,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 1449.99,
-    "usual": 1611.2,
+    "usual": 1608.88,
     "other_seller": true
   },
   {
@@ -520,7 +520,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 163.77
+    "usual": 163.86
   },
   {
     "category": "smarthome",
@@ -687,7 +687,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 178.58
+    "usual": 179.33
   },
   {
     "category": "smarthome",
@@ -700,7 +700,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 121.25
+    "usual": 121.69
   },
   {
     "category": "smarthome",
@@ -856,7 +856,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 121.19
+    "usual": 121.63
   },
   {
     "category": "smarthome",
@@ -958,7 +958,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 78.1
+    "usual": 78.33
   },
   {
     "category": "smarthome",
@@ -984,7 +984,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 73.32
+    "usual": 73.58
   },
   {
     "category": "smarthome",
@@ -996,7 +996,7 @@
     "low": 103.33,
     "low_days": 365,
     "price": 106.06,
-    "usual": 151.56,
+    "usual": 151.38,
     "other_seller": true
   },
   {
@@ -1088,7 +1088,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 199.99,
-    "usual": 160.69
+    "usual": 161.1
   },
   {
     "category": "smarthome",
@@ -1127,7 +1127,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 140.58
+    "usual": 141.04
   },
   {
     "category": "smarthome",
@@ -1230,7 +1230,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 277.52,
-    "usual": 294.97,
+    "usual": 294.55,
     "other_seller": true
   },
   {
@@ -1334,7 +1334,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 397.38
+    "usual": 396.12
   },
   {
     "category": "networking",
@@ -1409,7 +1409,8 @@
     "low": 86.27,
     "low_days": 365,
     "price": 86.27,
-    "usual": 168.22
+    "usual": 167.77,
+    "best": true
   },
   {
     "category": "networking",
@@ -1539,7 +1540,7 @@
     "low": 33.56,
     "low_days": 365,
     "price": 43.49,
-    "usual": 96.43,
+    "usual": 96.06,
     "other_seller": true,
     "best": true
   },
@@ -1617,8 +1618,8 @@
     "low": 77.77,
     "low_days": 365,
     "ended": "2027-01-01",
-    "price": 124.67,
-    "usual": 117.68,
+    "price": 121.89,
+    "usual": 117.65,
     "other_seller": true
   },
   {
@@ -1731,8 +1732,8 @@
     "checked": "2027-01-01",
     "low": 274.86,
     "low_days": 365,
-    "price": 275.23,
-    "usual": 483.48,
+    "price": 275.48,
+    "usual": 482.4,
     "other_seller": true
   },
   {
@@ -1859,8 +1860,8 @@
     "checked": "2027-01-01",
     "low": 272.61,
     "low_days": 365,
-    "price": 272.61,
-    "usual": 403.08,
+    "price": 272.86,
+    "usual": 402.45,
     "other_seller": true
   },
   {
@@ -1899,7 +1900,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 114.17,
-    "usual": 109.06,
+    "usual": 108.91,
     "other_seller": true
   },
   {
@@ -2037,7 +2038,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 188.86,
-    "usual": 129.49,
+    "usual": 131.6,
     "other_seller": true
   },
   {
@@ -2100,7 +2101,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 110.31
+    "usual": 109.9
   },
   {
     "category": "garden",
@@ -2137,7 +2138,7 @@
     "low": 64.04,
     "low_days": 365,
     "price": 70.63,
-    "usual": 110.73
+    "usual": 110.4
   },
   {
     "category": "laptops",
@@ -2290,7 +2291,7 @@
     "low": 92.8,
     "low_days": 365,
     "price": 92.8,
-    "usual": 134.37
+    "usual": 134.11
   },
   {
     "category": "sports",
@@ -2431,7 +2432,7 @@
     "low": 343.35,
     "low_days": 365,
     "price": 393.88,
-    "usual": 555.3
+    "usual": 554.47
   },
   {
     "category": "sports",
@@ -3493,7 +3494,7 @@
     "low": 99.99,
     "low_days": 365,
     "price": 99.99,
-    "usual": 137.93
+    "usual": 137.46
   },
   {
     "category": "sports",
@@ -3603,7 +3604,7 @@
     "low": 89.0,
     "low_days": 365,
     "price": 89.0,
-    "usual": 168.83
+    "usual": 168.41
   },
   {
     "category": "home",
@@ -3627,7 +3628,7 @@
     "low": 68.12,
     "low_days": 365,
     "price": 68.12,
-    "usual": 150.93
+    "usual": 150.34
   },
   {
     "category": "designer",
@@ -3754,7 +3755,7 @@
     "low": 349.95,
     "low_days": 365,
     "price": 349.95,
-    "usual": 501.65
+    "usual": 500.51
   },
   {
     "category": "beauty",
@@ -3814,7 +3815,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 79.99,
-    "usual": 112.18,
+    "usual": 111.95,
     "other_seller": true
   },
   {
@@ -3827,7 +3828,7 @@
     "low": 278.99,
     "low_days": 365,
     "price": 278.99,
-    "usual": 390.08
+    "usual": 389.11
   },
   {
     "category": "beauty",
@@ -4120,7 +4121,7 @@
     "low": 94.52,
     "low_days": 365,
     "price": 94.9,
-    "usual": 150.39,
+    "usual": 150.19,
     "other_seller": true
   },
   {
@@ -4183,7 +4184,7 @@
     "low": 104.4,
     "low_days": 365,
     "price": 104.4,
-    "usual": 155.62,
+    "usual": 155.32,
     "other_seller": true
   },
   {
@@ -4196,7 +4197,7 @@
     "low": 132.9,
     "low_days": 365,
     "price": 132.9,
-    "usual": 197.62,
+    "usual": 197.31,
     "other_seller": true
   },
   {
@@ -4358,7 +4359,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 167.3,
-    "usual": 129.53,
+    "usual": 129.59,
     "other_seller": true
   },
   {
@@ -4370,8 +4371,7 @@
     "checked": "2027-01-01",
     "low": 1099.0,
     "low_days": 365,
-    "ended": "2026-12-28",
-    "best": true
+    "ended": "2026-12-28"
   },
   {
     "category": "phones",
@@ -4691,7 +4691,7 @@
     "low": 281.2,
     "low_days": 365,
     "price": 310.37,
-    "usual": 442.22
+    "usual": 441.83
   },
   {
     "category": "smarthome",
@@ -4742,7 +4742,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 130.0,
-    "usual": 102.19
+    "usual": 102.2
   },
   {
     "category": "designer",
@@ -4794,7 +4794,7 @@
     "low": 117.49,
     "low_days": 365,
     "price": 160.95,
-    "usual": 228.27,
+    "usual": 228.17,
     "other_seller": true
   },
   {
@@ -5491,7 +5491,7 @@
     "low": 39.86,
     "low_days": 365,
     "price": 39.86,
-    "usual": 64.25
+    "usual": 63.97
   },
   {
     "category": "wine",
@@ -5637,7 +5637,7 @@
     "url": "https://www.amazon.fr/dp/B0D2PBWC8H",
     "usual_cap": 88.27,
     "deal": true,
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "low": 43.3,
     "low_days": 365,
     "price": 43.3,
@@ -5958,7 +5958,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 77.34,
+    "usual": 77.11,
     "other_seller": true
   },
   {
@@ -6096,8 +6096,8 @@
     "checked": "2027-01-01",
     "low": 65.8,
     "low_days": 365,
-    "price": 76.01,
-    "usual": 96.44,
+    "price": 76.7,
+    "usual": 96.28,
     "other_seller": true
   },
   {
@@ -6435,7 +6435,7 @@
     "low": 61.02,
     "low_days": 365,
     "price": 65.72,
-    "usual": 100.94
+    "usual": 100.89
   },
   {
     "category": "wine",
@@ -6447,7 +6447,7 @@
     "low": 31.89,
     "low_days": 365,
     "price": 31.89,
-    "usual": 57.41,
+    "usual": 57.23,
     "other_seller": true,
     "best": true
   },
@@ -6461,7 +6461,7 @@
     "low": 31.54,
     "low_days": 365,
     "price": 31.54,
-    "usual": 45.38
+    "usual": 45.33
   },
   {
     "category": "tools",
@@ -6498,7 +6498,7 @@
     "low": 189.49,
     "low_days": 365,
     "price": 189.49,
-    "usual": 276.54
+    "usual": 276.28
   },
   {
     "category": "networking",
@@ -6675,9 +6675,8 @@
     "low": 38.57,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 65.01,
-    "usual": 65.91,
-    "other_seller": true
+    "price": 64.77,
+    "usual": 65.86
   },
   {
     "category": "garden",
@@ -6690,7 +6689,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 103.18,
-    "usual": 81.68,
+    "usual": 81.87,
     "other_seller": true
   },
   {
@@ -7136,7 +7135,7 @@
     "low": 32.98,
     "low_days": 365,
     "price": 33.83,
-    "usual": 49.7
+    "usual": 49.58
   },
   {
     "category": "garden",
@@ -7316,7 +7315,7 @@
     "low": 191.31,
     "low_days": 365,
     "price": 191.31,
-    "usual": 327.84,
+    "usual": 326.77,
     "other_seller": true
   },
   {
@@ -7448,14 +7447,11 @@
     "name": "Western Digital 240 GB SSD, 6,3 cm (2,5 Zoll), 7 mm, SATA III 6 GB/S",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B09TMZ1MF8",
-    "deal": true,
+    "deal": false,
     "checked": "2027-01-01",
     "low": 28.94,
     "low_days": 365,
-    "price": 32.94,
-    "usual": 162.89,
-    "other_seller": true,
-    "best": true
+    "ended": "2027-01-01"
   },
   {
     "category": "wine",
@@ -7478,8 +7474,8 @@
     "checked": "2027-01-01",
     "low": 49.92,
     "low_days": 365,
-    "price": 50.76,
-    "usual": 73.12,
+    "price": 51.18,
+    "usual": 73.04,
     "other_seller": true
   },
   {
@@ -7711,10 +7707,36 @@
     "url": "https://www.amazon.it/dp/B0F6YX437J",
     "deal": true,
     "checked": "2027-01-01",
+    "low": 136.04,
+    "low_days": 365,
     "price": 136.04,
     "usual": 201.76,
-    "other_seller": true,
-    "low": 136.04,
+    "other_seller": true
+  },
+  {
+    "category": "tv",
+    "name": "XIAOMI TV F 55 2026, 55 Pulgadas (140 cm), 4K UHD, Smart TV, Fire OS8",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0H44PLCP3",
+    "deal": true,
+    "checked": "2027-01-01",
+    "price": 261.69,
+    "usual": 383.12,
+    "low": 261.69,
+    "low_days": 365,
+    "best": true
+  },
+  {
+    "category": "perfumes",
+    "name": "CALVIN KLEIN ETERNITY MOMENT agua de perfume vaporizador 100 ml",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B000C1UBRO",
+    "usual_cap": 34.4,
+    "deal": true,
+    "checked": "2027-01-01",
+    "price": 23.0,
+    "usual": 34.4,
+    "low": 21.5,
     "low_days": 365
   }
 ]

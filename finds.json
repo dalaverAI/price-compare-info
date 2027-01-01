@@ -7290,43 +7290,6 @@
     "other_seller": true
   },
   {
-    "category": "luggage",
-    "name": "Samsonite Lite-Box Maleta de facturación Spinner, 75 cm, Garantía 10 años",
-    "shop": "Amazon.es",
-    "url": "https://www.amazon.es/dp/B07ZSY7BMY",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 301.95,
-    "low_days": 365,
-    "price": 301.95,
-    "usual": 448.45
-  },
-  {
-    "category": "luggage",
-    "name": "Eastpak Tranverz S Valigia Cabina 42L Piccola Morbida Ruote Bagaglio Mano",
-    "shop": "Amazon.it",
-    "url": "https://www.amazon.it/dp/B0CR8SH1XP",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 66.31,
-    "low_days": 365,
-    "price": 87.58,
-    "usual": 138.31,
-    "best": true
-  },
-  {
-    "category": "designer",
-    "name": "Lacoste Montre Analogique à Quartz pour Homme Collection Moon avec Bracelet en",
-    "shop": "Amazon.fr",
-    "url": "https://www.amazon.fr/dp/B07ND9N75K",
-    "deal": true,
-    "checked": "2027-01-01",
-    "low": 67.25,
-    "low_days": 365,
-    "price": 69.33,
-    "usual": 102.61
-  },
-  {
     "category": "designer",
     "name": "Borsalino Casquette Sport Femme/Homme",
     "shop": "Amazon.fr",
@@ -7364,18 +7327,6 @@
     "price": 103.87,
     "usual": 170.07,
     "other_seller": true
-  },
-  {
-    "category": "designer",
-    "name": "Love Moschino JC4022PP1NKD0312, Damen-Tasche, Kastanie, Einheitsgröße, Kastanie",
-    "shop": "Amazon.de",
-    "url": "https://www.amazon.de/dp/B0DMWNNVWT",
-    "deal": true,
-    "checked": "2026-12-31",
-    "low": 85.48,
-    "low_days": 365,
-    "price": 85.48,
-    "usual": 162.63
   },
   {
     "category": "designer",

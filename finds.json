@@ -286,7 +286,7 @@
     "low": 409.49,
     "low_days": 365,
     "price": 759.45,
-    "usual": 1025.64,
+    "usual": 1024.69,
     "other_seller": true
   },
   {
@@ -351,7 +351,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 120.82
+    "usual": 121.26
   },
   {
     "category": "smarthome",
@@ -426,9 +426,9 @@
     "checked": "2027-01-01",
     "low": 59.99,
     "low_days": 365,
+    "ended": "2027-01-01",
     "price": 129.99,
-    "usual": 99.6,
-    "ended": "2027-01-01"
+    "usual": 99.6
   },
   {
     "category": "smarthome",
@@ -441,7 +441,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 77.74
+    "usual": 77.97
   },
   {
     "category": "smarthome",
@@ -660,7 +660,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 94.7
+    "usual": 95.0
   },
   {
     "category": "smarthome",
@@ -738,7 +738,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 129.99,
-    "usual": 93.56
+    "usual": 93.9
   },
   {
     "category": "smarthome",
@@ -751,7 +751,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 114.8
+    "usual": 115.17
   },
   {
     "category": "smarthome",
@@ -918,7 +918,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 149.99,
-    "usual": 109.93
+    "usual": 110.34
   },
   {
     "category": "smarthome",
@@ -1061,7 +1061,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 73.15
+    "usual": 73.41
   },
   {
     "category": "smarthome",
@@ -1284,7 +1284,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 206.03,
-    "usual": 182.2
+    "usual": 182.32
   },
   {
     "category": "networking",
@@ -1460,7 +1460,7 @@
     "low": 79.99,
     "low_days": 365,
     "price": 99.0,
-    "usual": 154.6,
+    "usual": 154.02,
     "other_seller": true
   },
   {
@@ -1512,7 +1512,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 190.1,
-    "usual": 141.27,
+    "usual": 141.32,
     "other_seller": true
   },
   {
@@ -1820,7 +1820,7 @@
     "low": 200.7,
     "low_days": 365,
     "price": 200.7,
-    "usual": 281.09
+    "usual": 280.54
   },
   {
     "category": "music",
@@ -2520,7 +2520,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 300.0,
-    "usual": 277.49
+    "usual": 277.53
   },
   {
     "category": "sports",
@@ -2622,7 +2622,7 @@
     "low": 50.5,
     "low_days": 365,
     "price": 54.3,
-    "usual": 78.05,
+    "usual": 77.88,
     "other_seller": true
   },
   {
@@ -2794,12 +2794,11 @@
     "name": "Philips Sonicare 4100 – elektrische Sonicare Zahnbürste für Erwachsene mit 1 x",
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CHMMT791",
-    "deal": true,
+    "deal": false,
     "checked": "2027-01-01",
     "low": 49.99,
     "low_days": 365,
-    "price": 49.99,
-    "usual": 70.57
+    "ended": "2027-01-01"
   },
   {
     "category": "beauty",
@@ -3013,10 +3012,10 @@
     "url": "https://www.amazon.es/dp/B09BDMR7CW",
     "deal": true,
     "checked": "2027-01-01",
-    "low": 51.99,
+    "low": 42.99,
     "low_days": 365,
-    "price": 52.99,
-    "usual": 96.33
+    "price": 42.99,
+    "usual": 96.09
   },
   {
     "category": "sports",
@@ -3054,8 +3053,8 @@
     "checked": "2027-01-01",
     "low": 119.99,
     "low_days": 365,
-    "price": 119.99,
-    "usual": 183.41,
+    "price": 120.0,
+    "usual": 183.04,
     "other_seller": true
   },
   {
@@ -3094,7 +3093,7 @@
     "low": 300.28,
     "low_days": 365,
     "price": 300.28,
-    "usual": 442.43
+    "usual": 441.47
   },
   {
     "category": "sports",
@@ -3106,7 +3105,7 @@
     "low": 106.87,
     "low_days": 365,
     "price": 117.5,
-    "usual": 156.85
+    "usual": 156.61
   },
   {
     "category": "sports",
@@ -3130,7 +3129,7 @@
     "low": 106.0,
     "low_days": 365,
     "price": 114.4,
-    "usual": 148.06
+    "usual": 147.73
   },
   {
     "category": "beauty",
@@ -3142,7 +3141,7 @@
     "low": 339.93,
     "low_days": 365,
     "price": 339.93,
-    "usual": 536.75
+    "usual": 535.59
   },
   {
     "category": "beauty",
@@ -3154,7 +3153,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 108.75,
+    "usual": 108.39,
     "other_seller": true
   },
   {
@@ -3167,7 +3166,7 @@
     "low": 110.37,
     "low_days": 365,
     "price": 124.76,
-    "usual": 174.11,
+    "usual": 173.73,
     "other_seller": true
   },
   {
@@ -3180,7 +3179,7 @@
     "low": 28.89,
     "low_days": 365,
     "price": 31.99,
-    "usual": 49.78
+    "usual": 49.67
   },
   {
     "category": "beauty",
@@ -3204,8 +3203,8 @@
     "low": 92.15,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 169.38,
-    "usual": 161.13,
+    "price": 169.12,
+    "usual": 161.34,
     "other_seller": true
   },
   {
@@ -3291,7 +3290,7 @@
     "low": 39.99,
     "low_days": 365,
     "price": 39.99,
-    "usual": 59.03
+    "usual": 58.98
   },
   {
     "category": "beauty",
@@ -3365,7 +3364,7 @@
     "low": 59.9,
     "low_days": 365,
     "price": 59.9,
-    "usual": 84.96,
+    "usual": 84.83,
     "other_seller": true
   },
   {
@@ -3441,7 +3440,7 @@
     "low": 56.27,
     "low_days": 365,
     "price": 61.0,
-    "usual": 88.93,
+    "usual": 88.8,
     "other_seller": true
   },
   {
@@ -3504,7 +3503,7 @@
     "low": 216.99,
     "low_days": 365,
     "price": 216.99,
-    "usual": 301.9
+    "usual": 301.78
   },
   {
     "category": "beauty",
@@ -3528,8 +3527,8 @@
     "checked": "2027-01-01",
     "low": 29.9,
     "low_days": 365,
-    "price": 31.7,
-    "usual": 58.38
+    "price": 29.9,
+    "usual": 58.32
   },
   {
     "category": "beauty",
@@ -4003,7 +4002,7 @@
     "low": 399.99,
     "low_days": 365,
     "price": 409.99,
-    "usual": 633.13
+    "usual": 631.08
   },
   {
     "category": "laptops",
@@ -4028,7 +4027,7 @@
     "low": 272.34,
     "low_days": 365,
     "price": 419.17,
-    "usual": 598.81,
+    "usual": 595.64,
     "other_seller": true
   },
   {
@@ -4042,7 +4041,7 @@
     "low_days": 365,
     "ended": "2026-12-30",
     "price": 526.0,
-    "usual": 490.24,
+    "usual": 490.33,
     "other_seller": true
   },
   {
@@ -4144,7 +4143,7 @@
     "low": 84.46,
     "low_days": 365,
     "price": 84.46,
-    "usual": 128.29,
+    "usual": 128.0,
     "other_seller": true
   },
   {
@@ -4501,7 +4500,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 125.66,
-    "usual": 131.59,
+    "usual": 131.48,
     "other_seller": true
   },
   {
@@ -4564,7 +4563,7 @@
     "low": 82.9,
     "low_days": 365,
     "price": 82.9,
-    "usual": 123.54,
+    "usual": 123.18,
     "other_seller": true
   },
   {
@@ -4602,7 +4601,7 @@
     "low": 90.61,
     "low_days": 365,
     "price": 105.5,
-    "usual": 139.68
+    "usual": 139.49
   },
   {
     "category": "ski",
@@ -5274,7 +5273,7 @@
     "low": 50.4,
     "low_days": 365,
     "price": 50.9,
-    "usual": 73.28,
+    "usual": 73.07,
     "other_seller": true
   },
   {
@@ -5323,7 +5322,7 @@
     "low": 43.47,
     "low_days": 365,
     "price": 43.47,
-    "usual": 62.14
+    "usual": 62.04
   },
   {
     "category": "networking",
@@ -5502,7 +5501,7 @@
     "low": 18.99,
     "low_days": 365,
     "price": 20.97,
-    "usual": 32.51,
+    "usual": 32.45,
     "other_seller": true
   },
   {
@@ -5515,7 +5514,7 @@
     "low": 21.22,
     "low_days": 365,
     "price": 21.22,
-    "usual": 32.28
+    "usual": 32.17
   },
   {
     "category": "wine",
@@ -5882,7 +5881,7 @@
     "low": 27.59,
     "low_days": 365,
     "price": 37.25,
-    "usual": 47.22
+    "usual": 47.13
   },
   {
     "category": "wine",
@@ -5970,7 +5969,7 @@
     "low": 52.48,
     "low_days": 365,
     "price": 69.82,
-    "usual": 95.82
+    "usual": 95.41
   },
   {
     "category": "networking",
@@ -6046,7 +6045,7 @@
     "low": 146.59,
     "low_days": 365,
     "price": 146.59,
-    "usual": 222.69,
+    "usual": 222.04,
     "other_seller": true
   },
   {
@@ -6274,7 +6273,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 74.99,
-    "usual": 82.25
+    "usual": 82.16
   },
   {
     "category": "perfumes",
@@ -6286,7 +6285,7 @@
     "low": 48.64,
     "low_days": 365,
     "price": 50.37,
-    "usual": 74.44
+    "usual": 74.31
   },
   {
     "category": "garden",
@@ -6298,7 +6297,7 @@
     "low": 51.84,
     "low_days": 365,
     "price": 51.84,
-    "usual": 89.08
+    "usual": 88.99
   },
   {
     "category": "sports",
@@ -6635,8 +6634,8 @@
     "low": 63.87,
     "low_days": 365,
     "ended": "2026-12-31",
-    "price": 115.25,
-    "usual": 104.25,
+    "price": 122.24,
+    "usual": 104.24,
     "other_seller": true
   },
   {
@@ -6819,7 +6818,7 @@
     "low": 22.95,
     "low_days": 365,
     "price": 22.95,
-    "usual": 33.23,
+    "usual": 33.17,
     "other_seller": true
   },
   {
@@ -7378,7 +7377,7 @@
     "low": 146.08,
     "low_days": 365,
     "price": 146.08,
-    "usual": 223.02
+    "usual": 222.54
   },
   {
     "category": "kids",
@@ -7621,10 +7620,35 @@
     "url": "https://www.amazon.it/dp/B0CS3XJ6JJ",
     "deal": true,
     "checked": "2027-01-01",
+    "low": 59.95,
+    "low_days": 365,
     "price": 59.95,
     "usual": 88.1,
+    "other_seller": true
+  },
+  {
+    "category": "designer",
+    "name": "Oakley Lunettes de soleil rectangulaires unisexes Oo9483 Exchange Sun",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0CTHY6T5S",
+    "deal": true,
+    "checked": "2027-01-01",
+    "price": 170.0,
+    "usual": 321.27,
     "other_seller": true,
-    "low": 59.95,
+    "low": 170.0,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Lacoste Lunettes de Soleil L6089S Transparent khaki 55/20/145 Homme",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0GF9DM66Q",
+    "deal": true,
+    "checked": "2027-01-01",
+    "price": 83.29,
+    "usual": 122.93,
+    "low": 83.29,
     "low_days": 365
   }
 ]

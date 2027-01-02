@@ -273,7 +273,7 @@
     "low_days": 365,
     "ended": "2026-12-28",
     "price": 1449.99,
-    "usual": 1606.58,
+    "usual": 1604.25,
     "other_seller": true
   },
   {
@@ -494,7 +494,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 73.72
+    "usual": 73.98
   },
   {
     "category": "smarthome",
@@ -520,7 +520,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 229.99,
-    "usual": 163.94
+    "usual": 164.02
   },
   {
     "category": "smarthome",
@@ -687,7 +687,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 249.99,
-    "usual": 180.08
+    "usual": 180.84
   },
   {
     "category": "smarthome",
@@ -804,7 +804,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 141.47
+    "usual": 141.89
   },
   {
     "category": "smarthome",
@@ -856,7 +856,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 169.99,
-    "usual": 122.07
+    "usual": 122.51
   },
   {
     "category": "smarthome",
@@ -984,7 +984,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 99.99,
-    "usual": 73.82
+    "usual": 74.05
   },
   {
     "category": "smarthome",
@@ -992,11 +992,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0DHCY6DPH",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 103.33,
     "low_days": 365,
     "price": 106.06,
-    "usual": 151.2,
+    "usual": 151.01,
     "other_seller": true
   },
   {
@@ -1023,7 +1023,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 299.99,
-    "usual": 243.01
+    "usual": 243.69
   },
   {
     "category": "smarthome",
@@ -1049,7 +1049,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 219.99,
-    "usual": 168.13
+    "usual": 168.53
   },
   {
     "category": "smarthome",
@@ -1127,7 +1127,7 @@
     "low_days": 365,
     "ended": "2026-12-29",
     "price": 179.99,
-    "usual": 141.45
+    "usual": 141.87
   },
   {
     "category": "smarthome",
@@ -1230,7 +1230,7 @@
     "low_days": 365,
     "ended": "2026-12-27",
     "price": 277.52,
-    "usual": 294.18,
+    "usual": 293.8,
     "other_seller": true
   },
   {
@@ -1334,7 +1334,7 @@
     "low": 242.93,
     "low_days": 365,
     "price": 268.99,
-    "usual": 394.99
+    "usual": 393.84
   },
   {
     "category": "networking",
@@ -1621,7 +1621,7 @@
     "low_days": 365,
     "ended": "2027-01-01",
     "price": 123.26,
-    "usual": 117.62,
+    "usual": 117.6,
     "other_seller": true
   },
   {
@@ -1731,11 +1731,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B005HNZ5FK",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 274.86,
     "low_days": 365,
     "price": 275.48,
-    "usual": 481.32,
+    "usual": 480.24,
     "other_seller": true
   },
   {
@@ -1863,7 +1863,7 @@
     "low": 272.61,
     "low_days": 365,
     "price": 272.86,
-    "usual": 401.83,
+    "usual": 401.2,
     "other_seller": true
   },
   {
@@ -2090,7 +2090,7 @@
     "low": 58.98,
     "low_days": 365,
     "price": 58.98,
-    "usual": 82.43,
+    "usual": 82.26,
     "other_seller": true
   },
   {
@@ -2103,7 +2103,7 @@
     "low": 63.47,
     "low_days": 365,
     "price": 63.47,
-    "usual": 109.52
+    "usual": 109.14
   },
   {
     "category": "garden",
@@ -2140,7 +2140,7 @@
     "low": 64.04,
     "low_days": 365,
     "price": 70.63,
-    "usual": 110.11
+    "usual": 109.82
   },
   {
     "category": "laptops",
@@ -2201,11 +2201,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0D9YQKW4C",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 106.37,
     "low_days": 365,
     "price": 115.28,
-    "usual": 180.6
+    "usual": 180.14
   },
   {
     "category": "sports",
@@ -2252,7 +2252,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CN5XHGVC",
     "deal": false,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 299.0,
     "low_days": 365,
     "ended": "2026-12-29"
@@ -2289,11 +2289,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0CSDZ5SJC",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 92.8,
     "low_days": 365,
     "price": 92.8,
-    "usual": 133.84
+    "usual": 133.58
   },
   {
     "category": "sports",
@@ -3453,7 +3453,7 @@
     "low": 49.95,
     "low_days": 365,
     "price": 49.95,
-    "usual": 108.95,
+    "usual": 107.75,
     "other_seller": true
   },
   {
@@ -3502,7 +3502,7 @@
     "low": 57.01,
     "low_days": 365,
     "price": 64.48,
-    "usual": 99.05
+    "usual": 98.73
   },
   {
     "category": "beauty",
@@ -3559,11 +3559,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GGH2KVZ1",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 68.12,
     "low_days": 365,
     "price": 68.12,
-    "usual": 149.75
+    "usual": 149.16
   },
   {
     "category": "designer",
@@ -3763,7 +3763,7 @@
     "low": 278.99,
     "low_days": 365,
     "price": 278.99,
-    "usual": 388.15
+    "usual": 387.18
   },
   {
     "category": "beauty",
@@ -4043,7 +4043,7 @@
     "low": 102.35,
     "low_days": 365,
     "price": 119.5,
-    "usual": 186.48,
+    "usual": 186.01,
     "other_seller": true
   },
   {
@@ -4056,7 +4056,7 @@
     "low": 94.52,
     "low_days": 365,
     "price": 94.9,
-    "usual": 150.0,
+    "usual": 149.81,
     "other_seller": true
   },
   {
@@ -4231,7 +4231,7 @@
     "low": 69.99,
     "low_days": 365,
     "price": 69.99,
-    "usual": 100.99
+    "usual": 100.98
   },
   {
     "category": "beauty",
@@ -4406,11 +4406,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0BSNV9LHX",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 71.49,
     "low_days": 365,
     "price": 72.99,
-    "usual": 135.35
+    "usual": 134.99
   },
   {
     "category": "ski",
@@ -4883,7 +4883,7 @@
     "low": 199.0,
     "low_days": 365,
     "price": 199.99,
-    "usual": 305.81
+    "usual": 305.09
   },
   {
     "category": "audio",
@@ -4921,7 +4921,7 @@
     "low": 69.95,
     "low_days": 365,
     "price": 69.95,
-    "usual": 104.1,
+    "usual": 103.82,
     "other_seller": true
   },
   {
@@ -4946,7 +4946,7 @@
     "low": 53.99,
     "low_days": 365,
     "price": 55.49,
-    "usual": 77.57
+    "usual": 77.46
   },
   {
     "category": "kids",
@@ -5322,11 +5322,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0CDLD5Q4S",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 39.86,
     "low_days": 365,
     "price": 39.86,
-    "usual": 63.71
+    "usual": 63.45
   },
   {
     "category": "wine",
@@ -5747,13 +5747,11 @@
     "name": "Govee RGBIC TV Light Bars, Retroilluminazione WiFi con doppie perle LED",
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0C5ZW36QJ",
-    "deal": true,
+    "deal": false,
     "checked": "2027-01-02",
     "low": 39.99,
     "low_days": 365,
-    "price": 39.99,
-    "usual": 76.9,
-    "other_seller": true
+    "ended": "2027-01-02"
   },
   {
     "category": "networking",
@@ -5803,7 +5801,7 @@
     "low": 59.95,
     "low_days": 365,
     "price": 66.9,
-    "usual": 132.15,
+    "usual": 131.53,
     "other_seller": true
   },
   {
@@ -5829,7 +5827,7 @@
     "low": 76.95,
     "low_days": 365,
     "price": 110.95,
-    "usual": 142.2
+    "usual": 142.19
   },
   {
     "category": "designer",
@@ -6117,7 +6115,7 @@
     "low": 75.74,
     "low_days": 365,
     "price": 76.95,
-    "usual": 127.87,
+    "usual": 127.69,
     "other_seller": true
   },
   {
@@ -6130,8 +6128,8 @@
     "low": 385.0,
     "low_days": 365,
     "ended": "2026-12-30",
-    "price": 609.99,
-    "usual": 679.12,
+    "price": 600.0,
+    "usual": 679.16,
     "other_seller": true
   },
   {
@@ -6164,11 +6162,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0D9BFBN7Q",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 212.39,
     "low_days": 365,
     "price": 212.39,
-    "usual": 351.3
+    "usual": 349.78
   },
   {
     "category": "ski",
@@ -6238,11 +6236,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B09SGC7LZS",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 31.54,
     "low_days": 365,
     "price": 31.54,
-    "usual": 45.29
+    "usual": 45.25
   },
   {
     "category": "tools",
@@ -6279,7 +6277,7 @@
     "low": 189.49,
     "low_days": 365,
     "price": 189.49,
-    "usual": 276.01
+    "usual": 275.65
   },
   {
     "category": "networking",
@@ -6470,7 +6468,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 103.18,
-    "usual": 82.07,
+    "usual": 82.27,
     "other_seller": true
   },
   {
@@ -6627,7 +6625,7 @@
     "low": 240.39,
     "low_days": 365,
     "price": 246.01,
-    "usual": 353.2,
+    "usual": 352.24,
     "other_seller": true
   },
   {
@@ -6676,11 +6674,11 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B0GKB59Q5Z",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 44.9,
     "low_days": 365,
     "price": 44.9,
-    "usual": 84.6,
+    "usual": 84.44,
     "other_seller": true
   },
   {
@@ -6890,7 +6888,7 @@
     "low_days": 365,
     "ended": "2026-12-31",
     "price": 220.18,
-    "usual": 212.97,
+    "usual": 213.0,
     "other_seller": true
   },
   {
@@ -6902,8 +6900,8 @@
     "checked": "2027-01-02",
     "low": 123.71,
     "low_days": 365,
-    "price": 137.77,
-    "usual": 202.62
+    "price": 124.42,
+    "usual": 202.02
   },
   {
     "category": "wine",
@@ -7172,7 +7170,7 @@
     "low_days": 365,
     "ended": "2027-01-02",
     "price": 149.8,
-    "usual": 129.82,
+    "usual": 129.92,
     "other_seller": true
   },
   {
@@ -7230,7 +7228,7 @@
     "shop": "Amazon.de",
     "url": "https://www.amazon.de/dp/B09TMZ1MF8",
     "deal": false,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 28.94,
     "low_days": 365,
     "ended": "2027-01-01"
@@ -7256,8 +7254,8 @@
     "checked": "2027-01-02",
     "low": 49.92,
     "low_days": 365,
-    "price": 51.18,
-    "usual": 72.96,
+    "price": 51.6,
+    "usual": 72.88,
     "other_seller": true
   },
   {
@@ -7490,11 +7488,11 @@
     "shop": "Amazon.it",
     "url": "https://www.amazon.it/dp/B0F6YX437J",
     "deal": true,
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "low": 136.04,
     "low_days": 365,
     "price": 136.04,
-    "usual": 201.22,
+    "usual": 200.73,
     "other_seller": true
   },
   {
@@ -7507,7 +7505,7 @@
     "low": 261.69,
     "low_days": 365,
     "price": 290.77,
-    "usual": 382.24,
+    "usual": 381.36,
     "best": true
   },
   {
@@ -7772,11 +7770,11 @@
     "url": "https://www.amazon.de/dp/B08XK1V2S6",
     "deal": true,
     "checked": "2027-01-02",
+    "low": 166.5,
+    "low_days": 365,
     "price": 166.5,
     "usual": 474.23,
     "other_seller": true,
-    "low": 166.5,
-    "low_days": 365,
     "best": true
   },
   {
@@ -7786,9 +7784,46 @@
     "url": "https://www.amazon.it/dp/B084SBPXQL",
     "deal": true,
     "checked": "2027-01-02",
-    "price": 58.03,
-    "usual": 83.81,
     "low": 58.03,
+    "low_days": 365,
+    "price": 58.03,
+    "usual": 83.81
+  },
+  {
+    "category": "designer",
+    "name": "Kangol Béret sans Couture Tropic 507",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B0BX7DLBGV",
+    "deal": true,
+    "checked": "2027-01-02",
+    "price": 53.92,
+    "usual": 111.74,
+    "other_seller": true,
+    "low": 53.92,
+    "low_days": 365
+  },
+  {
+    "category": "designer",
+    "name": "Carrera Ducati Gafas de Sol Carduc 064/S Matte Black 65 Metal Hombre",
+    "shop": "Amazon.es",
+    "url": "https://www.amazon.es/dp/B0GGGRVRVJ",
+    "deal": true,
+    "checked": "2027-01-02",
+    "price": 67.63,
+    "usual": 126.23,
+    "low": 67.63,
+    "low_days": 365
+  },
+  {
+    "category": "kitchen",
+    "name": "Le Creuset Set de 6 Pièces, 3 Casseroles avec Couvercles, 16/18/20 cm",
+    "shop": "Amazon.fr",
+    "url": "https://www.amazon.fr/dp/B002VXWA1G",
+    "deal": true,
+    "checked": "2027-01-02",
+    "price": 268.45,
+    "usual": 396.45,
+    "low": 264.44,
     "low_days": 365
   }
 ]
